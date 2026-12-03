@@ -39,9 +39,9 @@
   "release_date": "2015年9月15日",
   "is_free": false,
   "price_initial": 98000,
-  "price_final": 98000,
-  "discount_percent": 0,
-  "price_formatted": "¥ 980",
+  "price_final": 19600,
+  "discount_percent": 80,
+  "price_formatted": "¥ 196",
   "currency": "JPY",
   "metacritic_score": 92,
   "platforms": {
@@ -67,7 +67,7 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 315044,
+  "recommendations_total": 315087,
   "total_reviews": 0,
   "total_positive": 0,
   "total_negative": 0,
@@ -94,5 +94,5 @@
     "RPG",
     "Singleplayer"
   ],
-  "fetched_at": "2026-12-03T00:12:09.764290+09:00"
+  "fetched_at": "2026-12-04T04:45:10.126379+09:00"
 }

@@ -49,9 +49,9 @@
   "release_date": "2023年3月8日",
   "is_free": false,
   "price_initial": 198000,
-  "price_final": 99000,
-  "discount_percent": 50,
-  "price_formatted": "¥ 990",
+  "price_final": 198000,
+  "discount_percent": 0,
+  "price_formatted": "¥ 1,980",
   "currency": "JPY",
   "metacritic_score": null,
   "platforms": {
@@ -83,7 +83,7 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 6343,
+  "recommendations_total": 6348,
   "total_reviews": 0,
   "total_positive": 0,
   "total_negative": 0,
@@ -110,5 +110,5 @@
     "Supernatural",
     "Hand-drawn"
   ],
-  "fetched_at": "2026-12-03T00:12:09.764290+09:00"
+  "fetched_at": "2026-12-04T04:45:10.126379+09:00"
 }

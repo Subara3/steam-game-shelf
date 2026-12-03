@@ -33,9 +33,9 @@
   "release_date": "2025年8月28日",
   "is_free": false,
   "price_initial": 920000,
-  "price_final": 920000,
-  "discount_percent": 0,
-  "price_formatted": "¥ 9,200",
+  "price_final": 552000,
+  "discount_percent": 40,
+  "price_formatted": "¥ 5,520",
   "currency": "JPY",
   "metacritic_score": null,
   "platforms": {
@@ -98,5 +98,5 @@
     "Anime",
     "Singleplayer"
   ],
-  "fetched_at": "2026-12-03T00:12:09.764290+09:00"
+  "fetched_at": "2026-12-04T04:45:10.126379+09:00"
 }
