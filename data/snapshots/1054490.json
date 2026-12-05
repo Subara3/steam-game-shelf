@@ -106,7 +106,7 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 10028,
+  "recommendations_total": 10030,
   "total_reviews": 0,
   "total_positive": 0,
   "total_negative": 0,
@@ -117,8 +117,8 @@
     "建設",
     "ボードゲーム",
     "カードゲーム",
-    "リラックス",
     "ストラテジー",
+    "リラックス",
     "自然",
     "健全",
     "カジュアル"
@@ -127,11 +127,11 @@
     "Building",
     "Board Game",
     "Card Game",
-    "Relaxing",
     "Strategy",
+    "Relaxing",
     "Nature",
     "Wholesome",
     "Casual"
   ],
-  "fetched_at": "2026-12-04T04:45:10.126379+09:00"
+  "fetched_at": "2026-12-05T10:07:37.010850+09:00"
 }
