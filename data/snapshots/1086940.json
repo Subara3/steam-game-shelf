@@ -122,7 +122,7 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 770506,
+  "recommendations_total": 770626,
   "total_reviews": 0,
   "total_positive": 0,
   "total_negative": 0,
@@ -136,8 +136,8 @@
     "ターン制コンバット",
     "物語性",
     "性的表現",
-    "コンピューターRPG",
-    "ファンタジー"
+    "ファンタジー",
+    "コンピューターRPG"
   ],
   "tags_en": [
     "RPG",
@@ -146,8 +146,8 @@
     "Turn-Based Combat",
     "Story Rich",
     "Sexual Content",
-    "CRPG",
-    "Fantasy"
+    "Fantasy",
+    "CRPG"
   ],
-  "fetched_at": "2026-12-05T10:07:37.010850+09:00"
+  "fetched_at": "2026-12-06T09:21:37.613084+09:00"
 }

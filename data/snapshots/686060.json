@@ -62,9 +62,9 @@
   "release_date": "2026年2月10日",
   "is_free": false,
   "price_initial": 340000,
-  "price_final": 340000,
-  "discount_percent": 0,
-  "price_formatted": "¥ 3,400",
+  "price_final": 238000,
+  "discount_percent": 30,
+  "price_formatted": "¥ 2,380",
   "currency": "JPY",
   "metacritic_score": 88,
   "platforms": {
@@ -96,7 +96,7 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 66337,
+  "recommendations_total": 66366,
   "total_reviews": 0,
   "total_positive": 0,
   "total_negative": 0,
@@ -123,5 +123,5 @@
     "RPG",
     "Funny"
   ],
-  "fetched_at": "2026-12-05T10:07:37.010850+09:00"
+  "fetched_at": "2026-12-06T09:21:37.613084+09:00"
 }
