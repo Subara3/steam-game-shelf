@@ -7,8 +7,8 @@
   "short_description_ja": "Run, jump, shoot, fly and explore your way through a massive action-adventure reminiscent of classic 8- and 16-bit games.",
   "short_description_en": "Run, jump, shoot, fly and explore your way through a massive action-adventure reminiscent of classic 8- and 16-bit games.",
   "short_description": "Run, jump, shoot, fly and explore your way through a massive action-adventure reminiscent of classic 8- and 16-bit games.",
-  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200900/23d8972e068689b1d688f20972fa343813e0431f/header.jpg?t=1790010222",
-  "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200900/b33f9c291f8b710eb7f61ca0241a88541ff56438/capsule_231x87.jpg?t=1790010222",
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200900/23d8972e068689b1d688f20972fa343813e0431f/header.jpg?t=1796796139",
+  "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200900/b33f9c291f8b710eb7f61ca0241a88541ff56438/capsule_231x87.jpg?t=1796796139",
   "developers": [
     "Nicalis, Inc.",
     "Studio Pixel"
@@ -39,6 +39,7 @@
     "共有／分割画面",
     "Steam実績",
     "フルコントローラサポート",
+    "Steamワークショップ",
     "DUALSHOCKコントローラーサポート",
     "DUALSHOCKコントローラーサポート",
     "DualSenseコントローラーサポート",
@@ -65,11 +66,11 @@
   "supported_languages": "英語, 日本語",
   "website": "http://www.nicalis.com",
   "screenshots": [
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200900/7994e97f90eda625856793b52147ae5dba6f8221/ss_7994e97f90eda625856793b52147ae5dba6f8221.1920x1080.jpg?t=1790010222",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200900/96b070abddf72b12eeceacf96c73be772b1715ee/ss_96b070abddf72b12eeceacf96c73be772b1715ee.1920x1080.jpg?t=1790010222",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200900/e9d4c0f0b0a44b3025d74b4f43471078fb9936e2/ss_e9d4c0f0b0a44b3025d74b4f43471078fb9936e2.1920x1080.jpg?t=1790010222",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200900/9976cbb8c8857520cc9ea0a175777a760701c1f5/ss_9976cbb8c8857520cc9ea0a175777a760701c1f5.1920x1080.jpg?t=1790010222",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200900/c8aa12807e840307e2ba1f1643ad257fc71c5717/ss_c8aa12807e840307e2ba1f1643ad257fc71c5717.1920x1080.jpg?t=1790010222"
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200900/7994e97f90eda625856793b52147ae5dba6f8221/ss_7994e97f90eda625856793b52147ae5dba6f8221.1920x1080.jpg?t=1796796139",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200900/96b070abddf72b12eeceacf96c73be772b1715ee/ss_96b070abddf72b12eeceacf96c73be772b1715ee.1920x1080.jpg?t=1796796139",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200900/e9d4c0f0b0a44b3025d74b4f43471078fb9936e2/ss_e9d4c0f0b0a44b3025d74b4f43471078fb9936e2.1920x1080.jpg?t=1796796139",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200900/9976cbb8c8857520cc9ea0a175777a760701c1f5/ss_9976cbb8c8857520cc9ea0a175777a760701c1f5.1920x1080.jpg?t=1796796139",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200900/c8aa12807e840307e2ba1f1643ad257fc71c5717/ss_c8aa12807e840307e2ba1f1643ad257fc71c5717.1920x1080.jpg?t=1796796139"
   ],
   "movies": [
     {
@@ -80,7 +81,7 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 5305,
+  "recommendations_total": 5304,
   "total_reviews": 0,
   "total_positive": 0,
   "total_negative": 0,
@@ -108,5 +109,5 @@
     "Cute",
     "Story Rich"
   ],
-  "fetched_at": "2026-12-09T12:49:48.545386+09:00"
+  "fetched_at": "2026-12-10T16:45:27.276551+09:00"
 }

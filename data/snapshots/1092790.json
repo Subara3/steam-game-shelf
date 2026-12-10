@@ -42,9 +42,9 @@
   "release_date": "2021年10月19日",
   "is_free": false,
   "price_initial": 205000,
-  "price_final": 205000,
-  "discount_percent": 0,
-  "price_formatted": "¥ 2,050",
+  "price_final": 51200,
+  "discount_percent": 75,
+  "price_formatted": "¥ 512",
   "currency": "JPY",
   "metacritic_score": 85,
   "platforms": {
@@ -76,7 +76,7 @@
     }
   ],
   "demo_appid": 1753260,
-  "recommendations_total": 136989,
+  "recommendations_total": 137014,
   "total_reviews": 0,
   "total_positive": 0,
   "total_negative": 0,
@@ -103,5 +103,5 @@
     "Dark",
     "Puzzle"
   ],
-  "fetched_at": "2026-12-09T12:49:48.545386+09:00"
+  "fetched_at": "2026-12-10T16:45:27.276551+09:00"
 }
