@@ -51,9 +51,9 @@
   "release_date": "2024年8月27日",
   "is_free": false,
   "price_initial": 230000,
-  "price_final": 138000,
-  "discount_percent": 40,
-  "price_formatted": "¥ 1,380",
+  "price_final": 230000,
+  "discount_percent": 0,
+  "price_formatted": "¥ 2,300",
   "currency": "JPY",
   "metacritic_score": 86,
   "platforms": {
@@ -84,14 +84,14 @@
       "url_max": ""
     },
     {
-      "name": "Bags and Blasts ",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257192050/578598a18bd3567b26d4a89fbbe9ab37138af972/movie_600x337.jpg?t=1756801461",
+      "name": "Bags & Blast Out Now! - SCH",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257112445/2f04e8f4e551ce6a65ac9e69aed5451c114f261d/movie_600x337.jpg?t=1756801537",
       "url_480": "",
       "url_max": ""
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 52040,
+  "recommendations_total": 52051,
   "total_reviews": 0,
   "total_positive": 0,
   "total_negative": 0,
@@ -119,5 +119,5 @@
     "Crafting",
     "Co-op"
   ],
-  "fetched_at": "2026-12-10T16:45:27.276551+09:00"
+  "fetched_at": "2026-12-11T18:18:33.394696+09:00"
 }

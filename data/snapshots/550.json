@@ -86,12 +86,6 @@
   ],
   "movies": [
     {
-      "name": "Left 4 Dead - The Sacrifice Trailer",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5952/movie.293x165.jpg?t=1682697457",
-      "url_480": "",
-      "url_max": ""
-    },
-    {
       "name": "Left 4 Dead 2 - TV Spot 2",
       "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5489/movie.jpg?t=1447352698",
       "url_480": "",
@@ -105,7 +99,7 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 829334,
+  "recommendations_total": 829440,
   "total_reviews": 0,
   "total_positive": 0,
   "total_negative": 0,
@@ -134,5 +128,5 @@
     "Action",
     "Survival"
   ],
-  "fetched_at": "2026-12-10T16:45:27.276551+09:00"
+  "fetched_at": "2026-12-11T18:18:33.394696+09:00"
 }

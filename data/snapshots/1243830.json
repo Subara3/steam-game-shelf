@@ -55,9 +55,9 @@
   "release_date": "2021年3月23日",
   "is_free": false,
   "price_initial": 410000,
-  "price_final": 102500,
-  "discount_percent": 75,
-  "price_formatted": "¥ 1,025",
+  "price_final": 410000,
+  "discount_percent": 0,
+  "price_formatted": "¥ 4,100",
   "currency": "JPY",
   "metacritic_score": null,
   "platforms": {
@@ -101,7 +101,7 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 5985,
+  "recommendations_total": 5989,
   "total_reviews": 0,
   "total_positive": 0,
   "total_negative": 0,
@@ -129,5 +129,5 @@
     "Simulation",
     "Local Multiplayer"
   ],
-  "fetched_at": "2026-12-10T16:45:27.276551+09:00"
+  "fetched_at": "2026-12-11T18:18:33.394696+09:00"
 }
