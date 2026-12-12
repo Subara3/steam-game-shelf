@@ -42,9 +42,9 @@
   "release_date": "2019年10月15日",
   "is_free": false,
   "price_initial": 460000,
-  "price_final": 115000,
-  "discount_percent": 75,
-  "price_formatted": "¥ 1,150",
+  "price_final": 460000,
+  "discount_percent": 0,
+  "price_formatted": "¥ 4,600",
   "currency": "JPY",
   "metacritic_score": 97,
   "platforms": {
@@ -82,7 +82,7 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 120091,
+  "recommendations_total": 120111,
   "total_reviews": 0,
   "total_positive": 0,
   "total_negative": 0,
@@ -109,5 +109,5 @@
     "Singleplayer",
     "Point & Click"
   ],
-  "fetched_at": "2026-12-11T18:18:33.394696+09:00"
+  "fetched_at": "2026-12-12T18:48:57.230870+09:00"
 }
