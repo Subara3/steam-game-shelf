@@ -67,6 +67,12 @@
   ],
   "movies": [
     {
+      "name": "Hideaway Hollow",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256805710/movie.293x165.jpg?t=1603218598",
+      "url_480": "",
+      "url_max": ""
+    },
+    {
       "name": "Staxel Trailer",
       "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256747746/movie.293x165.jpg?t=1554996647",
       "url_480": "",
@@ -86,7 +92,7 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 3110,
+  "recommendations_total": 3111,
   "total_reviews": 0,
   "total_positive": 0,
   "total_negative": 0,
@@ -113,5 +119,5 @@
     "Relaxing",
     "Building"
   ],
-  "fetched_at": "2026-12-15T23:14:23.934009+09:00"
+  "fetched_at": "2026-12-16T17:44:23.161412+09:00"
 }

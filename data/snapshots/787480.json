@@ -78,10 +78,16 @@
       "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256743296/movie.293x165.jpg?t=1551286848",
       "url_480": "",
       "url_max": ""
+    },
+    {
+      "name": "01_AA_BrandMovie_JP",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257060194/d31318bb714c46f4e56018bdc7b4fa82077937be/movie_600x337.jpg?t=1727757683",
+      "url_480": "",
+      "url_max": ""
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 36483,
+  "recommendations_total": 36502,
   "total_reviews": 0,
   "total_positive": 0,
   "total_negative": 0,
@@ -108,5 +114,5 @@
     "Singleplayer",
     "Crime"
   ],
-  "fetched_at": "2026-12-15T23:14:23.934009+09:00"
+  "fetched_at": "2026-12-16T17:44:23.161412+09:00"
 }
