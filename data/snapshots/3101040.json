@@ -47,9 +47,9 @@
   "release_date": "2025年7月18日",
   "is_free": false,
   "price_initial": 350000,
-  "price_final": 350000,
-  "discount_percent": 0,
-  "price_formatted": "¥ 3,500",
+  "price_final": 280000,
+  "discount_percent": 20,
+  "price_formatted": "¥ 2,800",
   "currency": "JPY",
   "metacritic_score": null,
   "platforms": {
@@ -81,7 +81,7 @@
     }
   ],
   "demo_appid": 3369090,
-  "recommendations_total": 31488,
+  "recommendations_total": 31490,
   "total_reviews": 0,
   "total_positive": 0,
   "total_negative": 0,
@@ -109,5 +109,5 @@
     "LGBTQ+",
     "Sexual Content"
   ],
-  "fetched_at": "2026-12-17T09:25:23.041530+09:00"
+  "fetched_at": "2026-12-18T07:19:58.591780+09:00"
 }

@@ -39,9 +39,9 @@
   "release_date": "2023年10月19日",
   "is_free": false,
   "price_initial": 242000,
-  "price_final": 242000,
-  "discount_percent": 0,
-  "price_formatted": "¥ 2,420",
+  "price_final": 193600,
+  "discount_percent": 20,
+  "price_formatted": "¥ 1,936",
   "currency": "JPY",
   "metacritic_score": 77,
   "platforms": {
@@ -73,7 +73,7 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 9157,
+  "recommendations_total": 9159,
   "total_reviews": 0,
   "total_positive": 0,
   "total_negative": 0,
@@ -100,5 +100,5 @@
     "Roguelite",
     "Difficult"
   ],
-  "fetched_at": "2026-12-17T09:25:23.041530+09:00"
+  "fetched_at": "2026-12-18T07:19:58.591780+09:00"
 }

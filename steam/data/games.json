@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-17",
-  "timestamp": "2026-12-17T09:25:23.041530+09:00",
+  "date": "2026-12-18",
+  "timestamp": "2026-12-18T07:19:58.591780+09:00",
   "games": [
     {
       "appid": 2379780,
@@ -54,9 +54,9 @@
       "release_date": "2024年2月20日",
       "is_free": false,
       "price_initial": 170000,
-      "price_final": 170000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 1,700",
+      "price_final": 136000,
+      "discount_percent": 20,
+      "price_formatted": "¥ 1,360",
       "currency": "JPY",
       "metacritic_score": 90,
       "platforms": {
@@ -82,7 +82,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 164309,
+      "recommendations_total": 164354,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -109,7 +109,7 @@
         "Strategy",
         "Replay Value"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": true,
       "article_title": "Balatro - くらえっ、ファイブカード！",
       "comment": "ローグライクデッキビルダー"
@@ -168,9 +168,9 @@
       "release_date": "2016年2月26日",
       "is_free": false,
       "price_initial": 148000,
-      "price_final": 148000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 1,480",
+      "price_final": 88800,
+      "discount_percent": 40,
+      "price_formatted": "¥ 888",
       "currency": "JPY",
       "metacritic_score": 89,
       "platforms": {
@@ -196,7 +196,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 911059,
+      "recommendations_total": 911178,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -223,7 +223,7 @@
         "Simulation",
         "Agriculture"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": true,
       "article_title": "Stardew Valley - 定番ぼくもの系列のゲーム",
       "comment": "牧場シミュレーション"
@@ -318,7 +318,7 @@
         }
       ],
       "demo_appid": 3288620,
-      "recommendations_total": 8796,
+      "recommendations_total": 8798,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -345,7 +345,7 @@
         "JRPG",
         "Traditional Roguelike"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": true,
       "article_title": "Elin - 果てなきローグライクの深淵",
       "comment": "Elona後継オープンワールドRPG"
@@ -419,7 +419,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 316287,
+      "recommendations_total": 316365,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -446,7 +446,7 @@
         "RPG",
         "Singleplayer"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": true,
       "article_title": "Undertale - こっちを見てくるRPG",
       "comment": "弾幕RPG"
@@ -489,9 +489,9 @@
       "release_date": "2018年4月9日",
       "is_free": false,
       "price_initial": 257000,
-      "price_final": 257000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 2,570",
+      "price_final": 87300,
+      "discount_percent": 66,
+      "price_formatted": "¥ 873",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -517,7 +517,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 54742,
+      "recommendations_total": 54762,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -544,7 +544,7 @@
         "Gore",
         "Singleplayer"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "アブノーマリティ管理シミュレーション"
     },
@@ -590,9 +590,9 @@
       "release_date": "2014年2月28日",
       "is_free": false,
       "price_initial": 35000,
-      "price_final": 35000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 350",
+      "price_final": 10800,
+      "discount_percent": 69,
+      "price_formatted": "¥ 108",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -645,7 +645,7 @@
         "Turn-Based",
         "JRPG"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": true,
       "article_title": "片道勇者 - ひたすらに、右へ",
       "comment": "強制横スクロールRPG"
@@ -696,9 +696,9 @@
       "release_date": "2021年8月10日",
       "is_free": false,
       "price_initial": 309000,
-      "price_final": 309000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 3,090",
+      "price_final": 105000,
+      "discount_percent": 66,
+      "price_formatted": "¥ 1,050",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -730,7 +730,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 42337,
+      "recommendations_total": 42345,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -757,7 +757,7 @@
         "Great Soundtrack",
         "Singleplayer"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "カードバトルRPG"
     },
@@ -824,9 +824,9 @@
       "release_date": "2023年1月6日",
       "is_free": false,
       "price_initial": 120000,
-      "price_final": 120000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 1,200",
+      "price_final": 48000,
+      "discount_percent": 60,
+      "price_formatted": "¥ 480",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -879,7 +879,7 @@
         "Simulation",
         "Roguelike"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "ローグライクスロット"
     },
@@ -937,9 +937,9 @@
       "release_date": "2025年9月26日",
       "is_free": false,
       "price_initial": 120000,
-      "price_final": 120000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 1,200",
+      "price_final": 72000,
+      "discount_percent": 40,
+      "price_formatted": "¥ 720",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -965,7 +965,7 @@
         }
       ],
       "demo_appid": 3347820,
-      "recommendations_total": 25760,
+      "recommendations_total": 25763,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -992,7 +992,7 @@
         "Horror",
         "3D"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "ローグライトスロットホラー"
     },
@@ -1048,9 +1048,9 @@
       "release_date": "2018年10月17日",
       "is_free": false,
       "price_initial": 390000,
-      "price_final": 390000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 3,900",
+      "price_final": 312000,
+      "discount_percent": 20,
+      "price_formatted": "¥ 3,120",
       "currency": "JPY",
       "metacritic_score": 87,
       "platforms": {
@@ -1076,7 +1076,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 213602,
+      "recommendations_total": 213649,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -1103,7 +1103,7 @@
         "Singleplayer",
         "Moddable"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "コロニーシミュレーション"
     },
@@ -1151,9 +1151,9 @@
       "release_date": "2019年10月15日",
       "is_free": false,
       "price_initial": 460000,
-      "price_final": 460000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 4,600",
+      "price_final": 46000,
+      "discount_percent": 90,
+      "price_formatted": "¥ 460",
       "currency": "JPY",
       "metacritic_score": 97,
       "platforms": {
@@ -1191,7 +1191,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 120204,
+      "recommendations_total": 120227,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -1218,7 +1218,7 @@
         "Singleplayer",
         "Point & Click"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "テキストアドベンチャーRPG"
     },
@@ -1273,9 +1273,9 @@
       "release_date": "2023年3月8日",
       "is_free": false,
       "price_initial": 198000,
-      "price_final": 198000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 1,980",
+      "price_final": 99000,
+      "discount_percent": 50,
+      "price_formatted": "¥ 990",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -1307,7 +1307,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 6388,
+      "recommendations_total": 6390,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -1334,7 +1334,7 @@
         "Supernatural",
         "Hand-drawn"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "本格謎解きホラーADV"
     },
@@ -1390,9 +1390,9 @@
       "release_date": "2026年2月19日",
       "is_free": false,
       "price_initial": 248000,
-      "price_final": 248000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 2,480",
+      "price_final": 161200,
+      "discount_percent": 35,
+      "price_formatted": "¥ 1,612",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -1418,7 +1418,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 2428,
+      "recommendations_total": 2429,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -1445,7 +1445,7 @@
         "Gore",
         "Violent"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "伊勢志摩舞台の続編ホラーADV"
     },
@@ -1491,9 +1491,9 @@
       "release_date": "2020年6月18日",
       "is_free": false,
       "price_initial": 450000,
-      "price_final": 450000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 4,500",
+      "price_final": 45000,
+      "discount_percent": 90,
+      "price_formatted": "¥ 450",
       "currency": "JPY",
       "metacritic_score": 80,
       "platforms": {
@@ -1519,7 +1519,7 @@
         }
       ],
       "demo_appid": 1224230,
-      "recommendations_total": 238017,
+      "recommendations_total": 238113,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -1546,7 +1546,7 @@
         "Robots",
         "Futuristic"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "選択型アドベンチャー"
     },
@@ -1612,9 +1612,9 @@
       "release_date": "2020年9月17日",
       "is_free": false,
       "price_initial": 220000,
-      "price_final": 220000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 2,200",
+      "price_final": 22000,
+      "discount_percent": 90,
+      "price_formatted": "¥ 220",
       "currency": "JPY",
       "metacritic_score": 84,
       "platforms": {
@@ -1658,7 +1658,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 10047,
+      "recommendations_total": 10050,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -1666,8 +1666,8 @@
       "slug": "wingspan",
       "recommend": "all",
       "tags_ja": [
-        "建設",
         "ボードゲーム",
+        "建設",
         "カードゲーム",
         "リラックス",
         "ストラテジー",
@@ -1676,8 +1676,8 @@
         "カジュアル"
       ],
       "tags_en": [
-        "Building",
         "Board Game",
+        "Building",
         "Card Game",
         "Relaxing",
         "Strategy",
@@ -1685,7 +1685,7 @@
         "Wholesome",
         "Casual"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "鳥類テーマのボードゲーム"
     },
@@ -1745,9 +1745,9 @@
       "release_date": "2022年8月4日",
       "is_free": false,
       "price_initial": 230000,
-      "price_final": 230000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 2,300",
+      "price_final": 57500,
+      "discount_percent": 75,
+      "price_formatted": "¥ 575",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -1773,7 +1773,7 @@
         }
       ],
       "demo_appid": 1755940,
-      "recommendations_total": 19577,
+      "recommendations_total": 19581,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -1801,7 +1801,7 @@
         "Roguelike",
         "Cute"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "レストラン経営ローグライク"
     },
@@ -1846,9 +1846,9 @@
       "release_date": "2023年10月19日",
       "is_free": false,
       "price_initial": 242000,
-      "price_final": 242000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 2,420",
+      "price_final": 193600,
+      "discount_percent": 20,
+      "price_formatted": "¥ 1,936",
       "currency": "JPY",
       "metacritic_score": 77,
       "platforms": {
@@ -1880,7 +1880,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 9157,
+      "recommendations_total": 9159,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -1907,7 +1907,7 @@
         "Roguelite",
         "Difficult"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": true,
       "article_title": "恐怖の世界 - こわいゲームですか？",
       "comment": "伊藤潤二風ホラーRPG"
@@ -1990,7 +1990,7 @@
         }
       ],
       "demo_appid": 1753260,
-      "recommendations_total": 137439,
+      "recommendations_total": 137502,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -2017,7 +2017,7 @@
         "Dark",
         "Puzzle"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "カードゲーム×脱出ホラー"
     },
@@ -2066,9 +2066,9 @@
       "release_date": "2013年8月8日",
       "is_free": false,
       "price_initial": 120000,
-      "price_final": 120000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 1,200",
+      "price_final": 60000,
+      "discount_percent": 50,
+      "price_formatted": "¥ 600",
       "currency": "JPY",
       "metacritic_score": 85,
       "platforms": {
@@ -2094,7 +2094,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 74006,
+      "recommendations_total": 74009,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -2121,7 +2121,7 @@
         "Multiple Endings",
         "Puzzle"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "入国審査シミュレーション"
     },
@@ -2175,9 +2175,9 @@
       "release_date": "2023年4月20日",
       "is_free": false,
       "price_initial": 130000,
-      "price_final": 130000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 1,300",
+      "price_final": 84500,
+      "discount_percent": 35,
+      "price_formatted": "¥ 845",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -2209,7 +2209,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 45610,
+      "recommendations_total": 45614,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -2236,7 +2236,7 @@
         "Anime",
         "Simulation"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "育成シミュレーション"
     },
@@ -2249,8 +2249,8 @@
       "short_description_ja": "清崎蒼警部の退職から12年後、ある日訪ねてきた若い警官。彼女は「犀華ちゃん行方不明事件」を終わらせるよう協力を要請してきた。清崎はバラバラになった記憶のかけらを思い出して再構成するが、明らかとなったのは犀華の周りの全員が嘘つきだったということだけ。",
       "short_description_en": "Twelve years after Senior Inspector Jeon Gyeong's retirement, she is visited by a young police officer: a woman who pleads with her to reexamine Seowon's case. But with each uncovered memory, only one thing becomes clear: everyone in Seowon's vicinity was lying.",
       "short_description": "清崎蒼警部の退職から12年後、ある日訪ねてきた若い警官。彼女は「犀華ちゃん行方不明事件」を終わらせるよう協力を要請してきた。清崎はバラバラになった記憶のかけらを思い出して再構成するが、明らかとなったのは犀華の周りの全員が嘘つきだったということだけ。",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2676840/header_japanese.jpg?t=1747299882",
-      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2676840/capsule_231x87_japanese.jpg?t=1747299882",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2676840/header_japanese.jpg?t=1797472365",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2676840/capsule_231x87_japanese.jpg?t=1797472365",
       "developers": [
         "Somi"
       ],
@@ -2280,9 +2280,9 @@
       "release_date": "2024年1月17日",
       "is_free": false,
       "price_initial": 80000,
-      "price_final": 80000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 800",
+      "price_final": 56000,
+      "discount_percent": 30,
+      "price_formatted": "¥ 560",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -2293,11 +2293,11 @@
       "supported_languages": "韓国語, 英語, 日本語, 中国語（簡体字）, ロシア語, 中国語（繁体字）, ポルトガル語－ブラジル, フランス語, インドネシア語, ドイツ語, スペイン語 - スペイン, イタリア語, ベトナム語",
       "website": "https://somigames.com",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2676840/ss_29f0727972a5d6ab740e0d04431dafd7a73dee02.1920x1080.jpg?t=1747299882",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2676840/ss_9ae7af8c30272c730018e8155bef42184af93c2b.1920x1080.jpg?t=1747299882",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2676840/ss_0bf0b5a8368b6cd427108b2850d8715c44783a71.1920x1080.jpg?t=1747299882",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2676840/ss_057c2864885b7c81f38a15d5d36d005e4ffb293e.1920x1080.jpg?t=1747299882",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2676840/ss_b4ba18b1b088550b0b2176366f96595b039fced7.1920x1080.jpg?t=1747299882"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2676840/ss_29f0727972a5d6ab740e0d04431dafd7a73dee02.1920x1080.jpg?t=1797472365",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2676840/ss_9ae7af8c30272c730018e8155bef42184af93c2b.1920x1080.jpg?t=1797472365",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2676840/ss_0bf0b5a8368b6cd427108b2850d8715c44783a71.1920x1080.jpg?t=1797472365",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2676840/ss_057c2864885b7c81f38a15d5d36d005e4ffb293e.1920x1080.jpg?t=1797472365",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2676840/ss_b4ba18b1b088550b0b2176366f96595b039fced7.1920x1080.jpg?t=1797472365"
       ],
       "movies": [
         {
@@ -2308,7 +2308,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 10720,
+      "recommendations_total": 10723,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -2335,7 +2335,7 @@
         "Adventure",
         "Pixel Graphics"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "推理アドベンチャー"
     },
@@ -2396,9 +2396,9 @@
       "release_date": "2025年3月30日",
       "is_free": false,
       "price_initial": 280000,
-      "price_final": 280000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 2,800",
+      "price_final": 210000,
+      "discount_percent": 25,
+      "price_formatted": "¥ 2,100",
       "currency": "JPY",
       "metacritic_score": 83,
       "platforms": {
@@ -2460,7 +2460,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 25606,
+      "recommendations_total": 25610,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -2487,7 +2487,7 @@
         "Adventure",
         "LGBTQ+"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "資源管理サバイバルRPG"
     },
@@ -2583,7 +2583,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 254773,
+      "recommendations_total": 254800,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -2610,7 +2610,7 @@
         "Indie",
         "Singleplayer"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "ローグライクサバイバル"
     },
@@ -2661,9 +2661,9 @@
       "release_date": "2016年6月21日",
       "is_free": false,
       "price_initial": 150000,
-      "price_final": 150000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 1,500",
+      "price_final": 100500,
+      "discount_percent": 33,
+      "price_formatted": "¥ 1,005",
       "currency": "JPY",
       "metacritic_score": 77,
       "platforms": {
@@ -2716,7 +2716,7 @@
         "LGBTQ+",
         "Choices Matter"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "サイバーパンクバーテンダーADV"
     },
@@ -2759,9 +2759,9 @@
       "release_date": "2023年7月31日",
       "is_free": false,
       "price_initial": 150000,
-      "price_final": 150000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 1,500",
+      "price_final": 105000,
+      "discount_percent": 30,
+      "price_formatted": "¥ 1,050",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -2820,7 +2820,7 @@
         "Relaxing",
         "Futuristic"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "ファミレスADV"
     },
@@ -2867,9 +2867,9 @@
       "release_date": "2022年11月2日",
       "is_free": false,
       "price_initial": 70000,
-      "price_final": 70000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 700",
+      "price_final": 38500,
+      "discount_percent": 45,
+      "price_formatted": "¥ 385",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -2913,7 +2913,7 @@
         }
       ],
       "demo_appid": 1905120,
-      "recommendations_total": 14868,
+      "recommendations_total": 14870,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -2941,7 +2941,7 @@
         "Mystery",
         "Point & Click"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "協力型パズルADV"
     },
@@ -2986,9 +2986,9 @@
       "release_date": "2026年2月5日",
       "is_free": false,
       "price_initial": 47000,
-      "price_final": 47000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 470",
+      "price_final": 37600,
+      "discount_percent": 20,
+      "price_formatted": "¥ 376",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -3041,7 +3041,7 @@
         "2D",
         "Singleplayer"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": true,
       "article_title": "ギルド探求団へようこそ！ - やるのだ、いますぐ",
       "comment": "推理パズル"
@@ -3091,9 +3091,9 @@
       "release_date": "2020年8月6日",
       "is_free": false,
       "price_initial": 132000,
-      "price_final": 132000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 1,320",
+      "price_final": 79200,
+      "discount_percent": 40,
+      "price_formatted": "¥ 792",
       "currency": "JPY",
       "metacritic_score": 89,
       "platforms": {
@@ -3125,7 +3125,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 24436,
+      "recommendations_total": 24438,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -3152,7 +3152,7 @@
         "Comedy",
         "Casual"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "メタパズルADV"
     },
@@ -3192,9 +3192,9 @@
       "release_date": "2024年2月22日",
       "is_free": false,
       "price_initial": 47000,
-      "price_final": 47000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 470",
+      "price_final": 37600,
+      "discount_percent": 20,
+      "price_formatted": "¥ 376",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -3220,7 +3220,7 @@
         }
       ],
       "demo_appid": 2567270,
-      "recommendations_total": 582,
+      "recommendations_total": 583,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -3248,7 +3248,7 @@
         "Indie",
         "2D"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "論理パズルローグライク"
     },
@@ -3292,9 +3292,9 @@
       "release_date": "2022年4月1日",
       "is_free": false,
       "price_initial": 164000,
-      "price_final": 164000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 1,640",
+      "price_final": 49200,
+      "discount_percent": 70,
+      "price_formatted": "¥ 492",
       "currency": "JPY",
       "metacritic_score": 83,
       "platforms": {
@@ -3354,7 +3354,7 @@
         "Exploration",
         "Comedy"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "メタRPGバグアドベンチャー"
     },
@@ -3407,9 +3407,9 @@
       "release_date": "2025年7月18日",
       "is_free": false,
       "price_initial": 350000,
-      "price_final": 350000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 3,500",
+      "price_final": 280000,
+      "discount_percent": 20,
+      "price_formatted": "¥ 2,800",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -3441,7 +3441,7 @@
         }
       ],
       "demo_appid": 3369090,
-      "recommendations_total": 31488,
+      "recommendations_total": 31490,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -3469,7 +3469,7 @@
         "LGBTQ+",
         "Sexual Content"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "魔法少女×裁判ADV"
     },
@@ -3517,9 +3517,9 @@
       "release_date": "2016年10月27日",
       "is_free": false,
       "price_initial": 439900,
-      "price_final": 439900,
-      "discount_percent": 0,
-      "price_formatted": "¥ 4,399",
+      "price_final": 87900,
+      "discount_percent": 80,
+      "price_formatted": "¥ 879",
       "currency": "JPY",
       "metacritic_score": 74,
       "platforms": {
@@ -3551,7 +3551,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 226547,
+      "recommendations_total": 226601,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -3578,7 +3578,7 @@
         "Moddable",
         "Dragons"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "オープンワールドRPG"
     },
@@ -3619,9 +3619,9 @@
       "release_date": "2006年10月25日",
       "is_free": false,
       "price_initial": 198000,
-      "price_final": 198000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 1,980",
+      "price_final": 39600,
+      "discount_percent": 80,
+      "price_formatted": "¥ 396",
       "currency": "JPY",
       "metacritic_score": 94,
       "platforms": {
@@ -3640,7 +3640,7 @@
       ],
       "movies": [],
       "demo_appid": null,
-      "recommendations_total": 2830,
+      "recommendations_total": 2829,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -3667,7 +3667,7 @@
         "Singleplayer",
         "Moddable"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "ターン制文明シミュレーション"
     },
@@ -3680,8 +3680,8 @@
       "short_description_ja": "今すぐ夢の生活をスタート！可能性に満ちた世界を探検しながら、理想の農場を築きましょう。魔法に、ロマンスに、冒険に。どこか懐かしいこの農場ライフシムRPGでは、これらすべてがあなたを待っています！",
       "short_description_en": "Start your new life! Build the farm of your dreams as you discover a world brimming with possibilities. Magic, romance, and adventure all await you in this nostalgic farming / life sim RPG!",
       "short_description": "今すぐ夢の生活をスタート！可能性に満ちた世界を探検しながら、理想の農場を築きましょう。魔法に、ロマンスに、冒険に。どこか懐かしいこの農場ライフシムRPGでは、これらすべてがあなたを待っています！",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/f65314989c7779a45a674bcc950092eed32c0b0f/header.jpg?t=1797351311",
-      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/9b112d1eec7cda592c2c96b50f66421f80cde937/capsule_231x87.jpg?t=1797351311",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/f65314989c7779a45a674bcc950092eed32c0b0f/header.jpg?t=1797539410",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/9b112d1eec7cda592c2c96b50f66421f80cde937/capsule_231x87.jpg?t=1797539410",
       "developers": [
         "NPC Studio"
       ],
@@ -3717,9 +3717,9 @@
       "release_date": "2026年8月5日",
       "is_free": false,
       "price_initial": 160000,
-      "price_final": 160000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 1,600",
+      "price_final": 128000,
+      "discount_percent": 20,
+      "price_formatted": "¥ 1,280",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -3730,11 +3730,11 @@
       "supported_languages": "英語",
       "website": "https://fieldsofmistria.com",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/da8367fe734a77cc4d400199a9661eeea84170b1/ss_da8367fe734a77cc4d400199a9661eeea84170b1.1920x1080.jpg?t=1797351311",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/9933944638583f30c37fc4a51977de639f86624c/ss_9933944638583f30c37fc4a51977de639f86624c.1920x1080.jpg?t=1797351311",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/72a83ad1fd494bca5a01d876137f545d562ee735/ss_72a83ad1fd494bca5a01d876137f545d562ee735.1920x1080.jpg?t=1797351311",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/72b3122d8f42afe7359eeac6cef959cf03caabcf/ss_72b3122d8f42afe7359eeac6cef959cf03caabcf.1920x1080.jpg?t=1797351311",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/54ee7238977f0c2b75a075916a6f7cf396eabe8a/ss_54ee7238977f0c2b75a075916a6f7cf396eabe8a.1920x1080.jpg?t=1797351311"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/da8367fe734a77cc4d400199a9661eeea84170b1/ss_da8367fe734a77cc4d400199a9661eeea84170b1.1920x1080.jpg?t=1797539410",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/9933944638583f30c37fc4a51977de639f86624c/ss_9933944638583f30c37fc4a51977de639f86624c.1920x1080.jpg?t=1797539410",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/72a83ad1fd494bca5a01d876137f545d562ee735/ss_72a83ad1fd494bca5a01d876137f545d562ee735.1920x1080.jpg?t=1797539410",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/72b3122d8f42afe7359eeac6cef959cf03caabcf/ss_72b3122d8f42afe7359eeac6cef959cf03caabcf.1920x1080.jpg?t=1797539410",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/a3b1416dc3b0152fa31b359fc492316b5c331c5b/ss_a3b1416dc3b0152fa31b359fc492316b5c331c5b.1920x1080.jpg?t=1797539410"
       ],
       "movies": [
         {
@@ -3745,7 +3745,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 38038,
+      "recommendations_total": 38051,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -3772,7 +3772,7 @@
         "Cute",
         "Simulation"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "農場シミュレーションRPG"
     },
@@ -3826,9 +3826,9 @@
       "release_date": "2025年4月30日",
       "is_free": false,
       "price_initial": 138000,
-      "price_final": 138000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 1,380",
+      "price_final": 82800,
+      "discount_percent": 40,
+      "price_formatted": "¥ 828",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -3905,7 +3905,7 @@
         "Sandbox",
         "Decorating"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "tool": true,
       "comment": "アバター集中タイマー"
@@ -3957,9 +3957,9 @@
       "release_date": "2016年1月19日",
       "is_free": false,
       "price_initial": 290000,
-      "price_final": 290000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 2,900",
+      "price_final": 43500,
+      "discount_percent": 85,
+      "price_formatted": "¥ 435",
       "currency": "JPY",
       "metacritic_score": 84,
       "platforms": {
@@ -3997,7 +3997,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 143204,
+      "recommendations_total": 143215,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -4024,7 +4024,7 @@
         "Difficult",
         "Turn-Based"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "ゴシックダンジョンRPG"
     },
@@ -4073,9 +4073,9 @@
       "release_date": "2015年11月9日",
       "is_free": false,
       "price_initial": 224600,
-      "price_final": 224600,
-      "discount_percent": 0,
-      "price_formatted": "¥ 2,246",
+      "price_final": 56100,
+      "discount_percent": 75,
+      "price_formatted": "¥ 561",
       "currency": "JPY",
       "metacritic_score": 84,
       "platforms": {
@@ -4149,7 +4149,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 293292,
+      "recommendations_total": 293307,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -4176,7 +4176,7 @@
         "Atmospheric",
         "Shooter"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "ポストアポカリプスRPG"
     },
@@ -4247,9 +4247,9 @@
       "release_date": "2009年11月16日",
       "is_free": false,
       "price_initial": 140000,
-      "price_final": 140000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 1,400",
+      "price_final": 28000,
+      "discount_percent": 80,
+      "price_formatted": "¥ 280",
       "currency": "JPY",
       "metacritic_score": 89,
       "platforms": {
@@ -4287,7 +4287,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 830039,
+      "recommendations_total": 830118,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -4316,7 +4316,7 @@
         "Action",
         "Survival"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "Co-opゾンビFPS"
     },
@@ -4365,9 +4365,9 @@
       "release_date": "2020年12月25日",
       "is_free": false,
       "price_initial": 198000,
-      "price_final": 198000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 1,980",
+      "price_final": 138600,
+      "discount_percent": 30,
+      "price_formatted": "¥ 1,386",
       "currency": "JPY",
       "metacritic_score": 88,
       "platforms": {
@@ -4405,7 +4405,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 80886,
+      "recommendations_total": 80899,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -4432,7 +4432,7 @@
         "Multiple Endings",
         "Hand-drawn"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "心理ホラーRPG"
     },
@@ -4509,7 +4509,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 60545,
+      "recommendations_total": 60590,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -4536,7 +4536,7 @@
         "Puzzle",
         "Singleplayer"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "メタナラティブADV"
     },
@@ -4597,9 +4597,9 @@
       "release_date": "2021年3月23日",
       "is_free": false,
       "price_initial": 410000,
-      "price_final": 410000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 4,100",
+      "price_final": 102500,
+      "discount_percent": 75,
+      "price_formatted": "¥ 1,025",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -4643,7 +4643,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 6018,
+      "recommendations_total": 6020,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -4671,7 +4671,7 @@
         "Simulation",
         "Local Multiplayer"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "協力クッキングアクション"
     },
@@ -4729,9 +4729,9 @@
       "release_date": "2007年10月10日",
       "is_free": false,
       "price_initial": 140000,
-      "price_final": 140000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 1,400",
+      "price_final": 28000,
+      "discount_percent": 80,
+      "price_formatted": "¥ 280",
       "currency": "JPY",
       "metacritic_score": 90,
       "platforms": {
@@ -4757,7 +4757,7 @@
         }
       ],
       "demo_appid": 410,
-      "recommendations_total": 176243,
+      "recommendations_total": 176264,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -4785,7 +4785,7 @@
         "Comedy",
         "Female Protagonist"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "ポータルパズルFPS"
     },
@@ -4857,9 +4857,9 @@
       "release_date": "2011年4月18日",
       "is_free": false,
       "price_initial": 140000,
-      "price_final": 140000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 1,400",
+      "price_final": 28000,
+      "discount_percent": 80,
+      "price_formatted": "¥ 280",
       "currency": "JPY",
       "metacritic_score": 95,
       "platforms": {
@@ -4981,7 +4981,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 394119,
+      "recommendations_total": 394146,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -5009,7 +5009,7 @@
         "Puzzle Platformer",
         "Funny"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "ポータルパズルFPS"
     },
@@ -5061,9 +5061,9 @@
       "release_date": "2019年4月11日",
       "is_free": false,
       "price_initial": 198000,
-      "price_final": 198000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 1,980",
+      "price_final": 49500,
+      "discount_percent": 75,
+      "price_formatted": "¥ 495",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -5134,7 +5134,7 @@
         "Relaxing",
         "Building"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "ボクセル農場シミュレーション"
     },
@@ -5201,9 +5201,9 @@
       "release_date": "2020年9月23日",
       "is_free": false,
       "price_initial": 280000,
-      "price_final": 280000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 2,800",
+      "price_final": 42000,
+      "discount_percent": 85,
+      "price_formatted": "¥ 420",
       "currency": "JPY",
       "metacritic_score": 77,
       "platforms": {
@@ -5235,7 +5235,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 13887,
+      "recommendations_total": 13885,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -5264,7 +5264,7 @@
         "Local Multiplayer",
         "Action"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "協力線路敷設アクション"
     },
@@ -5313,9 +5313,9 @@
       "release_date": "2025年2月3日",
       "is_free": false,
       "price_initial": 152000,
-      "price_final": 152000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 1,520",
+      "price_final": 121600,
+      "discount_percent": 20,
+      "price_formatted": "¥ 1,216",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -5368,7 +5368,7 @@
         "Post-apocalyptic",
         "Agriculture"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "終末レストランADV"
     },
@@ -5419,9 +5419,9 @@
       "release_date": "2023年1月15日",
       "is_free": false,
       "price_initial": 128000,
-      "price_final": 128000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 1,280",
+      "price_final": 51200,
+      "discount_percent": 60,
+      "price_formatted": "¥ 512",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -5474,7 +5474,7 @@
         "City Builder",
         "2D"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "ハンバーガー経営シミュレーション"
     },
@@ -5544,9 +5544,9 @@
       "release_date": "2023年8月3日",
       "is_free": false,
       "price_initial": 849900,
-      "price_final": 849900,
-      "discount_percent": 0,
-      "price_formatted": "¥ 8,499",
+      "price_final": 552400,
+      "discount_percent": 35,
+      "price_formatted": "¥ 5,524",
       "currency": "JPY",
       "metacritic_score": 96,
       "platforms": {
@@ -5602,7 +5602,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 771713,
+      "recommendations_total": 771804,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -5629,7 +5629,7 @@
         "CRPG",
         "Fantasy"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "大型RPG"
     },
@@ -5677,9 +5677,9 @@
       "release_date": "2023年1月12日",
       "is_free": false,
       "price_initial": 198000,
-      "price_final": 198000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 1,980",
+      "price_final": 99000,
+      "discount_percent": 50,
+      "price_formatted": "¥ 990",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -5732,7 +5732,7 @@
         "Life Sim",
         "Sandbox"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "竜の背中で村運営シミュレーション"
     },
@@ -5841,7 +5841,7 @@
         }
       ],
       "demo_appid": 452280,
-      "recommendations_total": 198711,
+      "recommendations_total": 198738,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -5869,7 +5869,7 @@
         "Multiplayer",
         "Survival"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "工場自動化シミュレーション"
     },
@@ -5961,7 +5961,7 @@
         "Lore-Rich",
         "Story Rich"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "謎解きADV"
     },
@@ -6064,7 +6064,7 @@
         "Dark Humor",
         "Walking Simulator"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "フリーゲーム"
     },
@@ -6162,7 +6162,7 @@
         "Dark Comedy",
         "Dystopian "
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "わんわんフリーゲーム"
     },
@@ -6285,7 +6285,7 @@
         "Character Customization",
         "Casual"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "デスクトップ猫"
     },
@@ -6329,9 +6329,9 @@
       "release_date": "2016年2月22日",
       "is_free": false,
       "price_initial": 260000,
-      "price_final": 260000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 2,600",
+      "price_final": 182000,
+      "discount_percent": 30,
+      "price_formatted": "¥ 1,820",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -6363,7 +6363,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 21863,
+      "recommendations_total": 21871,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -6390,7 +6390,7 @@
         "2D",
         "Indie"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "tool": true,
       "comment": "ドット絵エディタ"
@@ -6444,9 +6444,9 @@
       "release_date": "2020年8月27日",
       "is_free": false,
       "price_initial": 877800,
-      "price_final": 877800,
-      "discount_percent": 0,
-      "price_formatted": "¥ 8,778",
+      "price_final": 342300,
+      "discount_percent": 61,
+      "price_formatted": "¥ 3,423",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -6511,7 +6511,7 @@
         "Party-Based RPG",
         "Top-Down"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "tool": true,
       "comment": "RPG制作ツール"
@@ -6566,9 +6566,9 @@
       "release_date": "2017年1月19日",
       "is_free": false,
       "price_initial": 870000,
-      "price_final": 870000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 8,700",
+      "price_final": 174000,
+      "discount_percent": 80,
+      "price_formatted": "¥ 1,740",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -6621,7 +6621,7 @@
         "2D",
         "Singleplayer"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "tool": true,
       "comment": "RPG制作ツール"
@@ -6671,9 +6671,9 @@
       "release_date": "2025年3月30日",
       "is_free": false,
       "price_initial": 49000,
-      "price_final": 49000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 490",
+      "price_final": 24500,
+      "discount_percent": 50,
+      "price_formatted": "¥ 245",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -6699,7 +6699,7 @@
         }
       ],
       "demo_appid": 3550820,
-      "recommendations_total": 3967,
+      "recommendations_total": 3966,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -6726,7 +6726,7 @@
         "Relaxing",
         "Indie"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "tool": true,
       "comment": "Lo-Fiデスクトップカスタマイズ"
@@ -6805,7 +6805,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 1229,
+      "recommendations_total": 1231,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -6832,7 +6832,7 @@
         "Utilities",
         "Software"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "tool": true,
       "comment": "表情アニメーション作成"
@@ -6846,8 +6846,8 @@
       "short_description_ja": "プログラミング不要！誰でもRPGが作れるツール！ 『RPG Developer Bakin』は、プログラミングの知識がなくても、さまざまなタイプのRPGをはじめ、アドベンチャーゲームやアクションゲームなどを気軽に作れるツールです。",
       "short_description_en": "Zero programming required! A tool for anyone to create RPGs! &quot;RPG Developer Bakin&quot; is a tool that makes it easy to create various types of RPGs, adventure games and action games without any programming knowledge.",
       "short_description": "プログラミング不要！誰でもRPGが作れるツール！ 『RPG Developer Bakin』は、プログラミングの知識がなくても、さまざまなタイプのRPGをはじめ、アドベンチャーゲームやアクションゲームなどを気軽に作れるツールです。",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1036640/header.jpg?t=1796717026",
-      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1036640/capsule_231x87_japanese.jpg?t=1796717026",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1036640/header.jpg?t=1797495123",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1036640/capsule_231x87_japanese.jpg?t=1797495123",
       "developers": [
         "SmileBoom Co.Ltd."
       ],
@@ -6885,11 +6885,11 @@
       "supported_languages": "英語, 日本語, 中国語（簡体字）, 中国語（繁体字）",
       "website": "https://rpgbakin.com/",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1036640/ss_ab334f48af58445858e1a00d83fad50d20bca9ec.1920x1080.jpg?t=1796717026",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1036640/ss_fb8b8e08cd7a4a08addac44552128e1309443e00.1920x1080.jpg?t=1796717026",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1036640/ss_0983a48f4172061c7feb9ee6a32bace2b299a318.1920x1080.jpg?t=1796717026",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1036640/ss_10d8db0bd626583f66c14edba8d8b7a5eed56498.1920x1080.jpg?t=1796717026",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1036640/ss_b21c7d4f4aa210d4bcb3b5eed9ec4c6ee2670a7b.1920x1080.jpg?t=1796717026"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1036640/ss_ab334f48af58445858e1a00d83fad50d20bca9ec.1920x1080.jpg?t=1797495123",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1036640/ss_fb8b8e08cd7a4a08addac44552128e1309443e00.1920x1080.jpg?t=1797495123",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1036640/ss_0983a48f4172061c7feb9ee6a32bace2b299a318.1920x1080.jpg?t=1797495123",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1036640/ss_10d8db0bd626583f66c14edba8d8b7a5eed56498.1920x1080.jpg?t=1797495123",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1036640/ss_b21c7d4f4aa210d4bcb3b5eed9ec4c6ee2670a7b.1920x1080.jpg?t=1797495123"
       ],
       "movies": [
         {
@@ -6937,7 +6937,7 @@
         "Anime",
         "Singleplayer"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "tool": true,
       "comment": "3D RPG制作ツール"
@@ -7031,7 +7031,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 36513,
+      "recommendations_total": 36538,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -7058,7 +7058,7 @@
         "Singleplayer",
         "Crime"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "法廷バトルADV"
     },
@@ -7174,7 +7174,7 @@
         "3D",
         "Story Rich"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "明治時代の法廷バトルADV"
     },
@@ -7221,9 +7221,9 @@
       "release_date": "2016年2月18日",
       "is_free": false,
       "price_initial": 213800,
-      "price_final": 213800,
-      "discount_percent": 0,
-      "price_formatted": "¥ 2,138",
+      "price_final": 21300,
+      "discount_percent": 90,
+      "price_formatted": "¥ 213",
       "currency": "JPY",
       "metacritic_score": 82,
       "platforms": {
@@ -7255,7 +7255,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 38220,
+      "recommendations_total": 38232,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -7282,7 +7282,7 @@
         "Singleplayer",
         "Psychological Horror"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "学級裁判デスゲームADV"
     },
@@ -7329,9 +7329,9 @@
       "release_date": "2016年4月18日",
       "is_free": false,
       "price_initial": 213800,
-      "price_final": 213800,
-      "discount_percent": 0,
-      "price_formatted": "¥ 2,138",
+      "price_final": 106900,
+      "discount_percent": 50,
+      "price_formatted": "¥ 1,069",
       "currency": "JPY",
       "metacritic_score": 83,
       "platforms": {
@@ -7363,7 +7363,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 31999,
+      "recommendations_total": 32007,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -7390,7 +7390,7 @@
         "Singleplayer",
         "Psychological Horror"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "学級裁判デスゲームADV続編"
     },
@@ -7437,9 +7437,9 @@
       "release_date": "2017年9月25日",
       "is_free": false,
       "price_initial": 419000,
-      "price_final": 419000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 4,190",
+      "price_final": 125700,
+      "discount_percent": 70,
+      "price_formatted": "¥ 1,257",
       "currency": "JPY",
       "metacritic_score": 80,
       "platforms": {
@@ -7465,7 +7465,7 @@
         }
       ],
       "demo_appid": 589120,
-      "recommendations_total": 22701,
+      "recommendations_total": 22707,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -7492,7 +7492,7 @@
         "Great Soundtrack",
         "Singleplayer"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "学級裁判デスゲームADV完結編"
     },
@@ -7572,7 +7572,7 @@
         }
       ],
       "demo_appid": 1971230,
-      "recommendations_total": 6664,
+      "recommendations_total": 6670,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -7599,7 +7599,7 @@
         "Singleplayer",
         "Visual Novel"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "死者の魂で運命を変えるADV"
     },
@@ -7645,9 +7645,9 @@
       "release_date": "2018年10月18日",
       "is_free": false,
       "price_initial": 230000,
-      "price_final": 230000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 2,300",
+      "price_final": 154100,
+      "discount_percent": 33,
+      "price_formatted": "¥ 1,541",
       "currency": "JPY",
       "metacritic_score": 89,
       "platforms": {
@@ -7673,7 +7673,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 33200,
+      "recommendations_total": 33203,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -7700,7 +7700,7 @@
         "Indie",
         "Great Soundtrack"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "死因推理ADV"
     },
@@ -7814,7 +7814,7 @@
         "Cute",
         "Isometric"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "七福神マルチエンディングADV"
     },
@@ -7913,7 +7913,7 @@
         "2D",
         "Cute"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "街づくりパズル体験版"
     },
@@ -7974,9 +7974,9 @@
       "release_date": "2023年2月10日",
       "is_free": false,
       "price_initial": 877800,
-      "price_final": 877800,
-      "discount_percent": 0,
-      "price_formatted": "¥ 8,778",
+      "price_final": 87700,
+      "discount_percent": 90,
+      "price_formatted": "¥ 877",
       "currency": "JPY",
       "metacritic_score": 83,
       "platforms": {
@@ -8002,7 +8002,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 281261,
+      "recommendations_total": 281299,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -8029,7 +8029,7 @@
         "Character Customization",
         "Exploration"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "魔法学校オープンワールドRPG"
     },
@@ -8087,9 +8087,9 @@
       "release_date": "2022年12月13日",
       "is_free": false,
       "price_initial": 230000,
-      "price_final": 230000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 2,300",
+      "price_final": 92000,
+      "discount_percent": 60,
+      "price_formatted": "¥ 920",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -8139,7 +8139,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 38617,
+      "recommendations_total": 38614,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -8166,7 +8166,7 @@
         "Indie",
         "2D"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "錬金術シミュレーション"
     },
@@ -8242,7 +8242,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 57486,
+      "recommendations_total": 57487,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -8270,7 +8270,7 @@
         "Indie",
         "Online Co-Op"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "ゆる釣りマルチプレイ"
     },
@@ -8321,9 +8321,9 @@
       "release_date": "2025年4月22日",
       "is_free": false,
       "price_initial": 693000,
-      "price_final": 693000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 6,930",
+      "price_final": 415800,
+      "discount_percent": 40,
+      "price_formatted": "¥ 4,158",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -8349,7 +8349,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 60519,
+      "recommendations_total": 60531,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -8376,7 +8376,7 @@
         "Exploration",
         "First-Person"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "名作オープンワールドRPGリマスター"
     },
@@ -8418,9 +8418,9 @@
       "release_date": "2026年1月15日",
       "is_free": false,
       "price_initial": 120000,
-      "price_final": 120000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 1,200",
+      "price_final": 96000,
+      "discount_percent": 20,
+      "price_formatted": "¥ 960",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -8473,7 +8473,7 @@
         "2D",
         "Solitaire"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "ワンターン制デッキ構築ローグライト"
     },
@@ -8516,9 +8516,9 @@
       "release_date": "2026年2月19日",
       "is_free": false,
       "price_initial": 58000,
-      "price_final": 58000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 580",
+      "price_final": 52200,
+      "discount_percent": 10,
+      "price_formatted": "¥ 522",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -8544,7 +8544,7 @@
         }
       ],
       "demo_appid": 3921080,
-      "recommendations_total": 303,
+      "recommendations_total": 304,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -8571,7 +8571,7 @@
         "Retro",
         "Female Protagonist"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "高難度ダンジョンアクション"
     },
@@ -8617,9 +8617,9 @@
       "release_date": "2022年10月13日",
       "is_free": false,
       "price_initial": 184000,
-      "price_final": 184000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 1,840",
+      "price_final": 82800,
+      "discount_percent": 55,
+      "price_formatted": "¥ 828",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -8663,7 +8663,7 @@
         }
       ],
       "demo_appid": 1678010,
-      "recommendations_total": 10029,
+      "recommendations_total": 10030,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -8690,7 +8690,7 @@
         "Story Rich",
         "2D"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "featured": true,
       "comment": "推理ワード穴埋めミステリー"
@@ -8793,7 +8793,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 66788,
+      "recommendations_total": 66815,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -8820,7 +8820,7 @@
         "RPG",
         "Funny"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "猫ローグライク育成RPG"
     },
@@ -8868,9 +8868,9 @@
       "release_date": "2019年5月6日",
       "is_free": false,
       "price_initial": 80000,
-      "price_final": 80000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 800",
+      "price_final": 40000,
+      "discount_percent": 50,
+      "price_formatted": "¥ 400",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -8921,7 +8921,7 @@
         "Text-Based",
         "Story Rich"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "捜査資料を読む法廷ミステリー"
     },
@@ -9036,7 +9036,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 23724,
+      "recommendations_total": 23726,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -9065,7 +9065,7 @@
         "Difficult",
         "Female Protagonist"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "リズムで潜るローグライク"
     },
@@ -9131,9 +9131,9 @@
       "release_date": "2025年12月6日",
       "is_free": false,
       "price_initial": 230000,
-      "price_final": 230000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 2,300",
+      "price_final": 172500,
+      "discount_percent": 25,
+      "price_formatted": "¥ 1,725",
       "currency": "JPY",
       "metacritic_score": 89,
       "platforms": {
@@ -9171,7 +9171,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 25958,
+      "recommendations_total": 25960,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -9199,7 +9199,7 @@
         "Local Co-Op",
         "Singleplayer"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "1ボタン心拍リズムアクション"
     },
@@ -9240,9 +9240,9 @@
       "release_date": "2024年4月29日",
       "is_free": false,
       "price_initial": 218000,
-      "price_final": 218000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 2,180",
+      "price_final": 124200,
+      "discount_percent": 43,
+      "price_formatted": "¥ 1,242",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -9295,7 +9295,7 @@
         "Collectathon",
         "Story Rich"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": true,
       "article_title": "［DE:］Fanastasis - 隠し通路の数は、君が思っている２０倍はある",
       "comment": "隠し通路だらけの探索RPG"
@@ -9355,9 +9355,9 @@
       "release_date": "2011年11月22日",
       "is_free": false,
       "price_initial": 148000,
-      "price_final": 148000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 1,480",
+      "price_final": 48800,
+      "discount_percent": 67,
+      "price_formatted": "¥ 488",
       "currency": "JPY",
       "metacritic_score": 83,
       "platforms": {
@@ -9383,7 +9383,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 5306,
+      "recommendations_total": 5307,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -9411,7 +9411,7 @@
         "Cute",
         "Story Rich"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "探索2Dアクションの名作"
     },
@@ -9468,9 +9468,9 @@
       "release_date": "2024年8月27日",
       "is_free": false,
       "price_initial": 230000,
-      "price_final": 230000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 2,300",
+      "price_final": 138000,
+      "discount_percent": 40,
+      "price_formatted": "¥ 1,380",
       "currency": "JPY",
       "metacritic_score": 86,
       "platforms": {
@@ -9508,7 +9508,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 52129,
+      "recommendations_total": 52137,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -9536,7 +9536,7 @@
         "Crafting",
         "Co-op"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "協力型採掘サンドボックス"
     },
@@ -9586,9 +9586,9 @@
       "release_date": "2026年9月1日",
       "is_free": false,
       "price_initial": 50000,
-      "price_final": 50000,
-      "discount_percent": 0,
-      "price_formatted": "¥ 500",
+      "price_final": 40000,
+      "discount_percent": 20,
+      "price_formatted": "¥ 400",
       "currency": "JPY",
       "metacritic_score": null,
       "platforms": {
@@ -9614,7 +9614,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 2848,
+      "recommendations_total": 2856,
       "total_reviews": 0,
       "total_positive": 0,
       "total_negative": 0,
@@ -9641,7 +9641,7 @@
         "Investigation",
         "2D"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "死因特定ミステリー"
     },
@@ -9742,7 +9742,7 @@
         "Cats",
         "Singleplayer"
       ],
-      "fetched_at": "2026-12-17T09:25:23.041530+09:00",
+      "fetched_at": "2026-12-18T07:19:58.591780+09:00",
       "has_article": false,
       "comment": "猫を呼び出すアドベンチャー"
     }

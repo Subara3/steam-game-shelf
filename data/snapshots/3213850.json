@@ -48,9 +48,9 @@
   "release_date": "2025年4月30日",
   "is_free": false,
   "price_initial": 138000,
-  "price_final": 138000,
-  "discount_percent": 0,
-  "price_formatted": "¥ 1,380",
+  "price_final": 82800,
+  "discount_percent": 40,
+  "price_formatted": "¥ 828",
   "currency": "JPY",
   "metacritic_score": null,
   "platforms": {
@@ -127,5 +127,5 @@
     "Sandbox",
     "Decorating"
   ],
-  "fetched_at": "2026-12-17T09:25:23.041530+09:00"
+  "fetched_at": "2026-12-18T07:19:58.591780+09:00"
 }

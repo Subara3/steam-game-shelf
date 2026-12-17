@@ -41,9 +41,9 @@
   "release_date": "2022年11月2日",
   "is_free": false,
   "price_initial": 70000,
-  "price_final": 70000,
-  "discount_percent": 0,
-  "price_formatted": "¥ 700",
+  "price_final": 38500,
+  "discount_percent": 45,
+  "price_formatted": "¥ 385",
   "currency": "JPY",
   "metacritic_score": null,
   "platforms": {
@@ -87,7 +87,7 @@
     }
   ],
   "demo_appid": 1905120,
-  "recommendations_total": 14868,
+  "recommendations_total": 14870,
   "total_reviews": 0,
   "total_positive": 0,
   "total_negative": 0,
@@ -115,5 +115,5 @@
     "Mystery",
     "Point & Click"
   ],
-  "fetched_at": "2026-12-17T09:25:23.041530+09:00"
+  "fetched_at": "2026-12-18T07:19:58.591780+09:00"
 }

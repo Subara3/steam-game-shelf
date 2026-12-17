@@ -53,9 +53,9 @@
   "release_date": "2011年11月22日",
   "is_free": false,
   "price_initial": 148000,
-  "price_final": 148000,
-  "discount_percent": 0,
-  "price_formatted": "¥ 1,480",
+  "price_final": 48800,
+  "discount_percent": 67,
+  "price_formatted": "¥ 488",
   "currency": "JPY",
   "metacritic_score": 83,
   "platforms": {
@@ -81,7 +81,7 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 5306,
+  "recommendations_total": 5307,
   "total_reviews": 0,
   "total_positive": 0,
   "total_negative": 0,
@@ -109,5 +109,5 @@
     "Cute",
     "Story Rich"
   ],
-  "fetched_at": "2026-12-17T09:25:23.041530+09:00"
+  "fetched_at": "2026-12-18T07:19:58.591780+09:00"
 }

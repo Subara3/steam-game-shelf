@@ -44,9 +44,9 @@
   "release_date": "2026年9月1日",
   "is_free": false,
   "price_initial": 50000,
-  "price_final": 50000,
-  "discount_percent": 0,
-  "price_formatted": "¥ 500",
+  "price_final": 40000,
+  "discount_percent": 20,
+  "price_formatted": "¥ 400",
   "currency": "JPY",
   "metacritic_score": null,
   "platforms": {
@@ -72,7 +72,7 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 2848,
+  "recommendations_total": 2856,
   "total_reviews": 0,
   "total_positive": 0,
   "total_negative": 0,
@@ -99,5 +99,5 @@
     "Investigation",
     "2D"
   ],
-  "fetched_at": "2026-12-17T09:25:23.041530+09:00"
+  "fetched_at": "2026-12-18T07:19:58.591780+09:00"
 }

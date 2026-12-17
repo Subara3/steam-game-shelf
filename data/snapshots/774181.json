@@ -60,9 +60,9 @@
   "release_date": "2025年12月6日",
   "is_free": false,
   "price_initial": 230000,
-  "price_final": 230000,
-  "discount_percent": 0,
-  "price_formatted": "¥ 2,300",
+  "price_final": 172500,
+  "discount_percent": 25,
+  "price_formatted": "¥ 1,725",
   "currency": "JPY",
   "metacritic_score": 89,
   "platforms": {
@@ -100,7 +100,7 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 25958,
+  "recommendations_total": 25960,
   "total_reviews": 0,
   "total_positive": 0,
   "total_negative": 0,
@@ -128,5 +128,5 @@
     "Local Co-Op",
     "Singleplayer"
   ],
-  "fetched_at": "2026-12-17T09:25:23.041530+09:00"
+  "fetched_at": "2026-12-18T07:19:58.591780+09:00"
 }

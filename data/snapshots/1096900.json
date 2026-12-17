@@ -47,9 +47,9 @@
   "release_date": "2020年8月27日",
   "is_free": false,
   "price_initial": 877800,
-  "price_final": 877800,
-  "discount_percent": 0,
-  "price_formatted": "¥ 8,778",
+  "price_final": 342300,
+  "discount_percent": 61,
+  "price_formatted": "¥ 3,423",
   "currency": "JPY",
   "metacritic_score": null,
   "platforms": {
@@ -114,5 +114,5 @@
     "Party-Based RPG",
     "Top-Down"
   ],
-  "fetched_at": "2026-12-17T09:25:23.041530+09:00"
+  "fetched_at": "2026-12-18T07:19:58.591780+09:00"
 }

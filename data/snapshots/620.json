@@ -66,9 +66,9 @@
   "release_date": "2011年4月18日",
   "is_free": false,
   "price_initial": 140000,
-  "price_final": 140000,
-  "discount_percent": 0,
-  "price_formatted": "¥ 1,400",
+  "price_final": 28000,
+  "discount_percent": 80,
+  "price_formatted": "¥ 280",
   "currency": "JPY",
   "metacritic_score": 95,
   "platforms": {
@@ -190,7 +190,7 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 394119,
+  "recommendations_total": 394146,
   "total_reviews": 0,
   "total_positive": 0,
   "total_negative": 0,
@@ -218,5 +218,5 @@
     "Puzzle Platformer",
     "Funny"
   ],
-  "fetched_at": "2026-12-17T09:25:23.041530+09:00"
+  "fetched_at": "2026-12-18T07:19:58.591780+09:00"
 }
