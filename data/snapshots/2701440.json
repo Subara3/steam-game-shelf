@@ -78,7 +78,7 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 2429,
+  "recommendations_total": 2431,
   "total_reviews": 0,
   "total_positive": 0,
   "total_negative": 0,
@@ -87,9 +87,9 @@
   "recommend": "niche",
   "tags_ja": [
     "アドベンチャー",
-    "RPG",
-    "シミュレーション",
     "ビジュアルノベル",
+    "シミュレーション",
+    "RPG",
     "ミステリー",
     "ホラー",
     "血",
@@ -97,13 +97,13 @@
   ],
   "tags_en": [
     "Adventure",
-    "RPG",
-    "Simulation",
     "Visual Novel",
+    "Simulation",
+    "RPG",
     "Mystery",
     "Horror",
     "Gore",
     "Violent"
   ],
-  "fetched_at": "2026-12-18T07:19:58.591780+09:00"
+  "fetched_at": "2026-12-19T07:14:54.495005+09:00"
 }

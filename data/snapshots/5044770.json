@@ -7,8 +7,8 @@
   "short_description_ja": "デスゲームに参加した全員の死因を特定し、報告書を提出せよ。",
   "short_description_en": "Investigate how each participant in a death game passed away, and report the details.",
   "short_description": "デスゲームに参加した全員の死因を特定し、報告書を提出せよ。",
-  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/4ff95c9098db8140c41380056e29b55ab7c5f851/header_japanese.jpg?t=1794816014",
-  "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/fdf7b0e64120e666b77adbbe823e29a6b4f9d078/capsule_231x87_japanese.jpg?t=1794816014",
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/4ff95c9098db8140c41380056e29b55ab7c5f851/header_japanese.jpg?t=1797576406",
+  "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/fdf7b0e64120e666b77adbbe823e29a6b4f9d078/capsule_231x87_japanese.jpg?t=1797576406",
   "developers": [
     "shu3"
   ],
@@ -54,25 +54,25 @@
     "mac": false,
     "linux": false
   },
-  "supported_languages": "日本語, 中国語（簡体字）, 韓国語",
+  "supported_languages": "日本語, 中国語（簡体字）, 韓国語, 英語",
   "website": "https://www.shu3no.site/products/drepo/",
   "screenshots": [
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/e16b5a0d2660043dfc557fd1c8c6d50cb69b9c10/ss_e16b5a0d2660043dfc557fd1c8c6d50cb69b9c10.1920x1080.jpg?t=1794816014",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/1826a6ee82bdebf2d13bcdc72f5d8c9a9b873b14/ss_1826a6ee82bdebf2d13bcdc72f5d8c9a9b873b14.1920x1080.jpg?t=1794816014",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/637f4f476f78076efd1517219af4911ee54bff36/ss_637f4f476f78076efd1517219af4911ee54bff36.1920x1080.jpg?t=1794816014",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/f20565402a0249196bb9937d3447a6751a2d83d3/ss_f20565402a0249196bb9937d3447a6751a2d83d3.1920x1080.jpg?t=1794816014",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/5323831ebb91d4d6f633bd1e80855bbfeae927e9/ss_5323831ebb91d4d6f633bd1e80855bbfeae927e9.1920x1080.jpg?t=1794816014"
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/e16b5a0d2660043dfc557fd1c8c6d50cb69b9c10/ss_e16b5a0d2660043dfc557fd1c8c6d50cb69b9c10.1920x1080.jpg?t=1797576406",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/d2e6afffaec091ee6cbdf2faae939c8683250b20/ss_d2e6afffaec091ee6cbdf2faae939c8683250b20.1920x1080.jpg?t=1797576406",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/637f4f476f78076efd1517219af4911ee54bff36/ss_637f4f476f78076efd1517219af4911ee54bff36.1920x1080.jpg?t=1797576406",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/01d0c7685de9e55aee51d71639f95195a96f7ebf/ss_01d0c7685de9e55aee51d71639f95195a96f7ebf.1920x1080.jpg?t=1797576406",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/f0974bc097556a62902e18742b53f87497973d44/ss_f0974bc097556a62902e18742b53f87497973d44.1920x1080.jpg?t=1797576406"
   ],
   "movies": [
     {
-      "name": "Trailer",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257394784/18f0bf760431210c067f4da40ab744800da138f7/movie_600x337.jpg?t=1786863347",
+      "name": "ゲームトレイラー",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257394784/18f0bf760431210c067f4da40ab744800da138f7/movie_600x337.jpg?t=1797576405",
       "url_480": "",
       "url_max": ""
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 2856,
+  "recommendations_total": 2870,
   "total_reviews": 0,
   "total_positive": 0,
   "total_negative": 0,
@@ -99,5 +99,5 @@
     "Investigation",
     "2D"
   ],
-  "fetched_at": "2026-12-18T07:19:58.591780+09:00"
+  "fetched_at": "2026-12-19T07:14:54.495005+09:00"
 }
