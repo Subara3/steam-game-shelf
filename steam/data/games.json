@@ -112,7 +112,9 @@
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": true,
       "article_title": "Balatro - くらえっ、ファイブカード！",
-      "comment": "ローグライクデッキビルダー"
+      "comment": "ローグライクデッキビルダー",
+      "low_months": 10,
+      "added_order": 0
     },
     {
       "appid": 413150,
@@ -226,7 +228,9 @@
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": true,
       "article_title": "Stardew Valley - 定番ぼくもの系列のゲーム",
-      "comment": "牧場シミュレーション"
+      "comment": "牧場シミュレーション",
+      "low_months": 0,
+      "added_order": 1
     },
     {
       "appid": 2135150,
@@ -348,7 +352,9 @@
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": true,
       "article_title": "Elin - 果てなきローグライクの深淵",
-      "comment": "Elona後継オープンワールドRPG"
+      "comment": "Elona後継オープンワールドRPG",
+      "low_months": 0,
+      "added_order": 2
     },
     {
       "appid": 391540,
@@ -449,7 +455,9 @@
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": true,
       "article_title": "Undertale - こっちを見てくるRPG",
-      "comment": "弾幕RPG"
+      "comment": "弾幕RPG",
+      "low_months": 10,
+      "added_order": 3
     },
     {
       "appid": 568220,
@@ -546,7 +554,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "アブノーマリティ管理シミュレーション"
+      "comment": "アブノーマリティ管理シミュレーション",
+      "low_months": 10,
+      "added_order": 4
     },
     {
       "appid": 266210,
@@ -648,7 +658,9 @@
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": true,
       "article_title": "片道勇者 - ひたすらに、右へ",
-      "comment": "強制横スクロールRPG"
+      "comment": "強制横スクロールRPG",
+      "low_months": 10,
+      "added_order": 5
     },
     {
       "appid": 1256670,
@@ -759,7 +771,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "カードバトルRPG"
+      "comment": "カードバトルRPG",
+      "low_months": 10,
+      "added_order": 6
     },
     {
       "appid": 1404850,
@@ -881,7 +895,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "ローグライクスロット"
+      "comment": "ローグライクスロット",
+      "low_months": 10,
+      "added_order": 7
     },
     {
       "appid": 3314790,
@@ -994,7 +1010,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "ローグライトスロットホラー"
+      "comment": "ローグライトスロットホラー",
+      "low_months": 10,
+      "added_order": 8
     },
     {
       "appid": 294100,
@@ -1105,7 +1123,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "コロニーシミュレーション"
+      "comment": "コロニーシミュレーション",
+      "low_months": 10,
+      "added_order": 9
     },
     {
       "appid": 632470,
@@ -1220,7 +1240,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "テキストアドベンチャーRPG"
+      "comment": "テキストアドベンチャーRPG",
+      "low_months": 10,
+      "added_order": 10
     },
     {
       "appid": 2106840,
@@ -1336,7 +1358,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "本格謎解きホラーADV"
+      "comment": "本格謎解きホラーADV",
+      "low_months": 10,
+      "added_order": 11
     },
     {
       "appid": 2701440,
@@ -1447,7 +1471,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "伊勢志摩舞台の続編ホラーADV"
+      "comment": "伊勢志摩舞台の続編ホラーADV",
+      "low_months": 10,
+      "added_order": 12
     },
     {
       "appid": 1222140,
@@ -1548,7 +1574,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "選択型アドベンチャー"
+      "comment": "選択型アドベンチャー",
+      "low_months": 10,
+      "added_order": 13
     },
     {
       "appid": 1054490,
@@ -1687,7 +1715,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "鳥類テーマのボードゲーム"
+      "comment": "鳥類テーマのボードゲーム",
+      "low_months": 10,
+      "added_order": 14
     },
     {
       "appid": 1599600,
@@ -1803,7 +1833,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "レストラン経営ローグライク"
+      "comment": "レストラン経営ローグライク",
+      "low_months": 0,
+      "added_order": 15
     },
     {
       "appid": 913740,
@@ -1910,7 +1942,9 @@
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": true,
       "article_title": "恐怖の世界 - こわいゲームですか？",
-      "comment": "伊藤潤二風ホラーRPG"
+      "comment": "伊藤潤二風ホラーRPG",
+      "low_months": 0,
+      "added_order": 16
     },
     {
       "appid": 1092790,
@@ -2019,7 +2053,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "カードゲーム×脱出ホラー"
+      "comment": "カードゲーム×脱出ホラー",
+      "low_months": 10,
+      "added_order": 17
     },
     {
       "appid": 239030,
@@ -2123,7 +2159,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "入国審査シミュレーション"
+      "comment": "入国審査シミュレーション",
+      "low_months": 10,
+      "added_order": 18
     },
     {
       "appid": 1669980,
@@ -2238,7 +2276,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "育成シミュレーション"
+      "comment": "育成シミュレーション",
+      "low_months": 10,
+      "added_order": 19
     },
     {
       "appid": 2676840,
@@ -2337,7 +2377,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "推理アドベンチャー"
+      "comment": "推理アドベンチャー",
+      "low_months": 10,
+      "added_order": 20
     },
     {
       "appid": 3117820,
@@ -2489,7 +2531,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "資源管理サバイバルRPG"
+      "comment": "資源管理サバイバルRPG",
+      "low_months": 10,
+      "added_order": 21
     },
     {
       "appid": 1794680,
@@ -2612,7 +2656,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "ローグライクサバイバル"
+      "comment": "ローグライクサバイバル",
+      "low_months": 0,
+      "added_order": 22
     },
     {
       "appid": 447530,
@@ -2718,7 +2764,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "サイバーパンクバーテンダーADV"
+      "comment": "サイバーパンクバーテンダーADV",
+      "low_months": 10,
+      "added_order": 23
     },
     {
       "appid": 2336980,
@@ -2822,7 +2870,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "ファミレスADV"
+      "comment": "ファミレスADV",
+      "low_months": 10,
+      "added_order": 24
     },
     {
       "appid": 1515210,
@@ -2943,7 +2993,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "協力型パズルADV"
+      "comment": "協力型パズルADV",
+      "low_months": 0,
+      "added_order": 25
     },
     {
       "appid": 4327530,
@@ -3044,7 +3096,9 @@
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": true,
       "article_title": "ギルド探求団へようこそ！ - やるのだ、いますぐ",
-      "comment": "推理パズル"
+      "comment": "推理パズル",
+      "low_months": 10,
+      "added_order": 26
     },
     {
       "appid": 1240210,
@@ -3154,7 +3208,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "メタパズルADV"
+      "comment": "メタパズルADV",
+      "low_months": 0,
+      "added_order": 27
     },
     {
       "appid": 2455920,
@@ -3250,7 +3306,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "論理パズルローグライク"
+      "comment": "論理パズルローグライク",
+      "low_months": 10,
+      "added_order": 28
     },
     {
       "appid": 1617030,
@@ -3356,7 +3414,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "メタRPGバグアドベンチャー"
+      "comment": "メタRPGバグアドベンチャー",
+      "low_months": 10,
+      "added_order": 29
     },
     {
       "appid": 3101040,
@@ -3471,7 +3531,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "魔法少女×裁判ADV"
+      "comment": "魔法少女×裁判ADV",
+      "low_months": 10,
+      "added_order": 30
     },
     {
       "appid": 489830,
@@ -3580,7 +3642,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "オープンワールドRPG"
+      "comment": "オープンワールドRPG",
+      "low_months": 0,
+      "added_order": 31
     },
     {
       "appid": 3900,
@@ -3669,7 +3733,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "ターン制文明シミュレーション"
+      "comment": "ターン制文明シミュレーション",
+      "low_months": 10,
+      "added_order": 32
     },
     {
       "appid": 2142790,
@@ -3774,7 +3840,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "農場シミュレーションRPG"
+      "comment": "農場シミュレーションRPG",
+      "low_months": 10,
+      "added_order": 33
     },
     {
       "appid": 3213850,
@@ -3920,7 +3988,9 @@
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
       "tool": true,
-      "comment": "アバター集中タイマー"
+      "comment": "アバター集中タイマー",
+      "low_months": 10,
+      "added_order": 34
     },
     {
       "appid": 262060,
@@ -4038,7 +4108,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "ゴシックダンジョンRPG"
+      "comment": "ゴシックダンジョンRPG",
+      "low_months": 10,
+      "added_order": 35
     },
     {
       "appid": 377160,
@@ -4190,7 +4262,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "ポストアポカリプスRPG"
+      "comment": "ポストアポカリプスRPG",
+      "low_months": 10,
+      "added_order": 36
     },
     {
       "appid": 550,
@@ -4330,7 +4404,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "Co-opゾンビFPS"
+      "comment": "Co-opゾンビFPS",
+      "low_months": 0,
+      "added_order": 37
     },
     {
       "appid": 1150690,
@@ -4446,7 +4522,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "心理ホラーRPG"
+      "comment": "心理ホラーRPG",
+      "low_months": 10,
+      "added_order": 38
     },
     {
       "appid": 420530,
@@ -4550,7 +4628,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "メタナラティブADV"
+      "comment": "メタナラティブADV",
+      "low_months": 10,
+      "added_order": 39
     },
     {
       "appid": 1243830,
@@ -4685,7 +4765,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "協力クッキングアクション"
+      "comment": "協力クッキングアクション",
+      "low_months": 10,
+      "added_order": 40
     },
     {
       "appid": 400,
@@ -4799,7 +4881,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "ポータルパズルFPS"
+      "comment": "ポータルパズルFPS",
+      "low_months": 0,
+      "added_order": 41
     },
     {
       "appid": 620,
@@ -5023,7 +5107,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "ポータルパズルFPS"
+      "comment": "ポータルパズルFPS",
+      "low_months": 0,
+      "added_order": 42
     },
     {
       "appid": 405710,
@@ -5148,7 +5234,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "ボクセル農場シミュレーション"
+      "comment": "ボクセル農場シミュレーション",
+      "low_months": 10,
+      "added_order": 43
     },
     {
       "appid": 1016920,
@@ -5278,7 +5366,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "協力線路敷設アクション"
+      "comment": "協力線路敷設アクション",
+      "low_months": 10,
+      "added_order": 44
     },
     {
       "appid": 1647190,
@@ -5382,7 +5472,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "終末レストランADV"
+      "comment": "終末レストランADV",
+      "low_months": 10,
+      "added_order": 45
     },
     {
       "appid": 1933990,
@@ -5488,7 +5580,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "ハンバーガー経営シミュレーション"
+      "comment": "ハンバーガー経営シミュレーション",
+      "low_months": 10,
+      "added_order": 46
     },
     {
       "appid": 1086940,
@@ -5643,7 +5737,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "大型RPG"
+      "comment": "大型RPG",
+      "low_months": 10,
+      "added_order": 47
     },
     {
       "appid": 1984790,
@@ -5746,7 +5842,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "竜の背中で村運営シミュレーション"
+      "comment": "竜の背中で村運営シミュレーション",
+      "low_months": 10,
+      "added_order": 48
     },
     {
       "appid": 427520,
@@ -5883,7 +5981,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "工場自動化シミュレーション"
+      "comment": "工場自動化シミュレーション",
+      "low_months": 0,
+      "added_order": 49
     },
     {
       "appid": 4371880,
@@ -5975,7 +6075,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "謎解きADV"
+      "comment": "謎解きADV",
+      "low_months": 0,
+      "added_order": 50
     },
     {
       "appid": 2263010,
@@ -6078,7 +6180,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "フリーゲーム"
+      "comment": "フリーゲーム",
+      "low_months": 0,
+      "added_order": 51
     },
     {
       "appid": 2973410,
@@ -6176,7 +6280,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "わんわんフリーゲーム"
+      "comment": "わんわんフリーゲーム",
+      "low_months": 0,
+      "added_order": 52
     },
     {
       "appid": 3419430,
@@ -6299,7 +6405,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "デスクトップ猫"
+      "comment": "デスクトップ猫",
+      "low_months": 0,
+      "added_order": 53
     },
     {
       "appid": 431730,
@@ -6405,7 +6513,9 @@
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
       "tool": true,
-      "comment": "ドット絵エディタ"
+      "comment": "ドット絵エディタ",
+      "low_months": 0,
+      "added_order": 54
     },
     {
       "appid": 1096900,
@@ -6526,7 +6636,9 @@
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
       "tool": true,
-      "comment": "RPG制作ツール"
+      "comment": "RPG制作ツール",
+      "low_months": 10,
+      "added_order": 55
     },
     {
       "appid": 363890,
@@ -6636,7 +6748,9 @@
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
       "tool": true,
-      "comment": "RPG制作ツール"
+      "comment": "RPG制作ツール",
+      "low_months": 0,
+      "added_order": 56
     },
     {
       "appid": 3511030,
@@ -6741,7 +6855,9 @@
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
       "tool": true,
-      "comment": "Lo-Fiデスクトップカスタマイズ"
+      "comment": "Lo-Fiデスクトップカスタマイズ",
+      "low_months": 10,
+      "added_order": 57
     },
     {
       "appid": 4301100,
@@ -6847,7 +6963,9 @@
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
       "tool": true,
-      "comment": "表情アニメーション作成"
+      "comment": "表情アニメーション作成",
+      "low_months": 0,
+      "added_order": 58
     },
     {
       "appid": 1036640,
@@ -6952,7 +7070,9 @@
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
       "tool": true,
-      "comment": "3D RPG制作ツール"
+      "comment": "3D RPG制作ツール",
+      "low_months": 10,
+      "added_order": 59
     },
     {
       "appid": 787480,
@@ -7072,7 +7192,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "法廷バトルADV"
+      "comment": "法廷バトルADV",
+      "low_months": 9,
+      "added_order": 60
     },
     {
       "appid": 1158850,
@@ -7188,7 +7310,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "明治時代の法廷バトルADV"
+      "comment": "明治時代の法廷バトルADV",
+      "low_months": 9,
+      "added_order": 61
     },
     {
       "appid": 413410,
@@ -7296,7 +7420,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "学級裁判デスゲームADV"
+      "comment": "学級裁判デスゲームADV",
+      "low_months": 9,
+      "added_order": 62
     },
     {
       "appid": 413420,
@@ -7404,7 +7530,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "学級裁判デスゲームADV続編"
+      "comment": "学級裁判デスゲームADV続編",
+      "low_months": 0,
+      "added_order": 63
     },
     {
       "appid": 567640,
@@ -7506,7 +7634,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "学級裁判デスゲームADV完結編"
+      "comment": "学級裁判デスゲームADV完結編",
+      "low_months": 0,
+      "added_order": 64
     },
     {
       "appid": 1967430,
@@ -7613,7 +7743,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "死者の魂で運命を変えるADV"
+      "comment": "死者の魂で運命を変えるADV",
+      "low_months": 10,
+      "added_order": 65
     },
     {
       "appid": 653530,
@@ -7714,7 +7846,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "死因推理ADV"
+      "comment": "死因推理ADV",
+      "low_months": 0,
+      "added_order": 66
     },
     {
       "appid": 1695000,
@@ -7828,7 +7962,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "七福神マルチエンディングADV"
+      "comment": "七福神マルチエンディングADV",
+      "low_months": 9,
+      "added_order": 67
     },
     {
       "appid": 4213590,
@@ -7927,7 +8063,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "街づくりパズル体験版"
+      "comment": "街づくりパズル体験版",
+      "low_months": 0,
+      "added_order": 68
     },
     {
       "appid": 990080,
@@ -8043,7 +8181,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "魔法学校オープンワールドRPG"
+      "comment": "魔法学校オープンワールドRPG",
+      "low_months": 9,
+      "added_order": 69
     },
     {
       "appid": 1210320,
@@ -8180,7 +8320,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "錬金術シミュレーション"
+      "comment": "錬金術シミュレーション",
+      "low_months": 9,
+      "added_order": 70
     },
     {
       "appid": 3146520,
@@ -8284,7 +8426,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "ゆる釣りマルチプレイ"
+      "comment": "ゆる釣りマルチプレイ",
+      "low_months": 0,
+      "added_order": 71
     },
     {
       "appid": 2623190,
@@ -8390,7 +8534,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "名作オープンワールドRPGリマスター"
+      "comment": "名作オープンワールドRPGリマスター",
+      "low_months": 9,
+      "added_order": 72
     },
     {
       "appid": 3151270,
@@ -8487,7 +8633,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "ワンターン制デッキ構築ローグライト"
+      "comment": "ワンターン制デッキ構築ローグライト",
+      "low_months": 9,
+      "added_order": 73
     },
     {
       "appid": 3344320,
@@ -8585,7 +8733,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "高難度ダンジョンアクション"
+      "comment": "高難度ダンジョンアクション",
+      "low_months": 9,
+      "added_order": 74
     },
     {
       "appid": 1677770,
@@ -8705,7 +8855,9 @@
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
       "featured": true,
-      "comment": "推理ワード穴埋めミステリー"
+      "comment": "推理ワード穴埋めミステリー",
+      "low_months": 9,
+      "added_order": 75
     },
     {
       "appid": 686060,
@@ -8834,7 +8986,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "猫ローグライク育成RPG"
+      "comment": "猫ローグライク育成RPG",
+      "low_months": 9,
+      "added_order": 76
     },
     {
       "appid": 1013750,
@@ -8935,7 +9089,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "捜査資料を読む法廷ミステリー"
+      "comment": "捜査資料を読む法廷ミステリー",
+      "low_months": 9,
+      "added_order": 77
     },
     {
       "appid": 247080,
@@ -9079,7 +9235,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "リズムで潜るローグライク"
+      "comment": "リズムで潜るローグライク",
+      "low_months": 9,
+      "added_order": 78
     },
     {
       "appid": 774181,
@@ -9213,7 +9371,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "1ボタン心拍リズムアクション"
+      "comment": "1ボタン心拍リズムアクション",
+      "low_months": 9,
+      "added_order": 79
     },
     {
       "appid": 2882080,
@@ -9310,7 +9470,9 @@
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": true,
       "article_title": "［DE:］Fanastasis - 隠し通路の数は、君が思っている２０倍はある",
-      "comment": "隠し通路だらけの探索RPG"
+      "comment": "隠し通路だらけの探索RPG",
+      "low_months": 9,
+      "added_order": 81
     },
     {
       "appid": 200900,
@@ -9425,7 +9587,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "探索2Dアクションの名作"
+      "comment": "探索2Dアクションの名作",
+      "low_months": 0,
+      "added_order": 82
     },
     {
       "appid": 1621690,
@@ -9549,7 +9713,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "協力型採掘サンドボックス"
+      "comment": "協力型採掘サンドボックス",
+      "low_months": 6,
+      "added_order": 83
     },
     {
       "appid": 5044770,
@@ -9654,7 +9820,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "死因特定ミステリー"
+      "comment": "死因特定ミステリー",
+      "low_months": 0,
+      "added_order": 84
     },
     {
       "appid": 3930300,
@@ -9755,7 +9923,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "猫を呼び出すアドベンチャー"
+      "comment": "猫を呼び出すアドベンチャー",
+      "low_months": 0,
+      "added_order": 85
     },
     {
       "appid": 3432860,
@@ -9872,7 +10042,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "認知異常×デスゲーム推理ADV"
+      "comment": "認知異常×デスゲーム推理ADV",
+      "low_months": 0,
+      "added_order": 86
     },
     {
       "appid": 3845070,
@@ -9984,7 +10156,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "証言の嘘を見抜く推理ローグライト"
+      "comment": "証言の嘘を見抜く推理ローグライト",
+      "low_months": 0,
+      "added_order": 87
     },
     {
       "appid": 4150720,
@@ -10099,7 +10273,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "悪魔とロシアンルーレット飲み"
+      "comment": "悪魔とロシアンルーレット飲み",
+      "low_months": 0,
+      "added_order": 88
     },
     {
       "appid": 1859910,
@@ -10220,7 +10396,9 @@
       ],
       "fetched_at": "2026-12-22T23:49:03.686223+09:00",
       "has_article": false,
-      "comment": "武侠アドベンチャーRPG"
+      "comment": "武侠アドベンチャーRPG",
+      "low_months": 0,
+      "added_order": 89
     }
   ]
 }

@@ -12,7 +12,7 @@ function dashboard() {
     selectedGenres: [],
     saleFilter: 'off',
     showOnlyWithArticle: false,
-    sortKey: 'name',
+    sortKey: 'added',
     confirmedAgeApps: {},
     sidebarOpen: false,
     isMobile: window.matchMedia('(max-width: 768px)').matches,
@@ -184,7 +184,9 @@ function dashboard() {
         });
       }
 
-      if (this.saleFilter !== 'off') {
+      if (this.saleFilter === 'low') {
+        result = result.filter(g => g.low_months > 0);
+      } else if (this.saleFilter !== 'off') {
         const minDiscount = { all: 1, sale90: 90, sale80: 80, sale70: 70, sale60: 60, sale50: 50, sale40: 40, sale30: 30, sale20: 20, sale10: 10 }[this.saleFilter] || 1;
         result = result.filter(g => (g.discount_percent || 0) >= minDiscount);
       }
@@ -196,6 +198,8 @@ function dashboard() {
 
       result = [...result].sort((a, b) => {
         switch (this.sortKey) {
+          case 'added':
+            return (b.added_order ?? -1) - (a.added_order ?? -1);
           case 'name':
             return (this.gameName(a)).localeCompare(this.gameName(b), this.lang);
           case 'price_asc':
@@ -230,6 +234,21 @@ function dashboard() {
       this.selectedGenres = [];
       this.saleFilter = 'off';
       this.showOnlyWithArticle = false;
+    },
+
+    lowText(g) {
+      if (!g.low_months) return '';
+      const y = Math.floor(g.low_months / 12);
+      if (this.lang === 'en') return y ? `${y}-year low` : `${g.low_months}-month low`;
+      return y ? `${y}年で最安` : `${g.low_months}か月で最安`;
+    },
+
+    // 広告ブロックなどで広告の読み込み自体が止まっているときは、枠を詰める
+    // （読み込めたが広告が無いときは style.css の data-ad-status="unfilled" で詰める）
+    hideDeadAd(el) {
+      setTimeout(() => {
+        if (!(window.adsbygoogle && window.adsbygoogle.loaded)) el.style.display = 'none';
+      }, 5000);
     },
 
     formatYen(amount) {
