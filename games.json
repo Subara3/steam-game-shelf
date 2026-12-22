@@ -499,8 +499,7 @@
       "slug": "the-case-of-the-golden-idol",
       "comment": "推理ワード穴埋めミステリー",
       "name_ja": "The Case of the Golden Idol",
-      "recommend": "all",
-      "featured": true
+      "recommend": "all"
     },
     {
       "appid": 686060,
@@ -583,7 +582,8 @@
       "slug": "psycho-sleuth",
       "comment": "認知異常×デスゲーム推理ADV",
       "name_ja": "病能探偵",
-      "recommend": "all"
+      "recommend": "all",
+      "featured": true
     },
     {
       "appid": 3845070,

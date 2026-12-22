@@ -335,7 +335,7 @@ def cleanup_orphaned_articles(articles: dict, articles_en: dict | None = None):
         print(f"  計{cleaned}件の孤立記事を削除")
 
 
-LOW_MIN_DAYS = 90  # これより記録の短い作品には「最安」を付けない
+LOW_MIN_DAYS = 92  # これより記録の短い作品には「最安」を付けない
 
 
 def record_low_months(game: dict, records: list[dict]) -> int:
@@ -646,7 +646,7 @@ def build_article_pages(articles: dict, lang: str = "ja", snapshot: dict | None 
         header_class = "article-header has-cover" if ogp_card else "article-header"
 
         html = f"""<!DOCTYPE html>
-<html lang="{html_lang}" data-theme="dark">
+<html lang="{html_lang}" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -654,7 +654,7 @@ def build_article_pages(articles: dict, lang: str = "ja", snapshot: dict | None 
 <meta name="description" content="{desc_text}">{keywords_tag}
 <link rel="canonical" href="{canonical_url}">{hreflang_tags}
 <link rel="sitemap" type="application/xml" href="https://steam.subara3.com/sitemap.xml">
-<meta name="theme-color" content="#0b1015">
+<meta name="theme-color" content="#6ba9f0">
 <link rel="icon" type="image/svg+xml" href="{prefix}favicon.svg">
 <meta property="og:type" content="article">
 <meta property="og:title" content="{title}">
@@ -670,7 +670,7 @@ def build_article_pages(articles: dict, lang: str = "ja", snapshot: dict | None 
 <link rel="preconnect" href="https://cdn.akamai.steamstatic.com" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@400;700;800&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
 <link rel="stylesheet" href="{prefix}style.css?v={BUILD_VER}">
 {json_ld}

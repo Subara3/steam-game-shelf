@@ -58,6 +58,11 @@ function dashboard() {
       return (tags || []).slice(0, 3);
     },
 
+    // 何のゲームかを短く言う行。日本語は games.json の一言、英語は Steam のジャンル
+    gameKind(g) {
+      return (this.lang === 'ja' && g.comment) || this.gameMainGenres(g).slice(0, 3).join(' / ');
+    },
+
     isR18(g) {
       return (g.required_age || 0) >= 18;
     },

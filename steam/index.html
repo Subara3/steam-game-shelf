@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ja" data-theme="dark">
+<html lang="ja" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,7 +9,7 @@
 <link rel="canonical" href="https://steam.subara3.com/">
 <link rel="alternate" hreflang="x-default" href="https://steam.subara3.com/">
 <link rel="sitemap" type="application/xml" href="https://steam.subara3.com/sitemap.xml">
-<meta name="theme-color" content="#0b1015">
+<meta name="theme-color" content="#6ba9f0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <meta property="og:type" content="website">
 <meta property="og:title" content="すばらしきSteamゲームの本棚｜Balatro・Stardew Valleyなどおすすめインディーゲーム">
@@ -30,9 +30,9 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@400;700;800&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
-<link rel="stylesheet" href="style.css?v=202612230037">
+<link rel="stylesheet" href="style.css?v=202612230038">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -65,7 +65,7 @@ if (/(^|\.)subara3\.com$/.test(location.hostname)) {
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7086371722392050"
      crossorigin="anonymous"></script>
-<script src="i18n-data.js?v=202612230037"></script>
+<script src="i18n-data.js?v=202612230038"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3/dist/cdn.min.js"></script>
 </head>
 <body>
@@ -74,18 +74,21 @@ if (/(^|\.)subara3\.com$/.test(location.hostname)) {
 
   <!-- ヘッダー -->
   <header class="site-header">
-    <div class="header-card">
-      <div class="header-top-row">
-        <h1 class="site-title" x-text="t('siteTitle')">すばらしきSteamゲームの本棚</h1>
-        <div class="lang-switch">
-          <button type="button" :class="lang === 'ja' ? 'lang-active' : ''" :aria-pressed="lang === 'ja'" @click="switchLang('ja')">JP</button>
-          <button type="button" :class="lang === 'en' ? 'lang-active' : ''" :aria-pressed="lang === 'en'" @click="switchLang('en')">EN</button>
-        </div>
+    <div class="header-inner">
+      <div class="lang-switch">
+        <button type="button" :class="lang === 'ja' ? 'lang-active' : ''" :aria-pressed="lang === 'ja'" @click="switchLang('ja')">JP</button>
+        <button type="button" :class="lang === 'en' ? 'lang-active' : ''" :aria-pressed="lang === 'en'" @click="switchLang('en')">EN</button>
       </div>
-      <p class="site-description" x-text="t('siteDesc')"></p>
-      <div class="header-meta">
-        <span class="header-badge header-badge-date" x-text="lastUpdate ? `${t('lastUpdate')}: ${lastUpdate}` : t('loading')"></span>
-        <span class="header-badge header-badge-count" x-text="`${t('gameList')}: ${mainGames.length} ${t('titles')}　${t('tools')}: ${toolGames.length} ${t('titles')}`"></span>
+      <div class="header-text">
+        <h1 class="site-title" x-text="t('siteTitle')">すばらしきSteamゲームの本棚</h1>
+        <p class="header-meta">
+          <span x-text="`${t('gameList')}: ${mainGames.length} ${t('titles')}`"></span>
+          <span x-text="lastUpdate ? `${t('lastUpdate')}: ${lastUpdate}` : t('loading')"></span>
+        </p>
+      </div>
+      <div class="header-cast">
+        <img src="img/scala-full.png" alt="Dr.スカラ" width="200" height="200">
+        <img src="img/kotori-full.png" alt="ことり" width="200" height="200">
       </div>
     </div>
   </header>
@@ -112,11 +115,13 @@ if (/(^|\.)subara3\.com$/.test(location.hostname)) {
             </span>
             <span class="recommend-badge" :class="featuredGame.recommend === 'niche' ? 'recommend-niche' : 'recommend-all'" x-text="featuredGame.recommend === 'niche' ? t('recommendNiche') : t('recommendAll')"></span>
             <span class="review-label" x-show="featuredGame.review_score_desc" x-text="reviewText(featuredGame)"></span>
-            <span class="featured-price">
-              <template x-if="featuredGame.discount_percent > 0"><span class="discount-badge" x-text="`-${featuredGame.discount_percent}%`"></span></template>
-              <span class="price-final" :class="featuredGame.discount_percent > 0 ? 'price-sale' : ''" x-text="featuredGame.is_free ? t('free') : formatYen(featuredGame.price_final)"></span>
-            </span>
           </div>
+          <span class="price-row">
+            <template x-if="featuredGame.discount_percent > 0"><span class="discount-badge" x-text="`-${featuredGame.discount_percent}%`"></span></template>
+            <span class="price-final" x-text="featuredGame.is_free ? t('free') : formatYen(featuredGame.price_final)"></span>
+            <template x-if="featuredGame.discount_percent > 0"><span class="price-original" x-text="formatYen(featuredGame.price_initial)"></span></template>
+            <span class="low-stamp" x-show="featuredGame.low_months > 0" x-text="lowText(featuredGame)"></span>
+          </span>
           <span class="featured-cta" x-text="featuredGame.has_article ? t('featuredReadArticle') : t('featuredSteam')"></span>
         </div>
       </a>
@@ -126,22 +131,20 @@ if (/(^|\.)subara3\.com$/.test(location.hostname)) {
   <!-- セール中バナー -->
   <template x-if="onSaleGames.length > 0">
     <section class="sale-banner">
-      <div class="shelf-heading-row">
-        <h2 class="shelf-heading shelf-heading-sale"><span x-text="t('onSale')"></span></h2>
-      </div>
+      <h2 class="shelf-heading" x-text="t('onSale')"></h2>
       <div class="sale-cards">
         <template x-for="g in onSaleGames" :key="g.appid">
           <a :href="`https://store.steampowered.com/app/${g.appid}/`" target="_blank" rel="noopener" class="sale-card">
             <div class="sale-img-wrap">
               <img :src="g.header_image" :alt="gameName(g)" loading="lazy" width="460" height="215">
-              <span class="sale-stamp" x-text="`-${g.discount_percent}%`"></span>
-              <span class="low-stamp" x-show="g.low_months > 0" x-text="lowText(g)"></span>
             </div>
             <div class="sale-info">
               <span class="sale-name" x-text="gameName(g)" :title="gameName(g)"></span>
-              <span class="sale-prices">
-                <span class="price-original" x-text="formatYen(g.price_initial)"></span>
-                <span class="sale-price" x-text="formatYen(g.price_final)"></span>
+              <span class="price-row">
+                <template x-if="g.discount_percent > 0"><span class="discount-badge" x-text="`-${g.discount_percent}%`"></span></template>
+                <span class="price-final" x-text="g.is_free ? t('free') : formatYen(g.price_final)"></span>
+                <template x-if="g.discount_percent > 0"><span class="price-original" x-text="formatYen(g.price_initial)"></span></template>
+                <span class="low-stamp" x-show="g.low_months > 0" x-text="lowText(g)"></span>
               </span>
             </div>
           </a>
@@ -291,7 +294,7 @@ if (/(^|\.)subara3\.com$/.test(location.hostname)) {
                       <p class="age-gate-msg" x-text="t('ageConfirm')"></p>
                       <div class="age-gate-buttons">
                         <button type="button" class="btn-age-yes" @click="confirmAge(g.appid)" x-text="t('ageYes')"></button>
-                        <a :href="`https://store.steampowered.com/app/${g.appid}/`" target="_blank" rel="noopener" class="btn-age-no" x-text="t('viewOnSteam')"></a>
+                        <a :href="`https://store.steampowered.com/app/${g.appid}/`" target="_blank" rel="noopener" x-text="t('viewOnSteam')"></a>
                       </div>
                     </div>
                   </div>
@@ -303,13 +306,21 @@ if (/(^|\.)subara3\.com$/.test(location.hostname)) {
                       <div class="game-img-wrap">
                         <img :src="g.header_image" :alt="gameName(g)" class="game-header-img" loading="lazy" width="460" height="215">
                         <span class="r18-badge" x-show="isR18(g)" x-text="t('ageBadge')"></span>
-                        <span class="card-stamp" x-show="g.discount_percent > 0" x-text="`-${g.discount_percent}%`"></span>
-                        <span class="low-stamp" x-show="g.low_months > 0" x-text="lowText(g)"></span>
                       </div>
                       <div class="game-body">
-                        <p class="game-genre-line" x-text="gameMainGenres(g).slice(0, 3).join(' / ')"></p>
+                        <p class="game-genre-line" x-text="gameKind(g)"></p>
                         <h3 class="game-name" x-text="gameName(g)"></h3>
-                        <p class="game-desc" x-text="gameDesc(g)"></p>
+                        <span class="price-row">
+                          <template x-if="g.discount_percent > 0"><span class="discount-badge" x-text="`-${g.discount_percent}%`"></span></template>
+                          <span class="price-final" x-text="g.is_free ? t('free') : formatYen(g.price_final)"></span>
+                          <template x-if="g.discount_percent > 0"><span class="price-original" x-text="formatYen(g.price_initial)"></span></template>
+                          <span class="low-stamp" x-show="g.low_months > 0" x-text="lowText(g)"></span>
+                        </span>
+                        <p class="game-desc" x-show="gameDesc(g) !== gameKind(g)" x-text="gameDesc(g)"></p>
+                        <div class="game-detail">
+                          <span class="review-label" x-show="g.review_score_desc" x-text="reviewText(g)"></span>
+                          <span class="game-release" x-text="gameRelease(g)"></span>
+                        </div>
                         <div class="recommend-badges">
                           <span class="curator-stamp">
                             <img src="img/scala.png" alt="Dr.スカラ" class="recommend-avatar" x-show="!g.by || g.by === 'scala' || g.by === 'both'">
@@ -318,27 +329,10 @@ if (/(^|\.)subara3\.com$/.test(location.hostname)) {
                           <span class="recommend-badge" :class="g.recommend === 'niche' ? 'recommend-niche' : 'recommend-all'" x-text="g.recommend === 'niche' ? t('recommendNiche') : t('recommendAll')"></span>
                           <span class="recommend-badge recommend-multi" x-show="g.multi" x-text="t('recommendMulti')"></span>
                         </div>
-                        <div class="game-foot">
-                          <span class="game-detail">
-                            <span class="game-release" x-text="gameRelease(g)"></span>
-                            <span class="review-label" x-show="g.review_score_desc" x-text="reviewText(g)"></span>
-                          </span>
-                          <span class="game-price-row">
-                            <template x-if="g.discount_percent > 0">
-                              <span class="price-original" x-text="formatYen(g.price_initial)"></span>
-                            </template>
-                            <span class="price-final" :class="g.discount_percent > 0 ? 'price-sale' : ''" x-text="g.is_free ? t('free') : formatYen(g.price_final)"></span>
-                          </span>
-                        </div>
                       </div>
                     </a>
                     <template x-if="g.has_article">
-                      <a :href="articlePath(g.slug)" class="article-link-bar">
-                        <img src="img/scala.png" alt="" class="article-link-avatar">
-                        <img src="img/kotori.png" alt="" class="article-link-avatar">
-                        <span x-text="t('readArticle')"></span>
-                        <span class="article-link-arrow" aria-hidden="true">&rarr;</span>
-                      </a>
+                      <a :href="articlePath(g.slug)" class="article-link-bar" x-text="t('readArticle')"></a>
                     </template>
                   </div>
                 </template>
@@ -389,7 +383,6 @@ if (/(^|\.)subara3\.com$/.test(location.hostname)) {
             <a :href="`https://store.steampowered.com/app/${g.appid}/`" target="_blank" rel="noopener" class="wishlist-card">
               <img :src="g.header_image" :alt="gameName(g)" class="wishlist-img" loading="lazy" width="460" height="215">
               <div class="wishlist-body">
-                <span class="coming-soon-badge" x-text="t('comingSoonBadge')"></span>
                 <h3 class="wishlist-name" x-text="gameName(g)"></h3>
                 <p class="wishlist-desc" x-text="gameDesc(g)"></p>
               </div>
@@ -405,7 +398,6 @@ if (/(^|\.)subara3\.com$/.test(location.hostname)) {
             <a :href="`https://store.steampowered.com/app/${g.appid}/`" target="_blank" rel="noopener" class="wishlist-card">
               <img :src="g.header_image" :alt="gameName(g)" class="wishlist-img" loading="lazy" width="460" height="215">
               <div class="wishlist-body">
-                <span class="free-badge" x-text="t('freeGamesBadge')"></span>
                 <h3 class="wishlist-name" x-text="gameName(g)"></h3>
                 <p class="wishlist-desc" x-text="gameDesc(g)"></p>
               </div>
@@ -421,15 +413,14 @@ if (/(^|\.)subara3\.com$/.test(location.hostname)) {
             <a :href="`https://store.steampowered.com/app/${g.appid}/`" target="_blank" rel="noopener" class="wishlist-card">
               <img :src="g.header_image" :alt="gameName(g)" class="wishlist-img" loading="lazy" width="460" height="215">
               <div class="wishlist-body">
-                <span class="tool-badge" x-text="t('toolsBadge')"></span>
                 <h3 class="wishlist-name" x-text="gameName(g)"></h3>
                 <p class="wishlist-desc" x-text="gameDesc(g)"></p>
-                <div class="game-price-row">
-                  <template x-if="g.discount_percent > 0">
-                    <span class="discount-badge" x-text="`-${g.discount_percent}%`"></span>
-                  </template>
-                  <span class="price-final" :class="g.discount_percent > 0 ? 'price-sale' : ''" x-text="g.is_free ? t('free') : formatYen(g.price_final)"></span>
-                </div>
+                <span class="price-row">
+                  <template x-if="g.discount_percent > 0"><span class="discount-badge" x-text="`-${g.discount_percent}%`"></span></template>
+                  <span class="price-final" x-text="g.is_free ? t('free') : formatYen(g.price_final)"></span>
+                  <template x-if="g.discount_percent > 0"><span class="price-original" x-text="formatYen(g.price_initial)"></span></template>
+                  <span class="low-stamp" x-show="g.low_months > 0" x-text="lowText(g)"></span>
+                </span>
               </div>
             </a>
           </template>
@@ -574,6 +565,6 @@ if (/(^|\.)subara3\.com$/.test(location.hostname)) {
   </div>
 </footer>
 
-<script src="app.js?v=202612230037"></script>
+<script src="app.js?v=202612230038"></script>
 </body>
 </html>

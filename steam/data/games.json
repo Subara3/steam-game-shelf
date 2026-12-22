@@ -8854,7 +8854,6 @@
       ],
       "fetched_at": "2026-12-23T00:29:53.545448+09:00",
       "has_article": false,
-      "featured": true,
       "comment": "推理ワード穴埋めミステリー",
       "low_months": 9,
       "added_order": 75
@@ -9821,7 +9820,7 @@
       "fetched_at": "2026-12-23T00:29:53.545448+09:00",
       "has_article": false,
       "comment": "死因特定ミステリー",
-      "low_months": 2,
+      "low_months": 0,
       "added_order": 84
     },
     {
@@ -10042,6 +10041,7 @@
       ],
       "fetched_at": "2026-12-23T00:29:53.545448+09:00",
       "has_article": false,
+      "featured": true,
       "comment": "認知異常×デスゲーム推理ADV",
       "low_months": 0,
       "added_order": 86
