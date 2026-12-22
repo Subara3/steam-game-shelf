@@ -41,17 +41,17 @@ order: 3
 
 > scala: My recommendations are "Dungeon Village" and "Burger Bistro Story."
 
-!steam[1937390](Dungeon Village)
+!steam[1859360](Dungeon Village)
 
 !steam[1933990](Burger Bistro Story)
 
 > scala: The new "Demon Castle Story" is sure to be great too.
 
-[Demon Castle Story](https://store.steampowered.com/app/3349760/)
+[Demon Castle Story](https://store.steampowered.com/app/4212210/)
 
 > kotori: If you like Doraemon, "Doraemon Dorayaki Shop Story" is a great pick!
 
-!steam[2546560](Doraemon Dorayaki Shop Story)
+!steam[2934180](Doraemon Dorayaki Shop Story)
 
 > scala: Word is that the collab goes beyond surface-level fan service and digs into some really deep-cut references.
 

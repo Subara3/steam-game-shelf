@@ -522,9 +522,11 @@ def build_article_pages(articles: dict, lang: str = "ja", snapshot: dict | None 
         else:
             emotelab_html = ""
 
-        # SEO: description を最初の対話行から抽出
-        desc_text = ""
+        # SEO: フロントマターの description を優先し、なければ最初の対話行から抽出
+        desc_text = meta.get("description", "")
         for dline in art["html"].split("\n"):
+            if desc_text:
+                break
             if "dialogue-bubble" in dline:
                 # dialogue-name タグを除去してからテキスト抽出
                 text = re.sub(r'<span class="dialogue-name">.*?</span>', '', dline)
