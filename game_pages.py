@@ -204,7 +204,8 @@ HEAD = '''<!DOCTYPE html>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="https://steam.subara3.com/games/{slug}.html">
 <meta name="theme-color" content="#6ba9f0">
-<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" href="../img/icon.png">
+<link rel="apple-touch-icon" href="../img/icon.png">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:image" content="{image}">

@@ -25,6 +25,10 @@ order: 3
 
 !link[https://store.steampowered.com/bundle/26387/_/](Kairosoft Starter Pack)
 
+> scala: The Starter Pack comes with three games: "Game Dev Story," "Dungeon Village," and "Hot Springs Story." One of my recommendations is in there, too.
+
+> scala: The Complete Collection has more than 60 games in it.
+
 > scala: That said, Steam will deduct the price of any games you already own from a bundle (as long as they're different games).
 
 > scala: So there's no risk of double-buying. Just pick up whatever title catches your eye.
@@ -45,7 +49,7 @@ order: 3
 
 !steam[1933990](Burger Bistro Story)
 
-> scala: The new "Demon Castle Story" is sure to be great too.
+> scala: "Demon Castle Story" just came out in February 2026. I've got my eye on it.
 
 [Demon Castle Story](https://store.steampowered.com/app/4212210/)
 
@@ -56,6 +60,8 @@ order: 3
 > scala: Word is that the collab goes beyond surface-level fan service and digs into some really deep-cut references.
 
 > scala: Apparently Kairosoft's CEO is a big fan of manga like Kochikame and Doraemon. Their collaborations are carefully curated, and the attention to detail is surprisingly high. For such a goofy studio.
+
+> scala: "ONE PIECE: Grand Gourmet" came out in October, and a Kochikame game has been announced as well.
 
 > scala: They even sell merchandise — it's really cute!
 

@@ -24,7 +24,7 @@ templates/app.js        → steam/app.js        (そのままコピー)
 templates/index.html    → steam/index.html    (そのままコピー)
 templates/style.css     → steam/style.css     (そのままコピー)
 templates/i18n.json     → steam/i18n-data.js  (window.__i18n=...;でラップ)
-templates/favicon.svg   → steam/favicon.svg   (そのままコピー)
+templates/img/icon.png   → steam/favicon.svg   (そのままコピー)
 templates/img/          → steam/img/          (ディレクトリコピー)
 ```
 
@@ -76,7 +76,7 @@ steam-game-shelf/
 │   ├── index.html          ← メインHTML（Alpine.jsテンプレート）
 │   ├── style.css           ← 全スタイル
 │   ├── i18n.json           ← 日英翻訳データ
-│   ├── favicon.svg
+│   ├── img/icon.png
 │   └── img/
 ├── steam/                  ← ビルド出力（build_site.pyが生成）
 │   ├── app.js              ← templates/からコピー

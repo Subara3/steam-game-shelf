@@ -55,7 +55,7 @@ pet_safety: mild
 
 > scala: Take a look at my save data, for example.
 
-![Dr. Scala's Elin status screen](img/elin-stats.png)
+![Dr. Scala's Elin status screen](img/elin-stats.jpg)
 
 > kotori: That's a lot of numbers...
 

@@ -663,7 +663,8 @@ def build_article_pages(articles: dict, lang: str = "ja", snapshot: dict | None 
 <link rel="canonical" href="{canonical_url}">{hreflang_tags}
 <link rel="sitemap" type="application/xml" href="https://steam.subara3.com/sitemap.xml">
 <meta name="theme-color" content="#6ba9f0">
-<link rel="icon" type="image/svg+xml" href="{prefix}favicon.svg">
+<link rel="icon" type="image/png" href="{prefix}img/icon.png">
+<link rel="apple-touch-icon" href="{prefix}img/icon.png">
 <meta property="og:type" content="article">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc_text}">
