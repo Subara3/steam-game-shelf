@@ -49,6 +49,19 @@
   }
 }
 </script>
+<!-- Google Analytics 4（本番のドメインで開いたときだけ数える） -->
+<script>
+if (/(^|\.)subara3\.com$/.test(location.hostname)) {
+  const s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=G-E7C627EQWW';
+  document.head.append(s);
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { dataLayer.push(arguments); };
+  gtag('js', new Date());
+  gtag('config', 'G-E7C627EQWW', { anonymize_ip: true });
+}
+</script>
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7086371722392050"
      crossorigin="anonymous"></script>

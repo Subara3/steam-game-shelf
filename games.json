@@ -577,6 +577,34 @@
       "name_ja": "でておいで、猫",
       "recommend": "all",
       "free_section": true
+    },
+    {
+      "appid": 3432860,
+      "slug": "psycho-sleuth",
+      "comment": "認知異常×デスゲーム推理ADV",
+      "name_ja": "病能探偵",
+      "recommend": "all"
+    },
+    {
+      "appid": 3845070,
+      "slug": "dupery",
+      "comment": "証言の嘘を見抜く推理ローグライト",
+      "name_ja": "虚言審判",
+      "recommend": "all"
+    },
+    {
+      "appid": 4150720,
+      "slug": "pukey-goddess-shot-trick",
+      "comment": "悪魔とロシアンルーレット飲み",
+      "name_ja": "PUKEY GODDESS SHOT TRICK",
+      "recommend": "all"
+    },
+    {
+      "appid": 1859910,
+      "slug": "legend-of-mortal",
+      "comment": "武侠アドベンチャーRPG",
+      "name_ja": "活俠傳",
+      "recommend": "all"
     }
   ]
 }

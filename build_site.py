@@ -652,6 +652,19 @@ def build_article_pages(articles: dict, lang: str = "ja", snapshot: dict | None 
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
 <link rel="stylesheet" href="{prefix}style.css?v={BUILD_VER}">
 {json_ld}
+<!-- Google Analytics 4（本番のドメインで開いたときだけ数える） -->
+<script>
+if (/(^|\\.)subara3\\.com$/.test(location.hostname)) {{
+  const s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=G-E7C627EQWW';
+  document.head.append(s);
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () {{ dataLayer.push(arguments); }};
+  gtag('js', new Date());
+  gtag('config', 'G-E7C627EQWW', {{ anonymize_ip: true }});
+}}
+</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7086371722392050"
      crossorigin="anonymous"></script>
 </head>
