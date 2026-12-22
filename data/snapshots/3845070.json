@@ -1,0 +1,110 @@
+{
+  "appid": 3845070,
+  "required_age": 0,
+  "name_ja": " 虚言審判",
+  "name_en": "Dupery: A Game of Solo Deduction",
+  "name": "Dupery: A Game of Solo Deduction",
+  "short_description_ja": "虚言審判は、シングルプレイを主軸とした社会派推理ローグライトゲームです。事件ごとに証人たちの証言に潜む真実と嘘を見極め、その正体と動機を推理しながら、それぞれが持つ固有の身分スキルを駆使してノイズを排除し、思考を整理し、邪悪なシンジケートの根城へと迫っていきます。",
+  "short_description_en": "A solo deduction roguelite with over 175 roles, set in a noir city run by a criminal syndicate. Investigate everyone, make arrests and protect your reputation. Take down the syndicate and don’t get duped like the rest. Everyone is a suspect, trust no one. No friends required.",
+  "short_description": "虚言審判は、シングルプレイを主軸とした社会派推理ローグライトゲームです。事件ごとに証人たちの証言に潜む真実と嘘を見極め、その正体と動機を推理しながら、それぞれが持つ固有の身分スキルを駆使してノイズを排除し、思考を整理し、邪悪なシンジケートの根城へと迫っていきます。",
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3845070/97d1ed1ba272d34d951da38ad51b7ea5a73aae4c/header_japanese.jpg?t=1796975464",
+  "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3845070/653e9d6239c048007b04258f5ba10633cb87e005/capsule_231x87_japanese.jpg?t=1796975464",
+  "developers": [
+    "Gilded Rune Games"
+  ],
+  "publishers": [
+    "Yogscast Games",
+    "Gamersky Games"
+  ],
+  "genres_ja": [
+    "カジュアル",
+    "インディー",
+    "ストラテジー"
+  ],
+  "genres_en": [
+    "Casual",
+    "Indie",
+    "Strategy"
+  ],
+  "genres": [
+    "カジュアル",
+    "インディー",
+    "ストラテジー"
+  ],
+  "categories": [
+    "シングルプレイヤー",
+    "Steam実績",
+    "カメラの快適性",
+    "カスタム音量調整",
+    "難易度の調整",
+    "キーボードのみのオプション",
+    "マウスのみのオプション",
+    "時間制限付き入力なしでプレイ可能",
+    "いつでもセーブ可能",
+    "字幕オプション",
+    "Steamクラウド",
+    "データ",
+    "ファミリーシェアリング"
+  ],
+  "release_date_ja": "2026年10月15日",
+  "release_date_en": "15 Oct, 2026",
+  "release_date": "2026年10月15日",
+  "is_free": false,
+  "price_initial": 230000,
+  "price_final": 184000,
+  "discount_percent": 20,
+  "price_formatted": "¥ 1,840",
+  "currency": "JPY",
+  "metacritic_score": null,
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+  },
+  "supported_languages": "英語<strong>*</strong>, 日本語, 韓国語, 中国語（簡体字）, タイ語, 中国語（繁体字）, フランス語, ドイツ語, スペイン語 - スペイン, ポルトガル語－ブラジル, ロシア語<br><strong>*</strong>フル音声対応言語",
+  "website": null,
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3845070/f30eea8a6314b35027f3cc571b68ad430c4e810d/ss_f30eea8a6314b35027f3cc571b68ad430c4e810d.1920x1080.jpg?t=1796975464",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3845070/d01162f12a93bcae6ddafc8a1ac05eb166db8baa/ss_d01162f12a93bcae6ddafc8a1ac05eb166db8baa.1920x1080.jpg?t=1796975464",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3845070/15acd32d61915b49bd09c846feb5b9f8440d5ffa/ss_15acd32d61915b49bd09c846feb5b9f8440d5ffa.1920x1080.jpg?t=1796975464",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3845070/fb8cb179c0e113dedac919677e07979e5f99d7a8/ss_fb8cb179c0e113dedac919677e07979e5f99d7a8.1920x1080.jpg?t=1796975464",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3845070/06132deeed41a7212a16fc29eb6dcdb82c428a5a/ss_06132deeed41a7212a16fc29eb6dcdb82c428a5a.1920x1080.jpg?t=1796975464"
+  ],
+  "movies": [
+    {
+      "name": "JP Launch Trailer",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257464067/ec7d59af49c84585fd4bf881d174de74c5abf20a/movie_600x337.jpg?t=1792132256",
+      "url_480": "",
+      "url_max": ""
+    }
+  ],
+  "demo_appid": null,
+  "recommendations_total": 1289,
+  "total_reviews": 0,
+  "total_positive": 0,
+  "total_negative": 0,
+  "review_score_desc": "",
+  "slug": "dupery",
+  "recommend": "all",
+  "tags_ja": [
+    "ローグライク",
+    "調査",
+    "ソーシャルディダクション",
+    "探偵",
+    "ストラテジー",
+    "パズル",
+    "犯罪",
+    "ターン制戦略"
+  ],
+  "tags_en": [
+    "Roguelike",
+    "Investigation",
+    "Social Deduction",
+    "Detective",
+    "Strategy",
+    "Puzzle",
+    "Crime",
+    "Turn-Based Tactics"
+  ],
+  "fetched_at": "2026-12-22T23:27:54.191794+09:00"
+}
