@@ -71,10 +71,10 @@
   ],
   "demo_appid": 2082500,
   "recommendations_total": 143,
-  "total_reviews": 0,
-  "total_positive": 0,
-  "total_negative": 0,
-  "review_score_desc": "",
+  "total_reviews": 143,
+  "total_positive": 112,
+  "total_negative": 31,
+  "review_score_desc": "Mostly Positive",
   "slug": "drago-noka",
   "recommend": "niche",
   "tags_ja": [
@@ -97,5 +97,5 @@
     "Life Sim",
     "Sandbox"
   ],
-  "fetched_at": "2026-12-22T23:49:03.686223+09:00"
+  "fetched_at": "2026-12-23T00:29:53.545448+09:00"
 }

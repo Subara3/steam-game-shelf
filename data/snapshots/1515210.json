@@ -88,10 +88,10 @@
   ],
   "demo_appid": 1905120,
   "recommendations_total": 14886,
-  "total_reviews": 0,
-  "total_positive": 0,
-  "total_negative": 0,
-  "review_score_desc": "",
+  "total_reviews": 14868,
+  "total_positive": 13976,
+  "total_negative": 892,
+  "review_score_desc": "Very Positive",
   "slug": "the-past-within",
   "recommend": "all",
   "multi": true,
@@ -115,5 +115,5 @@
     "Mystery",
     "Point & Click"
   ],
-  "fetched_at": "2026-12-22T23:49:03.686223+09:00"
+  "fetched_at": "2026-12-23T00:29:53.545448+09:00"
 }

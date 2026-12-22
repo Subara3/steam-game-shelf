@@ -74,10 +74,10 @@
   ],
   "demo_appid": null,
   "recommendations_total": 333,
-  "total_reviews": 0,
-  "total_positive": 0,
-  "total_negative": 0,
-  "review_score_desc": "",
+  "total_reviews": 332,
+  "total_positive": 269,
+  "total_negative": 63,
+  "review_score_desc": "Very Positive",
   "slug": "burger-bistro-story",
   "recommend": "all",
   "tags_ja": [
@@ -100,5 +100,5 @@
     "City Builder",
     "2D"
   ],
-  "fetched_at": "2026-12-22T23:49:03.686223+09:00"
+  "fetched_at": "2026-12-23T00:29:53.545448+09:00"
 }

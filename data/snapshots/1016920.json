@@ -96,10 +96,10 @@
   ],
   "demo_appid": null,
   "recommendations_total": 13891,
-  "total_reviews": 0,
-  "total_positive": 0,
-  "total_negative": 0,
-  "review_score_desc": "",
+  "total_reviews": 13887,
+  "total_positive": 12915,
+  "total_negative": 972,
+  "review_score_desc": "Very Positive",
   "slug": "unrailed",
   "recommend": "all",
   "multi": true,
@@ -124,5 +124,5 @@
     "Local Multiplayer",
     "Action"
   ],
-  "fetched_at": "2026-12-22T23:49:03.686223+09:00"
+  "fetched_at": "2026-12-23T00:29:53.545448+09:00"
 }

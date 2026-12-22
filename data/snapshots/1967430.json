@@ -75,10 +75,10 @@
   ],
   "demo_appid": 1971230,
   "recommendations_total": 6686,
-  "total_reviews": 0,
-  "total_positive": 0,
-  "total_negative": 0,
-  "review_score_desc": "",
+  "total_reviews": 6664,
+  "total_positive": 6464,
+  "total_negative": 200,
+  "review_score_desc": "Overwhelmingly Positive",
   "slug": "ghost-trick",
   "recommend": "all",
   "tags_ja": [
@@ -101,5 +101,5 @@
     "Singleplayer",
     "Visual Novel"
   ],
-  "fetched_at": "2026-12-22T23:49:03.686223+09:00"
+  "fetched_at": "2026-12-23T00:29:53.545448+09:00"
 }

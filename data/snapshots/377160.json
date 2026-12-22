@@ -120,10 +120,10 @@
   ],
   "demo_appid": null,
   "recommendations_total": 293476,
-  "total_reviews": 0,
-  "total_positive": 0,
-  "total_negative": 0,
-  "review_score_desc": "",
+  "total_reviews": 293292,
+  "total_positive": 237567,
+  "total_negative": 55725,
+  "review_score_desc": "Very Positive",
   "slug": "fallout-4",
   "recommend": "all",
   "tags_ja": [
@@ -146,5 +146,5 @@
     "Atmospheric",
     "Shooter"
   ],
-  "fetched_at": "2026-12-22T23:49:03.686223+09:00"
+  "fetched_at": "2026-12-23T00:29:53.545448+09:00"
 }

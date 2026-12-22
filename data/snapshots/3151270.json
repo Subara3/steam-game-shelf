@@ -64,11 +64,11 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 1618,
-  "total_reviews": 0,
-  "total_positive": 0,
-  "total_negative": 0,
-  "review_score_desc": "",
+  "recommendations_total": 1619,
+  "total_reviews": 1607,
+  "total_positive": 1527,
+  "total_negative": 80,
+  "review_score_desc": "Overwhelmingly Positive",
   "slug": "one-turn-kill",
   "recommend": "niche",
   "tags_ja": [
@@ -91,5 +91,5 @@
     "2D",
     "Solitaire"
   ],
-  "fetched_at": "2026-12-22T23:49:03.686223+09:00"
+  "fetched_at": "2026-12-23T00:29:53.545448+09:00"
 }

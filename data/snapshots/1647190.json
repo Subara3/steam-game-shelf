@@ -72,10 +72,10 @@
   ],
   "demo_appid": null,
   "recommendations_total": 415,
-  "total_reviews": 0,
-  "total_positive": 0,
-  "total_negative": 0,
-  "review_score_desc": "",
+  "total_reviews": 415,
+  "total_positive": 382,
+  "total_negative": 33,
+  "review_score_desc": "Very Positive",
   "slug": "world-end-diner",
   "recommend": "niche",
   "tags_ja": [
@@ -98,5 +98,5 @@
     "Post-apocalyptic",
     "Agriculture"
   ],
-  "fetched_at": "2026-12-22T23:49:03.686223+09:00"
+  "fetched_at": "2026-12-23T00:29:53.545448+09:00"
 }

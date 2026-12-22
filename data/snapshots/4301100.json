@@ -73,10 +73,10 @@
   ],
   "demo_appid": null,
   "recommendations_total": 1238,
-  "total_reviews": 0,
-  "total_positive": 0,
-  "total_negative": 0,
-  "review_score_desc": "",
+  "total_reviews": 1229,
+  "total_positive": 1180,
+  "total_negative": 49,
+  "review_score_desc": "Overwhelmingly Positive",
   "slug": "emotelab",
   "recommend": "all",
   "tags_ja": [
@@ -99,5 +99,5 @@
     "Utilities",
     "Software"
   ],
-  "fetched_at": "2026-12-22T23:49:03.686223+09:00"
+  "fetched_at": "2026-12-23T00:29:53.545448+09:00"
 }

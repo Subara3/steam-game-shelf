@@ -105,11 +105,11 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 831162,
-  "total_reviews": 0,
-  "total_positive": 0,
-  "total_negative": 0,
-  "review_score_desc": "",
+  "recommendations_total": 831173,
+  "total_reviews": 831012,
+  "total_positive": 806082,
+  "total_negative": 24930,
+  "review_score_desc": "Overwhelmingly Positive",
   "slug": "left-4-dead-2",
   "recommend": "all",
   "multi": true,
@@ -134,5 +134,5 @@
     "Action",
     "Survival"
   ],
-  "fetched_at": "2026-12-22T23:49:03.686223+09:00"
+  "fetched_at": "2026-12-23T00:29:53.545448+09:00"
 }

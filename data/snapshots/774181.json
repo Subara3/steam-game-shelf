@@ -101,10 +101,10 @@
   ],
   "demo_appid": null,
   "recommendations_total": 25987,
-  "total_reviews": 0,
-  "total_positive": 0,
-  "total_negative": 0,
-  "review_score_desc": "",
+  "total_reviews": 25958,
+  "total_positive": 25439,
+  "total_negative": 519,
+  "review_score_desc": "Overwhelmingly Positive",
   "slug": "rhythm-doctor",
   "recommend": "all",
   "by": "kotori",
@@ -128,5 +128,5 @@
     "Local Co-Op",
     "Singleplayer"
   ],
-  "fetched_at": "2026-12-22T23:49:03.686223+09:00"
+  "fetched_at": "2026-12-23T00:29:53.545448+09:00"
 }

@@ -67,11 +67,11 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 316873,
-  "total_reviews": 0,
-  "total_positive": 0,
-  "total_negative": 0,
-  "review_score_desc": "",
+  "recommendations_total": 316881,
+  "total_reviews": 316287,
+  "total_positive": 303636,
+  "total_negative": 12651,
+  "review_score_desc": "Overwhelmingly Positive",
   "slug": "undertale",
   "recommend": "niche",
   "tags_ja": [
@@ -94,5 +94,5 @@
     "RPG",
     "Singleplayer"
   ],
-  "fetched_at": "2026-12-22T23:49:03.686223+09:00"
+  "fetched_at": "2026-12-23T00:29:53.545448+09:00"
 }

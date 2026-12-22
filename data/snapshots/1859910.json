@@ -89,10 +89,10 @@
   ],
   "demo_appid": 1992090,
   "recommendations_total": 35114,
-  "total_reviews": 0,
-  "total_positive": 0,
-  "total_negative": 0,
-  "review_score_desc": "",
+  "total_reviews": 35070,
+  "total_positive": 27355,
+  "total_negative": 7715,
+  "review_score_desc": "Mostly Positive",
   "slug": "legend-of-mortal",
   "recommend": "all",
   "tags_ja": [
@@ -115,5 +115,5 @@
     "Dating Sim",
     "Wuxia"
   ],
-  "fetched_at": "2026-12-22T23:49:03.686223+09:00"
+  "fetched_at": "2026-12-23T00:29:53.545448+09:00"
 }

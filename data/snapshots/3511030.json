@@ -72,10 +72,10 @@
   ],
   "demo_appid": 3550820,
   "recommendations_total": 3988,
-  "total_reviews": 0,
-  "total_positive": 0,
-  "total_negative": 0,
-  "review_score_desc": "",
+  "total_reviews": 3985,
+  "total_positive": 3826,
+  "total_negative": 159,
+  "review_score_desc": "Overwhelmingly Positive",
   "slug": "mini-cozy-room",
   "recommend": "all",
   "tags_ja": [
@@ -98,5 +98,5 @@
     "Relaxing",
     "Indie"
   ],
-  "fetched_at": "2026-12-22T23:49:03.686223+09:00"
+  "fetched_at": "2026-12-23T00:29:53.545448+09:00"
 }

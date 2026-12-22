@@ -78,11 +78,11 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 164580,
-  "total_reviews": 0,
-  "total_positive": 0,
-  "total_negative": 0,
-  "review_score_desc": "",
+  "recommendations_total": 164581,
+  "total_reviews": 164309,
+  "total_positive": 159380,
+  "total_negative": 4929,
+  "review_score_desc": "Overwhelmingly Positive",
   "slug": "balatro",
   "recommend": "all",
   "tags_ja": [
@@ -105,5 +105,5 @@
     "Strategy",
     "Replay Value"
   ],
-  "fetched_at": "2026-12-22T23:49:03.686223+09:00"
+  "fetched_at": "2026-12-23T00:29:53.545448+09:00"
 }

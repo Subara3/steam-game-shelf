@@ -85,10 +85,10 @@
   ],
   "demo_appid": 3753800,
   "recommendations_total": 3941,
-  "total_reviews": 0,
-  "total_positive": 0,
-  "total_negative": 0,
-  "review_score_desc": "",
+  "total_reviews": 3865,
+  "total_positive": 3556,
+  "total_negative": 309,
+  "review_score_desc": "Very Positive",
   "slug": "psycho-sleuth",
   "recommend": "all",
   "tags_ja": [
@@ -111,5 +111,5 @@
     "Violent",
     "Investigation"
   ],
-  "fetched_at": "2026-12-22T23:49:03.686223+09:00"
+  "fetched_at": "2026-12-23T00:29:53.545448+09:00"
 }

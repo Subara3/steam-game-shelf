@@ -85,11 +85,11 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 143303,
-  "total_reviews": 0,
-  "total_positive": 0,
-  "total_negative": 0,
-  "review_score_desc": "",
+  "recommendations_total": 143305,
+  "total_reviews": 143204,
+  "total_positive": 130316,
+  "total_negative": 12888,
+  "review_score_desc": "Very Positive",
   "slug": "darkest-dungeon",
   "recommend": "niche",
   "tags_ja": [
@@ -112,5 +112,5 @@
     "Difficult",
     "Turn-Based"
   ],
-  "fetched_at": "2026-12-22T23:49:03.686223+09:00"
+  "fetched_at": "2026-12-23T00:29:53.545448+09:00"
 }

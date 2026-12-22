@@ -76,11 +76,11 @@
     }
   ],
   "demo_appid": 1753260,
-  "recommendations_total": 137875,
-  "total_reviews": 0,
-  "total_positive": 0,
-  "total_negative": 0,
-  "review_score_desc": "",
+  "recommendations_total": 137880,
+  "total_reviews": 137439,
+  "total_positive": 131941,
+  "total_negative": 5498,
+  "review_score_desc": "Overwhelmingly Positive",
   "slug": "inscryption",
   "recommend": "niche",
   "tags_ja": [
@@ -103,5 +103,5 @@
     "Dark",
     "Puzzle"
   ],
-  "fetched_at": "2026-12-22T23:49:03.686223+09:00"
+  "fetched_at": "2026-12-23T00:29:53.545448+09:00"
 }

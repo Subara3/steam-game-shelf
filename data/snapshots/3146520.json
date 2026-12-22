@@ -71,10 +71,10 @@
   ],
   "demo_appid": null,
   "recommendations_total": 57495,
-  "total_reviews": 0,
-  "total_positive": 0,
-  "total_negative": 0,
-  "review_score_desc": "",
+  "total_reviews": 57486,
+  "total_positive": 55761,
+  "total_negative": 1725,
+  "review_score_desc": "Overwhelmingly Positive",
   "slug": "webfishing",
   "recommend": "all",
   "multi": true,
@@ -98,5 +98,5 @@
     "Indie",
     "Online Co-Op"
   ],
-  "fetched_at": "2026-12-22T23:49:03.686223+09:00"
+  "fetched_at": "2026-12-23T00:29:53.545448+09:00"
 }

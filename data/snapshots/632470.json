@@ -82,11 +82,11 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 120361,
-  "total_reviews": 0,
-  "total_positive": 0,
-  "total_negative": 0,
-  "review_score_desc": "",
+  "recommendations_total": 120363,
+  "total_reviews": 120333,
+  "total_positive": 110706,
+  "total_negative": 9627,
+  "review_score_desc": "Very Positive",
   "slug": "disco-elysium",
   "recommend": "niche",
   "tags_ja": [
@@ -109,5 +109,5 @@
     "Singleplayer",
     "Point & Click"
   ],
-  "fetched_at": "2026-12-22T23:49:03.686223+09:00"
+  "fetched_at": "2026-12-23T00:29:53.545448+09:00"
 }

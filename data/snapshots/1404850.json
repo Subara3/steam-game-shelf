@@ -90,10 +90,10 @@
   ],
   "demo_appid": 1439770,
   "recommendations_total": 10295,
-  "total_reviews": 0,
-  "total_positive": 0,
-  "total_negative": 0,
-  "review_score_desc": "",
+  "total_reviews": 10292,
+  "total_positive": 9572,
+  "total_negative": 720,
+  "review_score_desc": "Very Positive",
   "slug": "luck-be-a-landlord",
   "recommend": "all",
   "tags_ja": [
@@ -116,5 +116,5 @@
     "Simulation",
     "Roguelike"
   ],
-  "fetched_at": "2026-12-22T23:49:03.686223+09:00"
+  "fetched_at": "2026-12-23T00:29:53.545448+09:00"
 }

@@ -70,10 +70,10 @@
   ],
   "demo_appid": null,
   "recommendations_total": 0,
-  "total_reviews": 0,
-  "total_positive": 0,
-  "total_negative": 0,
-  "review_score_desc": "",
+  "total_reviews": 26273,
+  "total_positive": 25485,
+  "total_negative": 788,
+  "review_score_desc": "Overwhelmingly Positive",
   "slug": "pineapple-on-pizza",
   "recommend": "all",
   "free_section": true,
@@ -97,5 +97,5 @@
     "Dark Humor",
     "Walking Simulator"
   ],
-  "fetched_at": "2026-12-22T23:49:03.686223+09:00"
+  "fetched_at": "2026-12-23T00:29:53.545448+09:00"
 }
