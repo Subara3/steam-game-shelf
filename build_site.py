@@ -10,6 +10,8 @@ import urllib.request
 from datetime import date, datetime
 from pathlib import Path
 
+from game_pages import price_section
+
 BASE_DIR = Path(__file__).resolve().parent
 SNAPSHOTS_DIR = BASE_DIR / "data" / "snapshots"
 CONTENT_DIR = BASE_DIR / "content"
@@ -466,7 +468,7 @@ def build_data_json(snapshot: dict, history: dict, articles: dict, articles_en: 
         json.dump(article_list, f, ensure_ascii=False, indent=2)
 
 
-def build_article_pages(articles: dict, lang: str = "ja", snapshot: dict | None = None, other_lang_slugs: set | None = None):
+def build_article_pages(articles: dict, lang: str = "ja", snapshot: dict | None = None, other_lang_slugs: set | None = None, history: dict | None = None):
     """Markdown記事をHTMLページとして出力（差分ビルド対応）"""
     # appid → header_image マップ構築
     header_images = {}
@@ -491,14 +493,21 @@ def build_article_pages(articles: dict, lang: str = "ja", snapshot: dict | None 
         site_name = "すばらしきSteamゲームの本棚"
 
     articles_dir.mkdir(parents=True, exist_ok=True)
+    # 最安の月数などを足し終えた本棚のデータ（build_data_json の出力）
+    with open(SITE_DIR / "data" / "games.json", encoding="utf-8") as f:
+        shelf = {str(g["appid"]): g for g in json.load(f)["games"]}
     build_script_mtime = BUILD_SCRIPT_PATH.stat().st_mtime
 
     for slug, art in articles.items():
         out_path = articles_dir / f"{slug}.html"
         md_path = content_dir / f"{slug}.md"
 
+        # 値段の推移は毎日変わるので、載せる記事は毎回作り直す
+        game = shelf.get(str(art["meta"].get("appid", "")))
+        price_html = price_section(game, (history or {}).get(str(game["appid"]), []), lang) if game else ""
+
         # 差分ビルド: .md と build_site.py の両方が出力より古ければスキップ
-        if out_path.exists() and md_path.exists():
+        if not price_html and out_path.exists() and md_path.exists():
             out_mtime = out_path.stat().st_mtime
             if md_path.stat().st_mtime < out_mtime and build_script_mtime < out_mtime:
                 continue
@@ -716,6 +725,8 @@ if (/(^|\\.)subara3\\.com$/.test(location.hostname)) {{
 
   {art.get("pet_html", "")}
 
+  {price_html}
+
   {emotelab_html}
 
   <div class="ad-slot-article">
@@ -769,9 +780,9 @@ def main():
     en_slugs = set(articles_en.keys()) if articles_en else set()
     ja_slugs = set(articles.keys()) if articles else set()
     if articles:
-        build_article_pages(articles, lang="ja", snapshot=snapshot, other_lang_slugs=en_slugs)
+        build_article_pages(articles, lang="ja", snapshot=snapshot, other_lang_slugs=en_slugs, history=history)
     if articles_en:
-        build_article_pages(articles_en, lang="en", snapshot=snapshot, other_lang_slugs=ja_slugs)
+        build_article_pages(articles_en, lang="en", snapshot=snapshot, other_lang_slugs=ja_slugs, history=history)
 
     # i18n インライン JS 生成
     i18n_path = TEMPLATE_DIR / "i18n.json"

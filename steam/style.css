@@ -1073,6 +1073,120 @@ nav.breadcrumb > span:last-child {
 .emotelab-credit .steam-ogp-card { margin-bottom: 0; }
 
 /* ===================================================
+   ゲームごとのページ
+   =================================================== */
+.game-page .article-main { max-width: 1008px; }
+
+.game-page h2,
+.price-section h2 {
+  margin: 3.2rem 0 1rem;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.game-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 2.2rem;
+}
+
+.game-hero-img img {
+  display: block;
+  width: 100%;
+  border-radius: var(--radius);
+}
+
+.game-hero .price-row { margin-top: 1rem; }
+.game-hero .price-final { font-size: 2.2rem; }
+.game-hero .featured-cta { text-decoration: none; }
+.game-hero .featured-cta:hover { background: var(--ink); }
+
+.game-lead {
+  margin: 2rem 0;
+  line-height: 1.95;
+}
+
+.game-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, auto));
+  gap: 1rem 2rem;
+  margin: 0;
+}
+
+.game-facts dt {
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.game-facts dd {
+  margin: 0;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.price-section .price-row { margin-bottom: 1.2rem; }
+.price-section .price-final { font-size: 1.7rem; }
+
+.price-chart { position: relative; }
+
+.price-chart svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  touch-action: pan-y;
+}
+
+.price-chart text {
+  font-size: 12px;
+  fill: var(--muted);
+}
+
+.price-chart .grid { stroke: var(--line); }
+.price-chart .cross { stroke: var(--muted); }
+
+.price-line {
+  fill: none;
+  stroke: var(--blue);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.price-dot {
+  fill: var(--blue);
+  stroke: var(--white);
+  stroke-width: 2;
+}
+
+.chart-tip {
+  position: absolute;
+  padding: 0.25rem 0.6rem;
+  background: var(--ink);
+  border-radius: 4px;
+  color: var(--white);
+  font-size: 0.8rem;
+  font-weight: 700;
+  white-space: pre;
+  pointer-events: none;
+  transform: translate(-50%, calc(-100% - 12px));
+}
+
+.sale-table {
+  max-width: 620px;
+  font-variant-numeric: tabular-nums;
+}
+
+.sale-table td { white-space: nowrap; }
+
+.sale-table .low td:last-child {
+  font-weight: 800;
+  color: var(--ink);
+  background: linear-gradient(var(--yellow), var(--yellow)) left 0.6rem center / 4.2rem 1.7rem no-repeat;
+}
+
+/* ===================================================
    スマホ
    =================================================== */
 @media (max-width: 768px) {
@@ -1359,6 +1473,19 @@ nav.breadcrumb > span:last-child {
   }
 
   .pet-safety-section { padding: 1.1rem 0.9rem; }
+
+  .game-hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.2rem;
+  }
+
+  .price-chart text { font-size: 20px; }
+
+  .sale-table th,
+  .sale-table td { padding-right: 0.4rem; padding-left: 0.6rem; }
+
+  .game-page h2,
+  .price-section h2 { margin-top: 2.4rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {

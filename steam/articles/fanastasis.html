@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@400;700;800&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
-<link rel="stylesheet" href="../style.css?v=202612230041">
+<link rel="stylesheet" href="../style.css?v=202612230059">
 <script type="application/ld+json">
 [{
   "@context": "https://schema.org",
@@ -131,6 +131,41 @@ if (/(^|\.)subara3\.com$/.test(location.hostname)) {
   </article>
 
   
+
+  <section class="price-section">
+<h2>値段の推移</h2>
+<span class="price-row"><span class="discount-badge">-43%</span><span class="price-final">¥1,242</span><span class="price-original">¥2,180</span><span class="low-stamp">9か月で最安</span></span>
+<div class="price-chart" data-start="2026-03-02" data-days="296" data-ymax="3000" data-periods='[[0, 1417, 35, 1], [3, 2180, 0, 17], [18, 1264, 42, 24], [25, 2180, 0, 25], [49, 2180, 0, 76], [77, 1460, 33, 90], [91, 2180, 0, 115], [116, 1264, 42, 129], [130, 2180, 0, 130], [131, 1395, 36, 144], [145, 2180, 0, 174], [175, 1417, 35, 188], [189, 2180, 0, 213], [214, 1264, 42, 220], [221, 2180, 0, 221], [222, 1395, 36, 235], [236, 2180, 0, 266], [267, 1395, 36, 280], [281, 2180, 0, 290], [291, 1242, 43, 296]]'>
+<svg viewBox="0 0 760 260" role="img" aria-label="2026/3/2から2026/12/23までの値段の推移">
+<line x1="92" x2="746" y1="230.0" y2="230.0" class="grid"/><text x="84" y="234.0" text-anchor="end">¥0</text><line x1="92" x2="746" y1="158.7" y2="158.7" class="grid"/><text x="84" y="162.7" text-anchor="end">¥1,000</text><line x1="92" x2="746" y1="87.3" y2="87.3" class="grid"/><text x="84" y="91.3" text-anchor="end">¥2,000</text><line x1="92" x2="746" y1="16.0" y2="16.0" class="grid"/><text x="84" y="20.0" text-anchor="end">¥3,000</text><text x="224.6" y="252" text-anchor="middle">5月</text><text x="359.3" y="252" text-anchor="middle">7月</text><text x="496.3" y="252" text-anchor="middle">9月</text><text x="631.1" y="252" text-anchor="middle">11月</text><path d="M92.0,128.9L98.6,128.9L98.6,74.5L131.8,74.5L131.8,139.8L147.2,139.8L147.2,74.5L147.2,74.5M200.3,74.5L262.1,74.5L262.1,125.9L293.1,125.9L293.1,74.5L348.3,74.5L348.3,139.8L379.2,139.8L379.2,74.5L381.4,74.5L381.4,130.5L412.4,130.5L412.4,74.5L478.7,74.5L478.7,128.9L509.6,128.9L509.6,74.5L564.8,74.5L564.8,139.8L580.3,139.8L580.3,74.5L582.5,74.5L582.5,130.5L613.4,130.5L613.4,74.5L681.9,74.5L681.9,130.5L712.9,130.5L712.9,74.5L735.0,74.5L735.0,141.4L746.0,141.4" class="price-line"/>
+<circle cx="746.0" cy="141.4" r="5" class="price-dot"/>
+<g class="hover" visibility="hidden"><line y1="16" y2="230" class="cross"/><circle r="5" class="price-dot"/></g></svg>
+<div class="chart-tip" hidden></div></div>
+<h2>セールの記録</h2>
+<table class="sale-table"><thead><tr><th>期間</th><th>割引</th><th>値段</th></tr></thead><tbody><tr class=low><td>2026/12/18 〜</td><td>-43%</td><td>¥1,242</td></tr><tr><td>2026/11/24 〜 12/7</td><td>-36%</td><td>¥1,395</td></tr><tr><td>2026/10/10 〜 10/23</td><td>-36%</td><td>¥1,395</td></tr><tr><td>2026/10/2 〜 10/8</td><td>-42%</td><td>¥1,264</td></tr><tr><td>2026/8/24 〜 9/6</td><td>-35%</td><td>¥1,417</td></tr><tr><td>2026/7/11 〜 7/24</td><td>-36%</td><td>¥1,395</td></tr><tr><td>2026/6/26 〜 7/9</td><td>-42%</td><td>¥1,264</td></tr><tr><td>2026/5/18 〜 5/31</td><td>-33%</td><td>¥1,460</td></tr><tr><td>2026/3/20 〜 3/26</td><td>-42%</td><td>¥1,264</td></tr><tr><td>〜 2026/3/3</td><td>-35%</td><td>¥1,417</td></tr></tbody></table>
+</section>
+<script>
+document.querySelectorAll('.price-chart').forEach(el => {
+  const svg = el.querySelector('svg'), hover = el.querySelector('.hover'), tip = el.querySelector('.chart-tip');
+  const P = JSON.parse(el.dataset.periods), days = +el.dataset.days, ymax = +el.dataset.ymax, start = new Date(el.dataset.start + 'T00:00:00');
+  const hide = () => { hover.setAttribute('visibility', 'hidden'); tip.hidden = true; };
+  svg.addEventListener('pointerleave', hide);
+  svg.addEventListener('pointermove', e => {
+    const b = svg.getBoundingClientRect(), k = b.width / 760;
+    const day = Math.max(0, Math.min(days, Math.round(((e.clientX - b.left) / k - 92) / 654 * days)));
+    const p = P.filter(q => q[0] <= day).pop();
+    if (day > p[3] + 1) return hide();
+    const x = 92 + 654 * day / days, y = 16 + 214 * (1 - p[1] / ymax);
+    hover.setAttribute('visibility', 'visible');
+    const l = hover.querySelector('line'), c = hover.querySelector('circle');
+    l.setAttribute('x1', x); l.setAttribute('x2', x); c.setAttribute('cx', x); c.setAttribute('cy', y);
+    const d = new Date(start); d.setDate(d.getDate() + day);
+    tip.textContent = `${d.getMonth() + 1}/${d.getDate()}  ¥${p[1].toLocaleString()}${p[2] ? `  -${p[2]}%` : ''}`;
+    tip.hidden = false;
+    tip.style.left = Math.max(60, Math.min(b.width - 60, x * k)) + 'px'; tip.style.top = y * k + 'px';
+  });
+});
+</script>
 
   
 
