@@ -87,10 +87,10 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 36657,
-  "total_reviews": 36513,
-  "total_positive": 35418,
-  "total_negative": 1095,
+  "recommendations_total": 36668,
+  "total_reviews": 36667,
+  "total_positive": 35567,
+  "total_negative": 1100,
   "review_score_desc": "Overwhelmingly Positive",
   "slug": "ace-attorney-trilogy",
   "recommend": "all",
@@ -114,5 +114,5 @@
     "Singleplayer",
     "Crime"
   ],
-  "fetched_at": "2026-12-23T00:29:53.545448+09:00"
+  "fetched_at": "2026-12-23T08:24:04.203724+09:00"
 }

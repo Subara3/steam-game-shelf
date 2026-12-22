@@ -83,10 +83,10 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 281665,
-  "total_reviews": 281623,
-  "total_positive": 250644,
-  "total_negative": 30979,
+  "recommendations_total": 281702,
+  "total_reviews": 281685,
+  "total_positive": 250700,
+  "total_negative": 30985,
   "review_score_desc": "Very Positive",
   "slug": "hogwarts-legacy",
   "recommend": "all",
@@ -110,5 +110,5 @@
     "Character Customization",
     "Exploration"
   ],
-  "fetched_at": "2026-12-23T00:29:53.545448+09:00"
+  "fetched_at": "2026-12-23T08:24:04.203724+09:00"
 }

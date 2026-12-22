@@ -78,10 +78,10 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 213887,
-  "total_reviews": 213602,
-  "total_positive": 207194,
-  "total_negative": 6408,
+  "recommendations_total": 213908,
+  "total_reviews": 213887,
+  "total_positive": 207470,
+  "total_negative": 6417,
   "review_score_desc": "Overwhelmingly Positive",
   "slug": "rimworld",
   "recommend": "niche",
@@ -105,5 +105,5 @@
     "Singleplayer",
     "Moddable"
   ],
-  "fetched_at": "2026-12-23T00:29:53.545448+09:00"
+  "fetched_at": "2026-12-23T08:24:04.203724+09:00"
 }

@@ -90,9 +90,9 @@
   ],
   "demo_appid": null,
   "recommendations_total": 0,
-  "total_reviews": 120111,
-  "total_positive": 115307,
-  "total_negative": 4804,
+  "total_reviews": 120131,
+  "total_positive": 115326,
+  "total_negative": 4805,
   "review_score_desc": "Overwhelmingly Positive",
   "slug": "bongo-cat",
   "recommend": "all",
@@ -117,5 +117,5 @@
     "Character Customization",
     "Casual"
   ],
-  "fetched_at": "2026-12-23T00:29:53.545448+09:00"
+  "fetched_at": "2026-12-23T08:24:04.203724+09:00"
 }

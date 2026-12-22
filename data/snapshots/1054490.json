@@ -106,9 +106,9 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 10153,
-  "total_reviews": 10153,
-  "total_positive": 9544,
+  "recommendations_total": 10163,
+  "total_reviews": 10156,
+  "total_positive": 9547,
   "total_negative": 609,
   "review_score_desc": "Very Positive",
   "slug": "wingspan",
@@ -133,5 +133,5 @@
     "Wholesome",
     "Casual"
   ],
-  "fetched_at": "2026-12-23T00:29:53.545448+09:00"
+  "fetched_at": "2026-12-23T08:24:04.203724+09:00"
 }
