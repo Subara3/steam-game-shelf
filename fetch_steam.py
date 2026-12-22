@@ -7,6 +7,7 @@ EN/JP 両方をフェッチして1レコードにまとめる。
 import json
 import re
 import time
+import urllib.parse
 import urllib.request
 import urllib.error
 from datetime import datetime
@@ -18,7 +19,7 @@ GAMES_PATH = BASE_DIR / "games.json"
 SNAPSHOTS_DIR = BASE_DIR / "data" / "snapshots"
 
 STORE_API = "https://store.steampowered.com/api/appdetails"
-REVIEW_API = "https://store.steampowered.com/appreviews"
+REVIEW_API = "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/"
 TAG_LOOKUP_API = "https://store.steampowered.com/tagdata/populartags"
 
 
@@ -42,22 +43,50 @@ def fetch_app_details(appid: int, lang: str = "japanese") -> dict | None:
     return None
 
 
-def fetch_reviews(appid: int) -> dict:
-    """レビュー統計を取得"""
-    url = f"{REVIEW_API}/{appid}?json=1&language=all&purchase_type=all&num_per_page=0"
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": "SteamGameShelf/1.0"})
-        with urllib.request.urlopen(req, timeout=15) as resp:
-            data = json.loads(resp.read().decode())
-        summary = data.get("query_summary", {})
-        return {
-            "total_reviews": summary.get("total_reviews", 0),
-            "total_positive": summary.get("total_positive", 0),
-            "total_negative": summary.get("total_negative", 0),
-            "review_score_desc": summary.get("review_score_desc", ""),
+def fetch_reviews(appids: list[int]) -> dict[int, dict]:
+    """レビュー統計を全作品まとめて取得する（appid → 統計）。
+
+    以前使っていた store.steampowered.com/appreviews は 2026-10 ごろからトップへ転送されて取れない。
+    """
+    out = {}
+    for i in range(0, len(appids), 50):
+        query = {
+            "ids": [{"appid": a} for a in appids[i:i + 50]],
+            "context": {"language": "english", "country_code": "JP"},
+            "data_request": {"include_reviews": True},
         }
-    except Exception:
+        url = f"{REVIEW_API}?input_json={urllib.parse.quote(json.dumps(query))}"
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "SteamGameShelf/1.0"})
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                items = json.loads(resp.read().decode())["response"].get("store_items", [])
+        except Exception as e:
+            print(f"::warning::レビュー取得エラー: {e}")
+            continue
+        for item in items:
+            r = item.get("reviews", {}).get("summary_filtered", {})
+            total = r.get("review_count", 0)
+            if not total:
+                continue
+            positive = round(total * r.get("percent_positive", 0) / 100)
+            out[item["appid"]] = {
+                "total_reviews": total,
+                "total_positive": positive,
+                "total_negative": total - positive,
+                "review_score_desc": r.get("review_score_label", ""),
+            }
+        time.sleep(1)
+    return out
+
+
+def load_previous_reviews(appid: int) -> dict:
+    """取得できなかった作品は、前回保存した統計を使う"""
+    path = SNAPSHOTS_DIR / f"{appid}.json"
+    if not path.exists():
         return {}
+    with open(path, encoding="utf-8") as f:
+        old = json.load(f)
+    return {k: old.get(k) for k in ("total_reviews", "total_positive", "total_negative", "review_score_desc")} if old.get("total_reviews") else {}
 
 
 def fetch_tag_lookup(lang: str = "japanese") -> dict[int, str]:
@@ -186,6 +215,11 @@ def main():
     time.sleep(1)
     print(f"  タグ辞書: {len(tag_names_ja)}件 (ja), {len(tag_names_en)}件 (en)")
 
+    all_reviews = fetch_reviews([g["appid"] for g in games])
+    print(f"  レビュー: {len(all_reviews)}/{len(games)}本")
+    if len(all_reviews) < len(games) / 2:
+        print("::warning::レビューが半分以上取れていない。取得先の仕様が変わった可能性")
+
     print(f"Steam ゲーム情報取得 ({len(games)}本)")
     for i, game in enumerate(games, 1):
         appid = game["appid"]
@@ -201,7 +235,7 @@ def main():
         raw_en = fetch_app_details(appid, "english")
         time.sleep(1)
 
-        reviews = fetch_reviews(appid)
+        reviews = all_reviews.get(appid) or load_previous_reviews(appid)
 
         info = extract_game_info(raw_ja, raw_en, reviews)
         info["slug"] = slug

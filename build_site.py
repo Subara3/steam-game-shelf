@@ -7,7 +7,7 @@ import json
 import re
 import shutil
 import urllib.request
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -335,6 +335,22 @@ def cleanup_orphaned_articles(articles: dict, articles_en: dict | None = None):
         print(f"  計{cleaned}件の孤立記事を削除")
 
 
+LOW_MIN_DAYS = 90  # これより記録の短い作品には「最安」を付けない
+
+
+def record_low_months(game: dict, records: list[dict]) -> int:
+    """セール中の値段が、手元の記録の中で最も安い（同額を含む）なら、記録の長さを月数で返す。違えば 0"""
+    price = game.get("price_final") or 0
+    records = [r for r in records if r.get("price_final")]
+    if not price or not game.get("discount_percent") or not records:
+        return 0
+    first = date.fromisoformat(records[0]["date"])
+    days = (date.fromisoformat(records[-1]["date"]) - first).days
+    if days < LOW_MIN_DAYS or price > min(r["price_final"] for r in records):
+        return 0
+    return int(days / 30.4)
+
+
 def build_data_json(snapshot: dict, history: dict, articles: dict, articles_en: dict = None):
     """site/data/ にダッシュボード用JSONを出力"""
     data_dir = SITE_DIR / "data"
@@ -346,6 +362,8 @@ def build_data_json(snapshot: dict, history: dict, articles: dict, articles_en: 
         with open(GAMES_PATH, encoding="utf-8") as f:
             for entry in json.load(f).get("games", []):
                 game_master[entry["appid"]] = entry
+    # games.json は追加した順に並んでいる（末尾が新しい）
+    added_order = {appid: i for i, appid in enumerate(game_master)}
 
     # ゲーム一覧（記事有無フラグ + recommend 付き）
     games = []
@@ -375,6 +393,8 @@ def build_data_json(snapshot: dict, history: dict, articles: dict, articles_en: 
         # 日本語説明の手動上書き
         if master.get("desc_ja"):
             g["short_description_ja"] = master["desc_ja"]
+        g["low_months"] = record_low_months(g, history.get(str(g.get("appid")), []))
+        g["added_order"] = added_order.get(g.get("appid"), -1)
         games.append(g)
 
     # coming_soon / free_section ゲームがスナップショットに無い場合、マスターから補完

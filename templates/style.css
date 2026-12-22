@@ -382,6 +382,21 @@ body {
   box-shadow: 0 3px 8px rgba(0, 0, 0, 0.45);
 }
 
+/* 記録の中で最も安いとき */
+.low-stamp {
+  position: absolute;
+  right: 0.6rem;
+  bottom: -0.7rem;
+  padding: 0.18rem 0.5rem;
+  background: var(--gold);
+  border-radius: 3px;
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 0.72rem;
+  white-space: nowrap;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.45);
+}
+
 .sale-info {
   display: flex;
   flex-direction: column;
@@ -981,6 +996,10 @@ body {
   border: 1px dashed var(--line);
   border-radius: var(--radius);
   overflow: hidden;
+}
+
+.ad-slot-inline:has(.adsbygoogle[data-ad-status="unfilled"]) {
+  display: none;
 }
 
 .ad-slot-inline .adsbygoogle {
@@ -1891,6 +1910,15 @@ nav.breadcrumb > span:last-child {
     padding: 0.1rem 0.35rem;
     font-size: 0.68rem;
     transform: none;
+  }
+
+  .game-img-wrap .low-stamp {
+    top: 0.35rem;
+    bottom: auto;
+    left: 0.35rem;
+    right: auto;
+    padding: 0.1rem 0.35rem;
+    font-size: 0.66rem;
   }
 
   .game-body {

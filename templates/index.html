@@ -135,6 +135,7 @@ if (/(^|\.)subara3\.com$/.test(location.hostname)) {
             <div class="sale-img-wrap">
               <img :src="g.header_image" :alt="gameName(g)" loading="lazy" width="460" height="215">
               <span class="sale-stamp" x-text="`-${g.discount_percent}%`"></span>
+              <span class="low-stamp" x-show="g.low_months > 0" x-text="lowText(g)"></span>
             </div>
             <div class="sale-info">
               <span class="sale-name" x-text="gameName(g)" :title="gameName(g)"></span>
@@ -170,6 +171,7 @@ if (/(^|\.)subara3\.com$/.test(location.hostname)) {
       <div class="sidebar-section">
         <h3 x-text="t('sort')"></h3>
         <select x-model="sortKey" class="sort-select" :aria-label="t('sort')">
+          <option value="added" x-text="t('sortAdded')"></option>
           <option value="name" x-text="t('sortName')"></option>
           <option value="price_asc" x-text="t('sortPriceAsc')"></option>
           <option value="price_desc" x-text="t('sortPriceDesc')"></option>
@@ -183,6 +185,7 @@ if (/(^|\.)subara3\.com$/.test(location.hostname)) {
         <select x-model="saleFilter" class="sort-select" :aria-label="t('sale')">
           <option value="off" x-text="t('genreAll')"></option>
           <option value="all" x-text="t('saleAll')"></option>
+          <option value="low" x-text="t('saleLow')"></option>
           <option value="sale90" x-text="t('sale90')"></option>
           <option value="sale80" x-text="t('sale80')"></option>
           <option value="sale70" x-text="t('sale70')"></option>
@@ -269,7 +272,7 @@ if (/(^|\.)subara3\.com$/.test(location.hostname)) {
             <div style="display: contents">
               <!-- 6件ごとに広告を挿入 -->
               <template x-if="idx > 0 && idx % 6 === 0">
-                <div class="ad-slot-inline" x-init="$nextTick(() => { try { (adsbygoogle = window.adsbygoogle || []).push({}) } catch(e) {} })">
+                <div class="ad-slot-inline" x-init="hideDeadAd($el); $nextTick(() => { try { (adsbygoogle = window.adsbygoogle || []).push({}) } catch(e) {} })">
                   <ins class="adsbygoogle"
                     style="display:block"
                     data-ad-client="ca-pub-7086371722392050"
@@ -301,6 +304,7 @@ if (/(^|\.)subara3\.com$/.test(location.hostname)) {
                         <img :src="g.header_image" :alt="gameName(g)" class="game-header-img" loading="lazy" width="460" height="215">
                         <span class="r18-badge" x-show="isR18(g)" x-text="t('ageBadge')"></span>
                         <span class="card-stamp" x-show="g.discount_percent > 0" x-text="`-${g.discount_percent}%`"></span>
+                        <span class="low-stamp" x-show="g.low_months > 0" x-text="lowText(g)"></span>
                       </div>
                       <div class="game-body">
                         <p class="game-genre-line" x-text="gameMainGenres(g).slice(0, 3).join(' / ')"></p>
