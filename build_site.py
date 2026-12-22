@@ -642,7 +642,6 @@ def build_article_pages(articles: dict, lang: str = "ja", snapshot: dict | None 
             'The Wonderful Steam Game Shelf' if lang == "en"
             else 'すばらしきSteamゲームの本棚'
         )
-        kindle_label = "Kindle Shelf" if lang == "en" else "Kindleの本棚"
         header_class = "article-header has-cover" if ogp_card else "article-header"
 
         html = f"""<!DOCTYPE html>
@@ -733,7 +732,6 @@ if (/(^|\\.)subara3\\.com$/.test(location.hostname)) {{
     <nav class="footer-links" aria-label="Site links">
       <a href="{prefix}{"articles/en/about.html" if lang == "en" else "articles/about.html"}">{about_label}</a>
       <a href="https://subara3.com/">栖王ヴァルハラ３丁目</a>
-      <a href="https://books.subara3.com/">{kindle_label}</a>
       <a href="https://pulse.subara3.com/">PULSE</a>
     </nav>
     <p class="footer-credit">Steam data &copy; <a href="https://store.steampowered.com/" target="_blank" rel="noopener">Valve Corporation</a></p>
