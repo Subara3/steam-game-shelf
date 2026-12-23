@@ -73,17 +73,17 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 9160,
-  "total_reviews": 9157,
-  "total_positive": 8150,
-  "total_negative": 1007,
+  "recommendations_total": 9161,
+  "total_reviews": 9160,
+  "total_positive": 8152,
+  "total_negative": 1008,
   "review_score_desc": "Very Positive",
   "slug": "world-of-horror",
   "recommend": "niche",
   "tags_ja": [
     "ホラー",
-    "ドット絵",
     "ラヴクラフト",
+    "ドット絵",
     "精神的恐怖",
     "サバイバルホラー",
     "ポイント＆クリック",
@@ -92,13 +92,13 @@
   ],
   "tags_en": [
     "Horror",
-    "Pixel Graphics",
     "Lovecraftian",
+    "Pixel Graphics",
     "Psychological Horror",
     "Survival Horror",
     "Point & Click",
     "Roguelite",
     "Difficult"
   ],
-  "fetched_at": "2026-12-23T08:24:04.203724+09:00"
+  "fetched_at": "2026-12-24T08:19:59.283993+09:00"
 }

@@ -80,10 +80,10 @@
     }
   ],
   "demo_appid": 3347820,
-  "recommendations_total": 25827,
-  "total_reviews": 25824,
-  "total_positive": 22983,
-  "total_negative": 2841,
+  "recommendations_total": 25842,
+  "total_reviews": 25830,
+  "total_positive": 23247,
+  "total_negative": 2583,
   "review_score_desc": "Very Positive",
   "slug": "cloverpit",
   "recommend": "niche",
@@ -107,5 +107,5 @@
     "Horror",
     "3D"
   ],
-  "fetched_at": "2026-12-23T08:24:04.203724+09:00"
+  "fetched_at": "2026-12-24T08:19:59.283993+09:00"
 }

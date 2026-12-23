@@ -73,10 +73,10 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 60612,
-  "total_reviews": 60606,
-  "total_positive": 45454,
-  "total_negative": 15152,
+  "recommendations_total": 60624,
+  "total_reviews": 60620,
+  "total_positive": 45465,
+  "total_negative": 15155,
   "review_score_desc": "Mostly Positive",
   "slug": "oblivion-remastered",
   "recommend": "all",
@@ -100,5 +100,5 @@
     "Exploration",
     "First-Person"
   ],
-  "fetched_at": "2026-12-23T08:24:04.203724+09:00"
+  "fetched_at": "2026-12-24T08:19:59.283993+09:00"
 }
