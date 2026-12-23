@@ -1,5 +1,7 @@
 ---
 title: The Escapists 2 - 脱獄しましょー！
+seo_title: The Escapists 2の感想 - 脱獄しましょー！
+description: 刑務所で暮らしながら脱獄を目指す「The Escapists 2」の感想です。前作との違いや、パズルとしての手ごたえ、マルチプレイとSwitch版の遊びやすさを紹介します。
 appid: 641990
 tags: [シミュレーション, パズル, マルチプレイ, インディー]
 pet_safety: safe

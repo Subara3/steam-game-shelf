@@ -1,5 +1,7 @@
 ---
 title: Steamとは
+seo_title: Steamとは？ Switch版とどちらで買うか
+description: PCゲームの配信サービス「Steam」がどんなものかを紹介します。セールの値引き、MOD、PCを買い替えたときのゲームの扱いなど、Switch版と迷ったときの選び方が分かります。
 tags: [ガイド, Steam]
 order: 2
 ---

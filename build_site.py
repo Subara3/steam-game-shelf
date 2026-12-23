@@ -658,7 +658,7 @@ def build_article_pages(articles: dict, lang: str = "ja", snapshot: dict | None 
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title} | {site_name}</title>
+<title>{meta.get("seo_title", title)} | {site_name}</title>
 <meta name="description" content="{desc_text}">{keywords_tag}
 <link rel="canonical" href="{canonical_url}">{hreflang_tags}
 <link rel="sitemap" type="application/xml" href="https://steam.subara3.com/sitemap.xml">

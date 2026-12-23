@@ -1,5 +1,7 @@
 ---
 title: ［DE:］Fanastasis - 隠し通路の数は、君が思っている２０倍はある
+seo_title: ［DE:］Fanastasisの感想 - 隠し通路の数は、君が思っている２０倍はある
+description: 探索RPG「[DE:]Fanastasis」の感想です。大量の隠し通路を探すマップ探索と、好きな順番で進められる自由さを紹介します。フリーゲーム版と有料版の違い、Steamでの値段の推移も載せています。
 appid: 2882080
 tags: [RPG, 探索, インディー, ツクール]
 pet_safety: mixed

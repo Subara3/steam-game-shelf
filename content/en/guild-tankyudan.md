@@ -1,5 +1,6 @@
 ---
 title: Welcome to Guild Tankyudan! - Play It Right Now
+description: Our impressions of a deduction game about reading guild records to work out who survived, their rank and their class. For fans of Return of the Obra Dinn.
 appid: 4327530
 tags: [Mystery, Puzzle, Logic, Indie]
 pet_safety: safe

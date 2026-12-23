@@ -1,5 +1,6 @@
 ---
 title: Stardew Valley - The Quintessential Farming Sim
+description: Impressions of Stardew Valley after 100+ hours: farming, marriage and fishing, how multiplayer holds up, and who will enjoy it.
 appid: 413150
 tags: [Simulation, Farming, Indie, Multiplayer]
 pet_safety: safe

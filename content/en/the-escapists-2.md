@@ -1,5 +1,6 @@
 ---
 title: The Escapists 2 - Let's Break Out!
+description: Our impressions of The Escapists 2, the prison escape game: how it improves on the first, its puzzle side, multiplayer, and the Switch version.
 appid: 641990
 tags: [Simulation, Puzzle, Multiplayer, Indie]
 pet_safety: safe

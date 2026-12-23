@@ -1,5 +1,6 @@
 ---
 title: Balatro - Take That, Five of a Kind!
+description: Our impressions of Balatro, the poker roguelike deckbuilder: the joy of joker combos, similar games to try, and its Steam price history.
 appid: 2379780
 tags: [Roguelike, Card Game, Indie]
 pet_safety: none

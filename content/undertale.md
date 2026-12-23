@@ -1,5 +1,7 @@
 ---
 title: Undertale - こっちを見てくるRPG
+seo_title: Undertaleの感想 - こっちを見てくるRPG
+description: RPG「Undertale」の感想です。遊び方に合わせて変わるセリフの面白さと、普段RPGを遊ばない人にはすすめにくい理由を紹介します。日本語版やSwitch版の印象も書いています。
 appid: 391540
 tags: [RPG, インディー, 弾幕]
 recommend: niche

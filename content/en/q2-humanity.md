@@ -1,5 +1,6 @@
 ---
 title: Q2 HUMANITY - Huff... Puff...
+description: Our impressions of Q2 HUMANITY, the physics puzzle game you solve by drawing: brute-force solutions, and what to know before playing multiplayer.
 appid: 2357950
 tags: [Puzzle, Physics, Multiplayer, Indie]
 pet_safety: safe

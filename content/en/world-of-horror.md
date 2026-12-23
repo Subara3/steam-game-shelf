@@ -1,5 +1,6 @@
 ---
 title: World of Horror - Is It Scary?
+description: Our impressions of World of Horror, a Lovecraft-inspired horror RPG about managing luck and resources, with a remarkably accurate take on Japan.
 appid: 913740
 tags: [Horror, RPG, Indie, Lovecraftian]
 pet_safety: mixed

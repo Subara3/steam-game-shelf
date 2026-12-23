@@ -1,5 +1,6 @@
 ---
 title: One Way Heroics - Ever Onward, to the Right
+description: Our impressions of One Way Heroics, the roguelike where you only move right: class strategies, companion endings, Steam vs. Switch, and price history.
 appid: 266210
 tags: [Roguelike, RPG, Indie]
 pet_safety: minor

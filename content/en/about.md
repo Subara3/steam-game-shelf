@@ -1,5 +1,6 @@
 ---
 title: About This Site
+description: Meet Dr. Scala and Kotori, the guides of this Steam game bookshelf, and read the site policy.
 tags: [Site Info]
 emotelab: 4301100
 order: 1

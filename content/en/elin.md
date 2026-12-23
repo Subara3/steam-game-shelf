@@ -1,5 +1,6 @@
 ---
 title: Elin - The Bottomless Roguelike
+description: Our impressions of Elin, the open-ended roguelike RPG: why it is already fun in Early Access, stats with no real cap, and its Steam price history.
 appid: 2135150
 tags: [Roguelike, Open World, RPG, Early Access]
 pet_safety: mild

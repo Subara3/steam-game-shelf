@@ -1,5 +1,6 @@
 ---
 title: What Is Steam?
+description: What Steam is and how it works: big sales, mods, keeping your games when you change PCs, and how to choose between Steam and Switch versions.
 tags: [Guide, Steam]
 order: 2
 ---

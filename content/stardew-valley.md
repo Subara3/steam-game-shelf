@@ -1,5 +1,7 @@
 ---
 title: Stardew Valley - 定番ぼくもの系列のゲーム
+seo_title: Stardew Valleyの感想 - 定番ぼくもの系列のゲーム
+description: 牧場ゲーム「Stardew Valley」を100時間以上遊んだ感想です。牧場経営や結婚、釣りの楽しさ、マルチプレイの使い勝手、洋ゲーらしさが気になる点と、向いている人を紹介します。
 appid: 413150
 tags: [シミュレーション, 牧場, インディー, マルチプレイ]
 pet_safety: safe

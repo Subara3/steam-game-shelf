@@ -1,5 +1,7 @@
 ---
 title: Q2 HUMANITY - ぜえ、ぜえ……。
+seo_title: Q2 HUMANITYの感想 - ぜえ、ぜえ……。
+description: 線や図形を描いてお題を解く物理パズル「Q2 HUMANITY」の感想です。ごり押しでも解ける面白さと、マルチプレイで遊ぶときの楽しさや注意点を紹介します。
 appid: 2357950
 tags: [パズル, 物理シミュレーション, マルチプレイ, インディー]
 pet_safety: safe

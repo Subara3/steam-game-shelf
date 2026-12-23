@@ -1,5 +1,6 @@
 ---
 title: Undertale - The RPG That Watches You Back
+description: Our impressions of Undertale: dialogue that reacts to how you play, and why we hesitate to recommend it to people new to RPGs.
 appid: 391540
 tags: [RPG, Indie, Bullet Hell]
 recommend: niche
