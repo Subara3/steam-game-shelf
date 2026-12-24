@@ -7,8 +7,8 @@
   "short_description_ja": "料理を作って運び、レストランをデザインして装飾し、自動生成ロケーションで新たなアイテム、能力、メニューを獲得しながら食の王国を拡大していこう。従来のクッキングアクションに永続型のローグライト進行要素が融合。フレンドを雇うもよし、すべてを自分でこなすもよし！",
   "short_description_en": "Cook and serve your dishes, design and decorate your restaurants, and expand your culinary kingdom with new unlocks, abilities and dishes in procedurally-generated locations. Classic cooking action with permanent roguelite progression. Hire your friends - or do it all yourself!",
   "short_description": "料理を作って運び、レストランをデザインして装飾し、自動生成ロケーションで新たなアイテム、能力、メニューを獲得しながら食の王国を拡大していこう。従来のクッキングアクションに永続型のローグライト進行要素が融合。フレンドを雇うもよし、すべてを自分でこなすもよし！",
-  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1599600/fb43872161bed61b812c1875810f5a7b5f120ef9/header_alt_assets_21.jpg?t=1797837624",
-  "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1599600/f7b985ba658bd7fde956747a8539393685017bcc/capsule_231x87_alt_assets_21.jpg?t=1797837624",
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1599600/eb8fa3ad44fb5b4e4de4ef402101a55063797958/header.jpg?t=1797837624",
+  "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1599600/504aa360f0c23754a2ea3bc3adb6b3f880f1eb70/capsule_231x87.jpg?t=1797837624",
   "developers": [
     "It's happening"
   ],
@@ -82,7 +82,7 @@
     }
   ],
   "demo_appid": 1755940,
-  "recommendations_total": 19626,
+  "recommendations_total": 19630,
   "total_reviews": 19610,
   "total_positive": 18433,
   "total_negative": 1177,
@@ -110,5 +110,5 @@
     "Roguelike",
     "Cute"
   ],
-  "fetched_at": "2026-12-24T08:19:59.283993+09:00"
+  "fetched_at": "2026-12-25T08:08:14.815941+09:00"
 }

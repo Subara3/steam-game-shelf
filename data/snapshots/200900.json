@@ -81,10 +81,10 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 5320,
-  "total_reviews": 5306,
-  "total_positive": 4882,
-  "total_negative": 424,
+  "recommendations_total": 5322,
+  "total_reviews": 5322,
+  "total_positive": 4896,
+  "total_negative": 426,
   "review_score_desc": "Very Positive",
   "slug": "cave-story",
   "recommend": "all",
@@ -109,5 +109,5 @@
     "Cute",
     "Story Rich"
   ],
-  "fetched_at": "2026-12-24T08:19:59.283993+09:00"
+  "fetched_at": "2026-12-25T08:08:14.815941+09:00"
 }

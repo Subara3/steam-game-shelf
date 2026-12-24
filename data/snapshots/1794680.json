@@ -46,7 +46,7 @@
     "ファミリーシェアリング"
   ],
   "release_date_ja": "2022年10月20日",
-  "release_date_en": "21 Oct, 2022",
+  "release_date_en": "20 Oct, 2022",
   "release_date": "2022年10月20日",
   "is_free": false,
   "price_initial": 49900,
@@ -90,9 +90,9 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 254994,
-  "total_reviews": 254993,
-  "total_positive": 249893,
+  "recommendations_total": 255008,
+  "total_reviews": 254996,
+  "total_positive": 249896,
   "total_negative": 5100,
   "review_score_desc": "Overwhelmingly Positive",
   "slug": "vampire-survivors",
@@ -117,5 +117,5 @@
     "Indie",
     "Singleplayer"
   ],
-  "fetched_at": "2026-12-24T08:19:59.283993+09:00"
+  "fetched_at": "2026-12-25T08:08:14.815941+09:00"
 }

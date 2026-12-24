@@ -90,9 +90,9 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 52240,
-  "total_reviews": 52232,
-  "total_positive": 48053,
+  "recommendations_total": 52249,
+  "total_reviews": 52242,
+  "total_positive": 48063,
   "total_negative": 4179,
   "review_score_desc": "Very Positive",
   "slug": "core-keeper",
@@ -118,5 +118,5 @@
     "Crafting",
     "Co-op"
   ],
-  "fetched_at": "2026-12-24T08:19:59.283993+09:00"
+  "fetched_at": "2026-12-25T08:08:14.815941+09:00"
 }
