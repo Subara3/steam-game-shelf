@@ -77,10 +77,10 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 24484,
-  "total_reviews": 24436,
-  "total_positive": 23703,
-  "total_negative": 733,
+  "recommendations_total": 24494,
+  "total_reviews": 24485,
+  "total_positive": 23750,
+  "total_negative": 735,
   "review_score_desc": "Overwhelmingly Positive",
   "slug": "there-is-no-game",
   "recommend": "all",
@@ -104,5 +104,5 @@
     "Comedy",
     "Casual"
   ],
-  "fetched_at": "2026-12-25T08:08:14.815941+09:00"
+  "fetched_at": "2026-12-26T08:05:26.356137+09:00"
 }

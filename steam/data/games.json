@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "timestamp": "2026-12-25T08:08:14.815941+09:00",
+  "date": "2026-12-26",
+  "timestamp": "2026-12-26T08:05:26.356137+09:00",
   "games": [
     {
       "appid": 2379780,
@@ -82,7 +82,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 164688,
+      "recommendations_total": 164728,
       "total_reviews": 164309,
       "total_positive": 159380,
       "total_negative": 4929,
@@ -109,7 +109,7 @@
         "Strategy",
         "Replay Value"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": true,
       "article_title": "Balatro - くらえっ、ファイブカード！",
       "comment": "ローグライクデッキビルダー",
@@ -198,7 +198,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 913170,
+      "recommendations_total": 913448,
       "total_reviews": 912354,
       "total_positive": 894107,
       "total_negative": 18247,
@@ -225,7 +225,7 @@
         "Simulation",
         "Agriculture"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": true,
       "article_title": "Stardew Valley - 定番ぼくもの系列のゲーム",
       "comment": "牧場シミュレーション",
@@ -349,7 +349,7 @@
         "JRPG",
         "Traditional Roguelike"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": true,
       "article_title": "Elin - 果てなきローグライクの深淵",
       "comment": "Elona後継オープンワールドRPG",
@@ -425,7 +425,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 317140,
+      "recommendations_total": 317239,
       "total_reviews": 316287,
       "total_positive": 303636,
       "total_negative": 12651,
@@ -452,7 +452,7 @@
         "RPG",
         "Singleplayer"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": true,
       "article_title": "Undertale - こっちを見てくるRPG",
       "comment": "弾幕RPG",
@@ -525,7 +525,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 54976,
+      "recommendations_total": 55001,
       "total_reviews": 54742,
       "total_positive": 51457,
       "total_negative": 3285,
@@ -552,7 +552,7 @@
         "Gore",
         "Singleplayer"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "アブノーマリティ管理シミュレーション",
       "low_months": 10,
@@ -655,7 +655,7 @@
         "Turn-Based",
         "JRPG"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": true,
       "article_title": "片道勇者 - ひたすらに、右へ",
       "comment": "強制横スクロールRPG",
@@ -742,7 +742,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 42499,
+      "recommendations_total": 42524,
       "total_reviews": 42337,
       "total_positive": 39797,
       "total_negative": 2540,
@@ -769,7 +769,7 @@
         "Great Soundtrack",
         "Singleplayer"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "カードバトルRPG",
       "low_months": 10,
@@ -866,7 +866,7 @@
         }
       ],
       "demo_appid": 1439770,
-      "recommendations_total": 10298,
+      "recommendations_total": 10302,
       "total_reviews": 10292,
       "total_positive": 9572,
       "total_negative": 720,
@@ -893,7 +893,7 @@
         "Simulation",
         "Roguelike"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "ローグライクスロット",
       "low_months": 10,
@@ -981,10 +981,10 @@
         }
       ],
       "demo_appid": 3347820,
-      "recommendations_total": 25848,
-      "total_reviews": 25847,
-      "total_positive": 23004,
-      "total_negative": 2843,
+      "recommendations_total": 25856,
+      "total_reviews": 25850,
+      "total_positive": 23265,
+      "total_negative": 2585,
       "review_score_desc": "Very Positive",
       "slug": "cloverpit",
       "recommend": "niche",
@@ -1008,7 +1008,7 @@
         "Horror",
         "3D"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "ローグライトスロットホラー",
       "low_months": 10,
@@ -1094,7 +1094,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 214006,
+      "recommendations_total": 214060,
       "total_reviews": 213887,
       "total_positive": 207470,
       "total_negative": 6417,
@@ -1121,7 +1121,7 @@
         "Singleplayer",
         "Moddable"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "コロニーシミュレーション",
       "low_months": 10,
@@ -1211,7 +1211,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 120446,
+      "recommendations_total": 120477,
       "total_reviews": 120333,
       "total_positive": 110706,
       "total_negative": 9627,
@@ -1238,7 +1238,7 @@
         "Singleplayer",
         "Point & Click"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "テキストアドベンチャーRPG",
       "low_months": 10,
@@ -1329,7 +1329,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 6404,
+      "recommendations_total": 6412,
       "total_reviews": 6388,
       "total_positive": 6069,
       "total_negative": 319,
@@ -1356,7 +1356,7 @@
         "Supernatural",
         "Hand-drawn"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "本格謎解きホラーADV",
       "low_months": 10,
@@ -1442,7 +1442,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 2451,
+      "recommendations_total": 2453,
       "total_reviews": 2431,
       "total_positive": 2309,
       "total_negative": 122,
@@ -1469,7 +1469,7 @@
         "Gore",
         "Violent"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "伊勢志摩舞台の続編ホラーADV",
       "low_months": 10,
@@ -1545,10 +1545,10 @@
         }
       ],
       "demo_appid": 1224230,
-      "recommendations_total": 239433,
-      "total_reviews": 238045,
-      "total_positive": 228523,
-      "total_negative": 9522,
+      "recommendations_total": 239680,
+      "total_reviews": 239620,
+      "total_positive": 230035,
+      "total_negative": 9585,
       "review_score_desc": "Overwhelmingly Positive",
       "slug": "detroit-become-human",
       "recommend": "all",
@@ -1572,7 +1572,7 @@
         "Robots",
         "Futuristic"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "選択型アドベンチャー",
       "low_months": 10,
@@ -1686,7 +1686,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 10192,
+      "recommendations_total": 10212,
       "total_reviews": 10170,
       "total_positive": 9560,
       "total_negative": 610,
@@ -1713,7 +1713,7 @@
         "Wholesome",
         "Casual"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "鳥類テーマのボードゲーム",
       "low_months": 10,
@@ -1803,7 +1803,7 @@
         }
       ],
       "demo_appid": 1755940,
-      "recommendations_total": 19630,
+      "recommendations_total": 19635,
       "total_reviews": 19610,
       "total_positive": 18433,
       "total_negative": 1177,
@@ -1831,7 +1831,7 @@
         "Roguelike",
         "Cute"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "レストラン経営ローグライク",
       "low_months": 0,
@@ -1912,7 +1912,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 9160,
+      "recommendations_total": 9162,
       "total_reviews": 9160,
       "total_positive": 8152,
       "total_negative": 1008,
@@ -1939,7 +1939,7 @@
         "Roguelite",
         "Difficult"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": true,
       "article_title": "恐怖の世界 - こわいゲームですか？",
       "comment": "伊藤潤二風ホラーRPG",
@@ -2024,7 +2024,7 @@
         }
       ],
       "demo_appid": 1753260,
-      "recommendations_total": 138042,
+      "recommendations_total": 138094,
       "total_reviews": 137439,
       "total_positive": 131941,
       "total_negative": 5498,
@@ -2034,8 +2034,8 @@
       "tags_ja": [
         "カードバトル",
         "カードゲーム",
-        "物語性",
         "デッキ構築",
+        "物語性",
         "ホラー",
         "ローグライク",
         "ダーク",
@@ -2044,14 +2044,14 @@
       "tags_en": [
         "Card Battler",
         "Card Game",
-        "Story Rich",
         "Deckbuilding",
+        "Story Rich",
         "Horror",
         "Roguelike",
         "Dark",
         "Puzzle"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "カードゲーム×脱出ホラー",
       "low_months": 10,
@@ -2130,10 +2130,10 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 74072,
-      "total_reviews": 74006,
-      "total_positive": 71786,
-      "total_negative": 2220,
+      "recommendations_total": 74079,
+      "total_reviews": 74072,
+      "total_positive": 71850,
+      "total_negative": 2222,
       "review_score_desc": "Overwhelmingly Positive",
       "slug": "papers-please",
       "recommend": "all",
@@ -2157,7 +2157,7 @@
         "Multiple Endings",
         "Puzzle"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "入国審査シミュレーション",
       "low_months": 10,
@@ -2247,7 +2247,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 45670,
+      "recommendations_total": 45675,
       "total_reviews": 45610,
       "total_positive": 44242,
       "total_negative": 1368,
@@ -2274,7 +2274,7 @@
         "Anime",
         "Simulation"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "育成シミュレーション",
       "low_months": 10,
@@ -2348,7 +2348,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 10752,
+      "recommendations_total": 10758,
       "total_reviews": 10720,
       "total_positive": 10291,
       "total_negative": 429,
@@ -2375,7 +2375,7 @@
         "Adventure",
         "Pixel Graphics"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "推理アドベンチャー",
       "low_months": 10,
@@ -2502,7 +2502,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 25658,
+      "recommendations_total": 25668,
       "total_reviews": 25606,
       "total_positive": 23814,
       "total_negative": 1792,
@@ -2529,7 +2529,7 @@
         "Adventure",
         "LGBTQ+"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "資源管理サバイバルRPG",
       "low_months": 10,
@@ -2627,9 +2627,9 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 255008,
-      "total_reviews": 254996,
-      "total_positive": 249896,
+      "recommendations_total": 255045,
+      "total_reviews": 255014,
+      "total_positive": 249914,
       "total_negative": 5100,
       "review_score_desc": "Overwhelmingly Positive",
       "slug": "vampire-survivors",
@@ -2654,7 +2654,7 @@
         "Indie",
         "Singleplayer"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "ローグライクサバイバル",
       "low_months": 0,
@@ -2735,7 +2735,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 34112,
+      "recommendations_total": 34113,
       "total_reviews": 34093,
       "total_positive": 33070,
       "total_negative": 1023,
@@ -2762,7 +2762,7 @@
         "LGBTQ+",
         "Choices Matter"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "サイバーパンクバーテンダーADV",
       "low_months": 10,
@@ -2868,7 +2868,7 @@
         "Relaxing",
         "Futuristic"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "ファミレスADV",
       "low_months": 10,
@@ -2963,7 +2963,7 @@
         }
       ],
       "demo_appid": 1905120,
-      "recommendations_total": 14894,
+      "recommendations_total": 14897,
       "total_reviews": 14868,
       "total_positive": 13976,
       "total_negative": 892,
@@ -2991,7 +2991,7 @@
         "Mystery",
         "Point & Click"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "協力型パズルADV",
       "low_months": 0,
@@ -3066,7 +3066,7 @@
         }
       ],
       "demo_appid": 4334900,
-      "recommendations_total": 2018,
+      "recommendations_total": 2023,
       "total_reviews": 1967,
       "total_positive": 1908,
       "total_negative": 59,
@@ -3093,7 +3093,7 @@
         "2D",
         "Singleplayer"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": true,
       "article_title": "ギルド探求団へようこそ！ - やるのだ、いますぐ",
       "comment": "推理パズル",
@@ -3179,10 +3179,10 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 24484,
-      "total_reviews": 24436,
-      "total_positive": 23703,
-      "total_negative": 733,
+      "recommendations_total": 24494,
+      "total_reviews": 24485,
+      "total_positive": 23750,
+      "total_negative": 735,
       "review_score_desc": "Overwhelmingly Positive",
       "slug": "there-is-no-game",
       "recommend": "all",
@@ -3206,7 +3206,7 @@
         "Comedy",
         "Casual"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "メタパズルADV",
       "low_months": 0,
@@ -3304,7 +3304,7 @@
         "Indie",
         "2D"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "論理パズルローグライク",
       "low_months": 10,
@@ -3412,7 +3412,7 @@
         "Exploration",
         "Comedy"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "メタRPGバグアドベンチャー",
       "low_months": 10,
@@ -3501,10 +3501,10 @@
         }
       ],
       "demo_appid": 3369090,
-      "recommendations_total": 31596,
-      "total_reviews": 31579,
-      "total_positive": 30316,
-      "total_negative": 1263,
+      "recommendations_total": 31612,
+      "total_reviews": 31596,
+      "total_positive": 30332,
+      "total_negative": 1264,
       "review_score_desc": "Overwhelmingly Positive",
       "slug": "magical-girl-witch-trials",
       "recommend": "niche",
@@ -3529,7 +3529,7 @@
         "Story Rich",
         "Sexual Content"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "魔法少女×裁判ADV",
       "low_months": 10,
@@ -3613,7 +3613,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 227029,
+      "recommendations_total": 227088,
       "total_reviews": 226588,
       "total_positive": 212993,
       "total_negative": 13595,
@@ -3640,7 +3640,7 @@
         "Moddable",
         "Dragons"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "オープンワールドRPG",
       "low_months": 0,
@@ -3704,7 +3704,7 @@
       ],
       "movies": [],
       "demo_appid": null,
-      "recommendations_total": 2833,
+      "recommendations_total": 2834,
       "total_reviews": 2830,
       "total_positive": 2604,
       "total_negative": 226,
@@ -3731,7 +3731,7 @@
         "Singleplayer",
         "Moddable"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "ターン制文明シミュレーション",
       "low_months": 10,
@@ -3811,7 +3811,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 38225,
+      "recommendations_total": 38254,
       "total_reviews": 38221,
       "total_positive": 37074,
       "total_negative": 1147,
@@ -3838,7 +3838,7 @@
         "Cute",
         "Simulation"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "農場シミュレーションRPG",
       "low_months": 10,
@@ -3959,8 +3959,8 @@
       ],
       "demo_appid": 3498190,
       "recommendations_total": 5178,
-      "total_reviews": 5175,
-      "total_positive": 4709,
+      "total_reviews": 5180,
+      "total_positive": 4714,
       "total_negative": 466,
       "review_score_desc": "Very Positive",
       "slug": "gogh",
@@ -3985,7 +3985,7 @@
         "Sandbox",
         "Decorating"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "tool": true,
       "comment": "アバター集中タイマー",
@@ -4079,7 +4079,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 143327,
+      "recommendations_total": 143346,
       "total_reviews": 143204,
       "total_positive": 130316,
       "total_negative": 12888,
@@ -4106,7 +4106,7 @@
         "Difficult",
         "Turn-Based"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "ゴシックダンジョンRPG",
       "low_months": 10,
@@ -4233,7 +4233,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 293554,
+      "recommendations_total": 293573,
       "total_reviews": 293292,
       "total_positive": 237567,
       "total_negative": 55725,
@@ -4260,7 +4260,7 @@
         "Atmospheric",
         "Shooter"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "ポストアポカリプスRPG",
       "low_months": 10,
@@ -4373,7 +4373,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 831662,
+      "recommendations_total": 831904,
       "total_reviews": 831012,
       "total_positive": 806082,
       "total_negative": 24930,
@@ -4402,7 +4402,7 @@
         "Action",
         "Survival"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "Co-opゾンビFPS",
       "low_months": 0,
@@ -4493,7 +4493,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 81006,
+      "recommendations_total": 81032,
       "total_reviews": 80886,
       "total_positive": 78459,
       "total_negative": 2427,
@@ -4520,7 +4520,7 @@
         "Multiple Endings",
         "Hand-drawn"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "心理ホラーRPG",
       "low_months": 10,
@@ -4599,7 +4599,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 61000,
+      "recommendations_total": 61049,
       "total_reviews": 60815,
       "total_positive": 59599,
       "total_negative": 1216,
@@ -4626,7 +4626,7 @@
         "Puzzle",
         "Singleplayer"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "メタナラティブADV",
       "low_months": 10,
@@ -4735,7 +4735,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 6057,
+      "recommendations_total": 6061,
       "total_reviews": 6044,
       "total_positive": 4412,
       "total_negative": 1632,
@@ -4763,7 +4763,7 @@
         "Simulation",
         "Local Multiplayer"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "協力クッキングアクション",
       "low_months": 10,
@@ -4851,7 +4851,7 @@
         }
       ],
       "demo_appid": 410,
-      "recommendations_total": 176774,
+      "recommendations_total": 176844,
       "total_reviews": 176243,
       "total_positive": 172718,
       "total_negative": 3525,
@@ -4879,7 +4879,7 @@
         "Comedy",
         "Female Protagonist"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "ポータルパズルFPS",
       "low_months": 0,
@@ -5077,7 +5077,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 394775,
+      "recommendations_total": 394855,
       "total_reviews": 394119,
       "total_positive": 386237,
       "total_negative": 7882,
@@ -5105,7 +5105,7 @@
         "Puzzle Platformer",
         "Funny"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "ポータルパズルFPS",
       "low_months": 0,
@@ -5232,7 +5232,7 @@
         "Relaxing",
         "Building"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "ボクセル農場シミュレーション",
       "low_months": 10,
@@ -5364,7 +5364,7 @@
         "Local Multiplayer",
         "Action"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "協力線路敷設アクション",
       "low_months": 10,
@@ -5470,7 +5470,7 @@
         "Post-apocalyptic",
         "Agriculture"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "終末レストランADV",
       "low_months": 10,
@@ -5551,7 +5551,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 333,
+      "recommendations_total": 334,
       "total_reviews": 332,
       "total_positive": 269,
       "total_negative": 63,
@@ -5578,7 +5578,7 @@
         "City Builder",
         "2D"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "ハンバーガー経営シミュレーション",
       "low_months": 10,
@@ -5708,7 +5708,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 772738,
+      "recommendations_total": 772857,
       "total_reviews": 772390,
       "total_positive": 741494,
       "total_negative": 30896,
@@ -5735,7 +5735,7 @@
         "CRPG",
         "Fantasy"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "大型RPG",
       "low_months": 10,
@@ -5840,7 +5840,7 @@
         "Life Sim",
         "Sandbox"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "竜の背中で村運営シミュレーション",
       "low_months": 10,
@@ -5951,7 +5951,7 @@
         }
       ],
       "demo_appid": 452280,
-      "recommendations_total": 198966,
+      "recommendations_total": 198988,
       "total_reviews": 195102,
       "total_positive": 189249,
       "total_negative": 5853,
@@ -5979,7 +5979,7 @@
         "Multiplayer",
         "Survival"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "工場自動化シミュレーション",
       "low_months": 0,
@@ -6073,7 +6073,7 @@
         "Lore-Rich",
         "Story Rich"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "謎解きADV",
       "low_months": 0,
@@ -6178,7 +6178,7 @@
         "Dark Humor",
         "Walking Simulator"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "フリーゲーム",
       "low_months": 0,
@@ -6278,7 +6278,7 @@
         "Dark Comedy",
         "Dystopian "
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "わんわんフリーゲーム",
       "low_months": 0,
@@ -6403,7 +6403,7 @@
         "Character Customization",
         "Casual"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "デスクトップ猫",
       "low_months": 0,
@@ -6483,7 +6483,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 21921,
+      "recommendations_total": 21928,
       "total_reviews": 21871,
       "total_positive": 21434,
       "total_negative": 437,
@@ -6510,7 +6510,7 @@
         "2D",
         "Indie"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "tool": true,
       "comment": "ドット絵エディタ",
@@ -6606,7 +6606,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 2043,
+      "recommendations_total": 2044,
       "total_reviews": 2043,
       "total_positive": 1757,
       "total_negative": 286,
@@ -6633,7 +6633,7 @@
         "Party-Based RPG",
         "Top-Down"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "tool": true,
       "comment": "RPG制作ツール",
@@ -6745,7 +6745,7 @@
         "2D",
         "Singleplayer"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "tool": true,
       "comment": "RPG制作ツール",
@@ -6825,7 +6825,7 @@
         }
       ],
       "demo_appid": 3550820,
-      "recommendations_total": 3998,
+      "recommendations_total": 4000,
       "total_reviews": 3985,
       "total_positive": 3826,
       "total_negative": 159,
@@ -6852,7 +6852,7 @@
         "Relaxing",
         "Indie"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "tool": true,
       "comment": "Lo-Fiデスクトップカスタマイズ",
@@ -6933,7 +6933,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 1241,
+      "recommendations_total": 1242,
       "total_reviews": 1229,
       "total_positive": 1180,
       "total_negative": 49,
@@ -6960,7 +6960,7 @@
         "Utilities",
         "Software"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "tool": true,
       "comment": "表情アニメーション作成",
@@ -7067,7 +7067,7 @@
         "Anime",
         "Singleplayer"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "tool": true,
       "comment": "3D RPG制作ツール",
@@ -7163,7 +7163,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 36716,
+      "recommendations_total": 36733,
       "total_reviews": 36667,
       "total_positive": 35567,
       "total_negative": 1100,
@@ -7190,7 +7190,7 @@
         "Singleplayer",
         "Crime"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "法廷バトルADV",
       "low_months": 10,
@@ -7281,7 +7281,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 5210,
+      "recommendations_total": 5215,
       "total_reviews": 5210,
       "total_positive": 4845,
       "total_negative": 365,
@@ -7308,7 +7308,7 @@
         "3D",
         "Story Rich"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "明治時代の法廷バトルADV",
       "low_months": 10,
@@ -7391,7 +7391,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 38411,
+      "recommendations_total": 38432,
       "total_reviews": 38220,
       "total_positive": 36691,
       "total_negative": 1529,
@@ -7418,7 +7418,7 @@
         "Singleplayer",
         "Psychological Horror"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "学級裁判デスゲームADV",
       "low_months": 10,
@@ -7501,7 +7501,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 32088,
+      "recommendations_total": 32106,
       "total_reviews": 31999,
       "total_positive": 30399,
       "total_negative": 1600,
@@ -7528,7 +7528,7 @@
         "Singleplayer",
         "Psychological Horror"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "学級裁判デスゲームADV続編",
       "low_months": 0,
@@ -7605,7 +7605,7 @@
         }
       ],
       "demo_appid": 589120,
-      "recommendations_total": 22756,
+      "recommendations_total": 22761,
       "total_reviews": 22701,
       "total_positive": 18615,
       "total_negative": 4086,
@@ -7632,7 +7632,7 @@
         "Great Soundtrack",
         "Singleplayer"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "学級裁判デスゲームADV完結編",
       "low_months": 0,
@@ -7714,7 +7714,7 @@
         }
       ],
       "demo_appid": 1971230,
-      "recommendations_total": 6689,
+      "recommendations_total": 6691,
       "total_reviews": 6664,
       "total_positive": 6464,
       "total_negative": 200,
@@ -7741,7 +7741,7 @@
         "Singleplayer",
         "Visual Novel"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "死者の魂で運命を変えるADV",
       "low_months": 10,
@@ -7817,7 +7817,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 33316,
+      "recommendations_total": 33328,
       "total_reviews": 33200,
       "total_positive": 31872,
       "total_negative": 1328,
@@ -7844,7 +7844,7 @@
         "Indie",
         "Great Soundtrack"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "死因推理ADV",
       "low_months": 0,
@@ -7960,7 +7960,7 @@
         "Cute",
         "Isometric"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "七福神マルチエンディングADV",
       "low_months": 10,
@@ -8061,7 +8061,7 @@
         "2D",
         "Cute"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "街づくりパズル体験版",
       "low_months": 0,
@@ -8152,7 +8152,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 281836,
+      "recommendations_total": 281914,
       "total_reviews": 281685,
       "total_positive": 250700,
       "total_negative": 30985,
@@ -8179,7 +8179,7 @@
         "Character Customization",
         "Exploration"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "魔法学校オープンワールドRPG",
       "low_months": 10,
@@ -8291,7 +8291,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 38667,
+      "recommendations_total": 38674,
       "total_reviews": 38617,
       "total_positive": 35528,
       "total_negative": 3089,
@@ -8318,7 +8318,7 @@
         "Indie",
         "2D"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "錬金術シミュレーション",
       "low_months": 10,
@@ -8424,7 +8424,7 @@
         "Indie",
         "Online Co-Op"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "ゆる釣りマルチプレイ",
       "low_months": 0,
@@ -8505,7 +8505,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 60636,
+      "recommendations_total": 60653,
       "total_reviews": 60620,
       "total_positive": 45465,
       "total_negative": 15155,
@@ -8532,7 +8532,7 @@
         "Exploration",
         "First-Person"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "名作オープンワールドRPGリマスター",
       "low_months": 10,
@@ -8604,7 +8604,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 1621,
+      "recommendations_total": 1622,
       "total_reviews": 1607,
       "total_positive": 1527,
       "total_negative": 80,
@@ -8631,7 +8631,7 @@
         "2D",
         "Solitaire"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "ワンターン制デッキ構築ローグライト",
       "low_months": 10,
@@ -8731,7 +8731,7 @@
         "Retro",
         "Female Protagonist"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "高難度ダンジョンアクション",
       "low_months": 10,
@@ -8825,7 +8825,7 @@
         }
       ],
       "demo_appid": 1678010,
-      "recommendations_total": 10072,
+      "recommendations_total": 10080,
       "total_reviews": 10029,
       "total_positive": 9728,
       "total_negative": 301,
@@ -8852,7 +8852,7 @@
         "Story Rich",
         "2D"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "推理ワード穴埋めミステリー",
       "low_months": 10,
@@ -8956,7 +8956,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 67091,
+      "recommendations_total": 67115,
       "total_reviews": 66978,
       "total_positive": 61620,
       "total_negative": 5358,
@@ -8983,7 +8983,7 @@
         "RPG",
         "Funny"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "猫ローグライク育成RPG",
       "low_months": 10,
@@ -9086,10 +9086,10 @@
         "Text-Based",
         "Story Rich"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "捜査資料を読む法廷ミステリー",
-      "low_months": 9,
+      "low_months": 10,
       "added_order": 77
     },
     {
@@ -9203,7 +9203,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 23743,
+      "recommendations_total": 23744,
       "total_reviews": 23734,
       "total_positive": 22547,
       "total_negative": 1187,
@@ -9232,10 +9232,10 @@
         "Difficult",
         "Female Protagonist"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "リズムで潜るローグライク",
-      "low_months": 9,
+      "low_months": 10,
       "added_order": 78
     },
     {
@@ -9340,7 +9340,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 25995,
+      "recommendations_total": 25999,
       "total_reviews": 25989,
       "total_positive": 25469,
       "total_negative": 520,
@@ -9368,10 +9368,10 @@
         "Local Co-Op",
         "Singleplayer"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "1ボタン心拍リズムアクション",
-      "low_months": 9,
+      "low_months": 10,
       "added_order": 79
     },
     {
@@ -9466,7 +9466,7 @@
         "Collectathon",
         "Story Rich"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": true,
       "article_title": "［DE:］Fanastasis - 隠し通路の数は、君が思っている２０倍はある",
       "comment": "隠し通路だらけの探索RPG",
@@ -9556,7 +9556,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 5322,
+      "recommendations_total": 5323,
       "total_reviews": 5322,
       "total_positive": 4896,
       "total_negative": 426,
@@ -9584,7 +9584,7 @@
         "Cute",
         "Story Rich"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "探索2Dアクションの名作",
       "low_months": 0,
@@ -9682,7 +9682,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 52249,
+      "recommendations_total": 52260,
       "total_reviews": 52242,
       "total_positive": 48063,
       "total_negative": 4179,
@@ -9710,7 +9710,7 @@
         "Crafting",
         "Co-op"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "協力型採掘サンドボックス",
       "low_months": 6,
@@ -9790,7 +9790,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 3016,
+      "recommendations_total": 3039,
       "total_reviews": 2935,
       "total_positive": 2818,
       "total_negative": 117,
@@ -9817,7 +9817,7 @@
         "Investigation",
         "2D"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "死因特定ミステリー",
       "low_months": 3,
@@ -9920,7 +9920,7 @@
         "Cats",
         "Singleplayer"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "猫を呼び出すアドベンチャー",
       "low_months": 0,
@@ -10012,7 +10012,7 @@
         }
       ],
       "demo_appid": 3753800,
-      "recommendations_total": 4004,
+      "recommendations_total": 4029,
       "total_reviews": 3865,
       "total_positive": 3556,
       "total_negative": 309,
@@ -10039,7 +10039,7 @@
         "Violent",
         "Investigation"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "featured": true,
       "comment": "認知異常×デスゲーム推理ADV",
@@ -10127,7 +10127,7 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 1299,
+      "recommendations_total": 1302,
       "total_reviews": 1271,
       "total_positive": 1093,
       "total_negative": 178,
@@ -10154,7 +10154,7 @@
         "Crime",
         "Turn-Based Tactics"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "証言の嘘を見抜く推理ローグライト",
       "low_months": 0,
@@ -10244,10 +10244,10 @@
         }
       ],
       "demo_appid": null,
-      "recommendations_total": 56758,
-      "total_reviews": 56229,
-      "total_positive": 53418,
-      "total_negative": 2811,
+      "recommendations_total": 57633,
+      "total_reviews": 56947,
+      "total_positive": 54100,
+      "total_negative": 2847,
       "review_score_desc": "Overwhelmingly Positive",
       "slug": "pukey-goddess-shot-trick",
       "recommend": "all",
@@ -10259,7 +10259,7 @@
         "インディー",
         "ローグライト",
         "精神的恐怖",
-        "変態"
+        "かわいい"
       ],
       "tags_en": [
         "Gambling",
@@ -10269,9 +10269,9 @@
         "Indie",
         "Roguelite",
         "Psychological Horror",
-        "Hentai"
+        "Cute"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "悪魔とロシアンルーレット飲み",
       "low_months": 0,
@@ -10367,7 +10367,7 @@
         }
       ],
       "demo_appid": 1992090,
-      "recommendations_total": 35136,
+      "recommendations_total": 35146,
       "total_reviews": 35070,
       "total_positive": 27355,
       "total_negative": 7715,
@@ -10394,7 +10394,7 @@
         "Dating Sim",
         "Wuxia"
       ],
-      "fetched_at": "2026-12-25T08:08:14.815941+09:00",
+      "fetched_at": "2026-12-26T08:05:26.356137+09:00",
       "has_article": false,
       "comment": "武侠アドベンチャーRPG",
       "low_months": 0,

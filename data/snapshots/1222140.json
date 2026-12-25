@@ -68,10 +68,10 @@
     }
   ],
   "demo_appid": 1224230,
-  "recommendations_total": 239433,
-  "total_reviews": 238045,
-  "total_positive": 228523,
-  "total_negative": 9522,
+  "recommendations_total": 239680,
+  "total_reviews": 239620,
+  "total_positive": 230035,
+  "total_negative": 9585,
   "review_score_desc": "Overwhelmingly Positive",
   "slug": "detroit-become-human",
   "recommend": "all",
@@ -95,5 +95,5 @@
     "Robots",
     "Futuristic"
   ],
-  "fetched_at": "2026-12-25T08:08:14.815941+09:00"
+  "fetched_at": "2026-12-26T08:05:26.356137+09:00"
 }
