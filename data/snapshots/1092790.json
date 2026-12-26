@@ -76,7 +76,7 @@
     }
   ],
   "demo_appid": 1753260,
-  "recommendations_total": 138094,
+  "recommendations_total": 138167,
   "total_reviews": 137439,
   "total_positive": 131941,
   "total_negative": 5498,
@@ -86,8 +86,8 @@
   "tags_ja": [
     "カードバトル",
     "カードゲーム",
-    "デッキ構築",
     "物語性",
+    "デッキ構築",
     "ホラー",
     "ローグライク",
     "ダーク",
@@ -96,12 +96,12 @@
   "tags_en": [
     "Card Battler",
     "Card Game",
-    "Deckbuilding",
     "Story Rich",
+    "Deckbuilding",
     "Horror",
     "Roguelike",
     "Dark",
     "Puzzle"
   ],
-  "fetched_at": "2026-12-26T08:05:26.356137+09:00"
+  "fetched_at": "2026-12-27T07:11:53.062913+09:00"
 }

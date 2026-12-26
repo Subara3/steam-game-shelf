@@ -88,10 +88,10 @@
     }
   ],
   "demo_appid": 3288620,
-  "recommendations_total": 8816,
-  "total_reviews": 8796,
-  "total_positive": 8180,
-  "total_negative": 616,
+  "recommendations_total": 8821,
+  "total_reviews": 8817,
+  "total_positive": 8112,
+  "total_negative": 705,
   "review_score_desc": "Very Positive",
   "slug": "elin",
   "recommend": "niche",
@@ -115,5 +115,5 @@
     "JRPG",
     "Traditional Roguelike"
   ],
-  "fetched_at": "2026-12-26T08:05:26.356137+09:00"
+  "fetched_at": "2026-12-27T07:11:53.062913+09:00"
 }
