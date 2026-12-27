@@ -101,10 +101,10 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 6067,
-  "total_reviews": 6044,
-  "total_positive": 4412,
-  "total_negative": 1632,
+  "recommendations_total": 6078,
+  "total_reviews": 6071,
+  "total_positive": 4432,
+  "total_negative": 1639,
   "review_score_desc": "Mostly Positive",
   "slug": "overcooked-ayce",
   "recommend": "all",
@@ -129,5 +129,5 @@
     "Simulation",
     "Local Multiplayer"
   ],
-  "fetched_at": "2026-12-27T07:11:53.062913+09:00"
+  "fetched_at": "2026-12-28T07:31:52.074052+09:00"
 }

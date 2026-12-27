@@ -68,7 +68,7 @@
     }
   ],
   "demo_appid": 1224230,
-  "recommendations_total": 239915,
+  "recommendations_total": 240192,
   "total_reviews": 239620,
   "total_positive": 230035,
   "total_negative": 9585,
@@ -82,8 +82,8 @@
     "映画的",
     "シングルプレイヤー",
     "感動的",
-    "ロボット",
-    "未来的"
+    "未来的",
+    "ロボット"
   ],
   "tags_en": [
     "Choices Matter",
@@ -92,8 +92,8 @@
     "Cinematic",
     "Singleplayer",
     "Emotional",
-    "Robots",
-    "Futuristic"
+    "Futuristic",
+    "Robots"
   ],
-  "fetched_at": "2026-12-27T07:11:53.062913+09:00"
+  "fetched_at": "2026-12-28T07:31:52.074052+09:00"
 }
