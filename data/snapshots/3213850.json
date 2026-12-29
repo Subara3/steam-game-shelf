@@ -112,10 +112,10 @@
     }
   ],
   "demo_appid": 3498190,
-  "recommendations_total": 5185,
-  "total_reviews": 5180,
-  "total_positive": 4714,
-  "total_negative": 466,
+  "recommendations_total": 5188,
+  "total_reviews": 5187,
+  "total_positive": 4720,
+  "total_negative": 467,
   "review_score_desc": "Very Positive",
   "slug": "gogh",
   "recommend": "all",
@@ -139,5 +139,5 @@
     "Sandbox",
     "Decorating"
   ],
-  "fetched_at": "2026-12-28T07:31:52.074052+09:00"
+  "fetched_at": "2026-12-29T11:00:46.709005+09:00"
 }

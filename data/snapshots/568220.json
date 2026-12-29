@@ -64,18 +64,18 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 55094,
-  "total_reviews": 54742,
-  "total_positive": 51457,
-  "total_negative": 3285,
+  "recommendations_total": 55122,
+  "total_reviews": 55104,
+  "total_positive": 51798,
+  "total_negative": 3306,
   "review_score_desc": "Very Positive",
   "slug": "lobotomy-corporation",
   "recommend": "niche",
   "tags_ja": [
     "管理",
     "高難易度",
-    "精神的恐怖",
     "物語性",
+    "精神的恐怖",
     "シミュレーション",
     "ホラー",
     "血",
@@ -84,12 +84,12 @@
   "tags_en": [
     "Management",
     "Difficult",
-    "Psychological Horror",
     "Story Rich",
+    "Psychological Horror",
     "Simulation",
     "Horror",
     "Gore",
     "Singleplayer"
   ],
-  "fetched_at": "2026-12-28T07:31:52.074052+09:00"
+  "fetched_at": "2026-12-29T11:00:46.709005+09:00"
 }

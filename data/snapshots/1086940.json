@@ -122,10 +122,10 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 773183,
-  "total_reviews": 773071,
-  "total_positive": 742148,
-  "total_negative": 30923,
+  "recommendations_total": 773344,
+  "total_reviews": 773194,
+  "total_positive": 742266,
+  "total_negative": 30928,
   "review_score_desc": "Overwhelmingly Positive",
   "slug": "baldurs-gate-3",
   "recommend": "all",
@@ -136,8 +136,8 @@
     "ターン制コンバット",
     "物語性",
     "性的表現",
-    "コンピューターRPG",
-    "ファンタジー"
+    "ファンタジー",
+    "コンピューターRPG"
   ],
   "tags_en": [
     "RPG",
@@ -146,8 +146,8 @@
     "Turn-Based Combat",
     "Story Rich",
     "Sexual Content",
-    "CRPG",
-    "Fantasy"
+    "Fantasy",
+    "CRPG"
   ],
-  "fetched_at": "2026-12-28T07:31:52.074052+09:00"
+  "fetched_at": "2026-12-29T11:00:46.709005+09:00"
 }
