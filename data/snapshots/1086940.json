@@ -122,10 +122,10 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 773618,
-  "total_reviews": 773555,
-  "total_positive": 742613,
-  "total_negative": 30942,
+  "recommendations_total": 773749,
+  "total_reviews": 773737,
+  "total_positive": 742788,
+  "total_negative": 30949,
   "review_score_desc": "Overwhelmingly Positive",
   "slug": "baldurs-gate-3",
   "recommend": "all",
@@ -149,5 +149,5 @@
     "CRPG",
     "Fantasy"
   ],
-  "fetched_at": "2026-12-31T08:51:15.923174+09:00"
+  "fetched_at": "2027-01-01T08:47:12.592326+09:00"
 }

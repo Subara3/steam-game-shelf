@@ -72,10 +72,10 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 38394,
-  "total_reviews": 38340,
-  "total_positive": 37190,
-  "total_negative": 1150,
+  "recommendations_total": 38428,
+  "total_reviews": 38425,
+  "total_positive": 37272,
+  "total_negative": 1153,
   "review_score_desc": "Overwhelmingly Positive",
   "slug": "fields-of-mistria",
   "recommend": "all",
@@ -99,5 +99,5 @@
     "Cute",
     "Simulation"
   ],
-  "fetched_at": "2026-12-31T08:51:15.923174+09:00"
+  "fetched_at": "2027-01-01T08:47:12.592326+09:00"
 }
