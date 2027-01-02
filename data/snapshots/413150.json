@@ -80,10 +80,10 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 915213,
-  "total_reviews": 915170,
-  "total_positive": 896867,
-  "total_negative": 18303,
+  "recommendations_total": 915473,
+  "total_reviews": 915348,
+  "total_positive": 897041,
+  "total_negative": 18307,
   "review_score_desc": "Overwhelmingly Positive",
   "slug": "stardew-valley",
   "recommend": "all",
@@ -107,5 +107,5 @@
     "Simulation",
     "Agriculture"
   ],
-  "fetched_at": "2027-01-01T08:47:12.592326+09:00"
+  "fetched_at": "2027-01-02T08:55:10.366457+09:00"
 }

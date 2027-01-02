@@ -71,16 +71,16 @@
     }
   ],
   "demo_appid": 3550820,
-  "recommendations_total": 4020,
-  "total_reviews": 4015,
-  "total_positive": 3854,
+  "recommendations_total": 4024,
+  "total_reviews": 4023,
+  "total_positive": 3862,
   "total_negative": 161,
   "review_score_desc": "Overwhelmingly Positive",
   "slug": "mini-cozy-room",
   "recommend": "all",
   "tags_ja": [
-    "心地よい",
     "放置",
+    "心地よい",
     "音ゲー",
     "ドット絵",
     "ユーティリティ",
@@ -89,8 +89,8 @@
     "インディー"
   ],
   "tags_en": [
-    "Cozy",
     "Idler",
+    "Cozy",
     "Music",
     "Pixel Graphics",
     "Utilities",
@@ -98,5 +98,5 @@
     "Relaxing",
     "Indie"
   ],
-  "fetched_at": "2027-01-01T08:47:12.592326+09:00"
+  "fetched_at": "2027-01-02T08:55:10.366457+09:00"
 }

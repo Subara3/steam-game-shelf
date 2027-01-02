@@ -101,18 +101,18 @@
     }
   ],
   "demo_appid": null,
-  "recommendations_total": 6096,
-  "total_reviews": 6071,
-  "total_positive": 4432,
-  "total_negative": 1639,
+  "recommendations_total": 6100,
+  "total_reviews": 6098,
+  "total_positive": 4452,
+  "total_negative": 1646,
   "review_score_desc": "Mostly Positive",
   "slug": "overcooked-ayce",
   "recommend": "all",
   "multi": true,
   "tags_ja": [
     "マルチプレイヤー",
-    "オンライン協力プレイ",
     "ローカル協力プレイ",
+    "オンライン協力プレイ",
     "料理",
     "カジュアル",
     "家族向け",
@@ -121,13 +121,13 @@
   ],
   "tags_en": [
     "Multiplayer",
-    "Online Co-Op",
     "Local Co-Op",
+    "Online Co-Op",
     "Cooking",
     "Casual",
     "Family Friendly",
     "Simulation",
     "Local Multiplayer"
   ],
-  "fetched_at": "2027-01-01T08:47:12.592326+09:00"
+  "fetched_at": "2027-01-02T08:55:10.366457+09:00"
 }
